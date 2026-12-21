@@ -1,0 +1,5 @@
+# Keep existing CRLF blobs clean on checkout. Normalise new text to LF.
+* text=auto eol=lf
+*.npz binary
+*.pdf binary
+*.jpeg binary

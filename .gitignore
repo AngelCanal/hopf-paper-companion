@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+/runs/
+/full-run/
+/figures/*.pdf
+/figures/*.png
+/reproduction/**/*.pdf
+/reproduction/**/*.png

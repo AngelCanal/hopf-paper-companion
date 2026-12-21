@@ -1,0 +1,55 @@
+{
+  "cohort": "directed_2regular",
+  "graph_index": 9,
+  "seed": 2026113009,
+  "why_selected": "Largest absolute assignment discrepancy among the 48 predicted-vs-direct full spectra.",
+  "eigenvector_matrix_condition_number_of_P": 2028144244448.1162,
+  "minimum_distinct_eigenvalue_gap_of_P": 8.06648539638178e-09,
+  "closest_eigenvalue_pair_of_P": [
+    [
+      6.8371353027590266e-09,
+      0.0
+    ],
+    [
+      9.437463656601945e-17,
+      4.2803935324116006e-09
+    ]
+  ],
+  "off_spectrum_determinant_factorization_checks": [
+    {
+      "point": [
+        0.31,
+        1.17
+      ],
+      "determinant_ratio_direct_over_modes": [
+        0.9999999999999787,
+        1.714505518806258e-15
+      ],
+      "absolute_ratio_error": 2.1385121243082066e-14
+    },
+    {
+      "point": [
+        -0.8,
+        4.1
+      ],
+      "determinant_ratio_direct_over_modes": [
+        0.9999999999999716,
+        2.4990222470244356e-14
+      ],
+      "absolute_ratio_error": 3.78458027535237e-14
+    },
+    {
+      "point": [
+        1.2,
+        -0.7
+      ],
+      "determinant_ratio_direct_over_modes": [
+        0.9999999999999858,
+        9.92335295691295e-15
+      ],
+      "absolute_ratio_error": 1.7332666432030937e-14
+    }
+  ],
+  "max_absolute_determinant_ratio_error": 3.78458027535237e-14,
+  "interpretation": "Individual full-matrix eigenvalue matching is sensitive to the nearly defective P eigenspace. The characteristic determinant factorization and transverse spectral abscissa remain accurate; no biological or e>0 inference follows."
+}

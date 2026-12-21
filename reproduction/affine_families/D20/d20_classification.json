@@ -1,0 +1,117 @@
+{
+  "model": "source-compatible two rates plus one STD resource, no SFA; locally linear activation; shared fixed-clock multiplier a=3",
+  "constants": {
+    "r0": "1/4",
+    "kappa": "8",
+    "tau_rec": "2",
+    "tau_x": "1/10",
+    "d": "10",
+    "a=1+kappa*r0": "3",
+    "b0": "1/3",
+    "wIE": 1,
+    "wII": 0
+  },
+  "family": {
+    "s": "omega^2",
+    "legal_interval": "s>37/4",
+    "h": "(4*s + 723)/(2*(4*s + 1))",
+    "p": "4*(21*s - 85)/(4*s + 1)",
+    "q_gain": "(s + 100)*(4*s - 37)/(4*s + 1)",
+    "wEE": "6*(21*s - 85)/(5*(4*s + 1))",
+    "g": "3*(s + 100)*(4*s - 37)/(100*(4*s + 1))",
+    "characteristic": "(lambda^2+s)(lambda+h)"
+  },
+  "legal_gain_checks": {
+    "wEE_positive_for": "s>85/21",
+    "g_positive_for": "s>37/4",
+    "h_positive_for": "s>0",
+    "intersection": "s>37/4"
+  },
+  "criticality_root_isolation": {
+    "fixed_clock": {
+      "interval": [
+        903,
+        904
+      ],
+      "decimal": "903.50425900708929191",
+      "endpoint_numerator_signs": [
+        "1",
+        "-1"
+      ],
+      "sturm_count_in_interval": 1,
+      "sturm_count_on_legal_interval": 1
+    },
+    "native": {
+      "interval": [
+        7795,
+        7796
+      ],
+      "decimal": "7795.4200376494960240",
+      "endpoint_numerator_signs": [
+        "1",
+        "-1"
+      ],
+      "sturm_count_in_interval": 1,
+      "sturm_count_on_legal_interval": 1
+    }
+  },
+  "tau_rec_to_mu_tau_rec_unfolding": {
+    "alpha_prime_exact": "2*(16*s**3 - 1280*s**2 + 28237*s + 72300)/(64*s**3 + 48*s**2 + 5788*s + 522729)",
+    "positive_numerator_identity": "2*(16*s*(s-40)^2+2637*s+72300)",
+    "alpha_prime_positive_for": "all s>0",
+    "boundary_check_s_37_over_4": "3/4",
+    "values_at_s": {
+      "20": "0.432662015287824370",
+      "1000": "0.460493888144294358",
+      "2000": "0.480029529654521571"
+    },
+    "units": "model-time eigenvalue units per unit mu"
+  },
+  "sturm_certificates": {
+    "native_l1_times_common_positive_factor": {
+      "numerator": "-2304*(s + 100)*(4*s + 1)*(6144*s**7 - 48110080*s**6 + 1683012032*s**5 - 53443141456*s**4 + 568889102508*s**3 - 5587025863701*s**2 - 11677562748765*s - 9023347998000)",
+      "denominator": "s*(4*s + 723)*(36*s**2 + 4145*s + 14600)*(64*s**3 + 48*s**2 + 5788*s + 522729)*(256*s**3 + 144*s**2 + 5800*s + 522729)",
+      "numerator_degree": 9,
+      "positive_real_roots": 1,
+      "roots_in_legal_open_interval": 1,
+      "sign_at_reference_s_10": "1"
+    },
+    "fixed_l1_times_common_positive_factor": {
+      "numerator": "-1152*(s + 100)*(4*s + 1)*(84992*s**7 - 79737600*s**6 + 2758848128*s**5 - 87895596576*s**4 + 851974719020*s**3 - 9164177425803*s**2 - 27034709280030*s + 4629288024000)",
+      "denominator": "s*(4*s + 723)*(36*s**2 + 4145*s + 14600)*(64*s**3 + 48*s**2 + 5788*s + 522729)*(256*s**3 + 144*s**2 + 5800*s + 522729)",
+      "numerator_degree": 9,
+      "positive_real_roots": 2,
+      "roots_in_legal_open_interval": 1,
+      "sign_at_reference_s_10": "1"
+    },
+    "fixed_minus_native": {
+      "numerator": "-1152*(s + 100)*(4*s + 1)*(72704*s**7 + 16482560*s**6 - 607175936*s**5 + 18990686336*s**4 - 285803485996*s**3 + 2009874301599*s**2 - 3679583782500*s + 22675984020000)",
+      "denominator": "s*(4*s + 723)*(36*s**2 + 4145*s + 14600)*(64*s**3 + 48*s**2 + 5788*s + 522729)*(256*s**3 + 144*s**2 + 5800*s + 522729)",
+      "numerator_degree": 9,
+      "positive_real_roots": 0,
+      "roots_in_legal_open_interval": 0,
+      "sign_at_reference_s_10": "-1"
+    }
+  },
+  "exact_functions": {
+    "q_norm2_q_resource_1": "(36*s**2 + 4145*s + 14600)/(64*(s + 100))",
+    "2omega_l1_native_unit_q": "-2304*(s + 100)*(4*s + 1)*(6144*s**7 - 48110080*s**6 + 1683012032*s**5 - 53443141456*s**4 + 568889102508*s**3 - 5587025863701*s**2 - 11677562748765*s - 9023347998000)/(s*(4*s + 723)*(36*s**2 + 4145*s + 14600)*(64*s**3 + 48*s**2 + 5788*s + 522729)*(256*s**3 + 144*s**2 + 5800*s + 522729))",
+    "2omega_l1_fixed_unit_q": "-1152*(s + 100)*(4*s + 1)*(84992*s**7 - 79737600*s**6 + 2758848128*s**5 - 87895596576*s**4 + 851974719020*s**3 - 9164177425803*s**2 - 27034709280030*s + 4629288024000)/(s*(4*s + 723)*(36*s**2 + 4145*s + 14600)*(64*s**3 + 48*s**2 + 5788*s + 522729)*(256*s**3 + 144*s**2 + 5800*s + 522729))",
+    "2omega_delta_fixed_minus_native_unit_q": "-1152*(s + 100)*(4*s + 1)*(72704*s**7 + 16482560*s**6 - 607175936*s**5 + 18990686336*s**4 - 285803485996*s**3 + 2009874301599*s**2 - 3679583782500*s + 22675984020000)/(s*(4*s + 723)*(36*s**2 + 4145*s + 14600)*(64*s**3 + 48*s**2 + 5788*s + 522729)*(256*s**3 + 144*s**2 + 5800*s + 522729))"
+  },
+  "direct_tensor_witness_s1000": {
+    "omega": "10*sqrt(10)",
+    "native_l1_direct": "0.00207804710776331755588796306973",
+    "fixed_l1_direct": "-0.000204172805404977173174293866351",
+    "native_l1_symbolic": "0.002078047107763326594597630644935357087599",
+    "fixed_l1_symbolic": "-0.0002041728054049033801808773888179340009882",
+    "jacobian_eigenvalues": [
+      "(-1.0658141036401503e-14+31.622776601683785j)",
+      "(-1.0658141036401503e-14-31.622776601683785j)",
+      "(-0.5902274431392154+0j)"
+    ],
+    "q_residual_max": "0.0",
+    "left_pairing": "(1, 0)"
+  },
+  "interpretation": "classification is only for this equal-leak two-rate/one-resource affine-core family; it does not prove necessity of SFA outside this class"
+}

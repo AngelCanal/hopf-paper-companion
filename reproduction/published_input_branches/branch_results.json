@@ -1,0 +1,1920 @@
+{
+  "study": "Fixed-calibration, full-field Chen--Miller periodic-orbit shooting",
+  "parameters": {
+    "w": 40.0,
+    "alpha": 0.2,
+    "beta": 0.04,
+    "a": 6.25,
+    "b": 1.25,
+    "theta": 5.0,
+    "I_H": -0.0706871604913113,
+    "r_H": 0.5912850178307174,
+    "omega": 0.13453769763318926,
+    "tau_r_seconds": 0.01,
+    "fixed_k": 4.695531361441984
+  },
+  "arms": "native depression and physical-availability clock; k fixed at Hopf calibration, I varied as the published input parameter",
+  "local_coefficients": {
+    "native_l1": 1.204069253377482,
+    "availability_l1": -1.8646836038157817,
+    "input_slopes": {
+      "native": -0.17210796926452152,
+      "availability": -0.13112950916385013
+    }
+  },
+  "method": "Unknown full initial state, period and input. Three flow-closure equations plus two Hopf-mode section equations (phase and fixed projected radius) are solved by nonlinear least squares; integrations use DOP853. Floquet multipliers integrate the full variational equation over the shot orbit.",
+  "validation": {
+    "closure_inf_max": 3.3306690738754696e-15,
+    "matched_input_residual_max": 1.2184697695261093e-14,
+    "all_physical_bounds_respected": true,
+    "mean_cycle_native_D_max_abs": 8.326672684688674e-17,
+    "availability_clock_identity_max_abs_error": 4.0225594665106723e-17,
+    "period_guard": "All periods lie within 0.7--1.3 times linear Hopf period; all initial projected amplitudes are positive. Equilibrium is selected as the high-rate ON root at each input.",
+    "tolerance": "rtol=3e-12, atol=2e-14, max_step=T/100",
+    "tight_convergence": [
+      {
+        "arm": "native",
+        "rho": 0.027,
+        "rtol": 1e-13,
+        "atol": 5e-15,
+        "max_step": "T/180",
+        "delta_I_abs_difference": 2.609024107869118e-15,
+        "rate_pp_abs_difference": 3.774758283725532e-15,
+        "period_abs_difference": 2.7711166694643907e-13,
+        "radial_multiplier_abs_difference": 2.1382895454280515e-13
+      },
+      {
+        "arm": "availability",
+        "rho": 0.027,
+        "rtol": 1e-13,
+        "atol": 5e-15,
+        "max_step": "T/180",
+        "delta_I_abs_difference": 1.2420620087993939e-14,
+        "rate_pp_abs_difference": 6.5503158452884236e-15,
+        "period_abs_difference": 6.181721801112872e-13,
+        "radial_multiplier_abs_difference": 1.6764367671839864e-14
+      }
+    ],
+    "liouville_crosscheck": "Strongly contracting Floquet multiplier is estimated as exp(integral trace(J) dt)/radial_multiplier. Direct tiny eigenvalues are marked precision-limited and not interpreted when at roundoff scale."
+  },
+  "matched_input_rows": [
+    {
+      "arm": "native",
+      "rho": 0.014481477892673816,
+      "I": -0.0704871604912991,
+      "delta_I": 0.00020000000001219043,
+      "initial_state": [
+        0.619421416429268,
+        0.13890832467326802,
+        0.20768387210355166
+      ],
+      "period": 46.77776169654076,
+      "period_ratio_H": 1.0016213196665322,
+      "period_seconds": 0.4677776169654076,
+      "rate_min": 0.5630014849142946,
+      "rate_max": 0.6195015045773594,
+      "rate_pp": 0.05650001966306484,
+      "availability_mean": 0.2132111759933047,
+      "availability_eq": 0.2129452602987181,
+      "firing_rate_mean": 0.5907808476679312,
+      "firing_rate_eq": 0.5913668056079441,
+      "firing_rate_mean_minus_eq": -0.0005859579400129267,
+      "synaptic_release_drive_mean": 0.15735776480133906,
+      "synaptic_release_drive_eq": 0.15741094794025637,
+      "synaptic_release_drive_mean_minus_eq": -5.318313891730653e-05,
+      "release_drive_proxy_mean": 0.12588621184107127,
+      "release_drive_proxy_eq": 0.12592875835220507,
+      "release_drive_proxy_mean_minus_eq": -4.2546511133806364e-05,
+      "release_drive_proxy_mean_shift_per_rho2": -0.20287950752253053,
+      "exact_mean_cycle_identity_D": 0.0,
+      "availability_clock_identity_rhs": null,
+      "availability_clock_identity_difference": null,
+      "mean_cycle_identity_D_per_rho2": 0.0,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5630014849142946,
+          0.6195015045773594
+        ],
+        "synaptic_state_s": [
+          0.13307215176891754,
+          0.13897709132174732
+        ],
+        "availability_d": [
+          0.20671248376294432,
+          0.21975439696217586
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.00026591569458658815,
+      "state_means": [
+        0.5907808476679312,
+        0.13595790018937678,
+        0.2132111759933047
+      ],
+      "equilibrium": [
+        0.5913668056079441,
+        0.13600264298552467,
+        0.2129452602987181
+      ],
+      "mean_state_minus_eq": [
+        -0.0005859579400129267,
+        -4.474279614788412e-05,
+        0.00026591569458658815
+      ],
+      "floquet_all": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.00323674372698,
+          0.0
+        ],
+        [
+          0.9999999999999726,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.00323674372698,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 1.00323674372698,
+      "liouville_transverse_multiplier": 1.4715134735708687e-29,
+      "liouville_log_determinant": -66.3854447350787,
+      "direct_transverse_eigenvalue": [
+        0.0,
+        0.0
+      ],
+      "max_nontrivial_modulus": 1.00323674372698,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4192550523133884,
+          0.0
+        ],
+        [
+          -3.441933832488671e-05,
+          0.13456092638910805
+        ],
+        [
+          -3.441933832488671e-05,
+          -0.13456092638910805
+        ]
+      ],
+      "shooting_residual_inf": 4.85722573273506e-16,
+      "physical_min_state": 0.13307215176891754,
+      "min_rate": 0.5630014849142946,
+      "max_rate": 0.6195015045773594,
+      "matched_abs_delta_I": 0.00020000000000000573,
+      "matched_input_residual": 1.2184697695261093e-14
+    },
+    {
+      "arm": "availability",
+      "rho": 0.010252528252434305,
+      "I": -0.07088716049130259,
+      "delta_I": -0.00019999999999129048,
+      "initial_state": [
+        0.6110767863546528,
+        0.13805236651694708,
+        0.2092672045541396
+      ],
+      "period": 46.723564735676284,
+      "period_ratio_H": 1.0004608359346439,
+      "period_seconds": 0.4672356473567629,
+      "rate_min": 0.5714546133341079,
+      "rate_max": 0.6111076266783563,
+      "rate_pp": 0.03965301334424842,
+      "availability_mean": 0.21308326568103883,
+      "availability_eq": 0.2129916354780583,
+      "firing_rate_mean": 0.5911418467159081,
+      "firing_rate_eq": 0.5912032087123096,
+      "firing_rate_mean_minus_eq": -6.136199640149886e-05,
+      "synaptic_release_drive_mean": 0.15740697440323312,
+      "synaptic_release_drive_eq": 0.15740167290438833,
+      "synaptic_release_drive_mean_minus_eq": 5.301498844784147e-06,
+      "release_drive_proxy_mean": 0.1259255795225865,
+      "release_drive_proxy_eq": 0.12592133832351066,
+      "release_drive_proxy_mean_minus_eq": 4.241199075855073e-06,
+      "release_drive_proxy_mean_shift_per_rho2": 0.04034843632867941,
+      "exact_mean_cycle_identity_D": 1.8902031552719967e-05,
+      "availability_clock_identity_rhs": 1.8902031552759635e-05,
+      "availability_clock_identity_difference": -3.9668246985813393e-17,
+      "mean_cycle_identity_D_per_rho2": 0.17982353644502022,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5714546133341079,
+          0.6111076266783563
+        ],
+        "synaptic_state_s": [
+          0.1339492904164759,
+          0.1380908533508896
+        ],
+        "availability_d": [
+          0.20853992078723937,
+          0.2176859007818697
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 9.163020298053048e-05,
+      "state_means": [
+        0.5911418467159081,
+        0.13599719562207335,
+        0.21308326568103883
+      ],
+      "equilibrium": [
+        0.5912032087123096,
+        0.13599571919522457,
+        0.2129916354780583
+      ],
+      "mean_state_minus_eq": [
+        -6.136199640149886e-05,
+        1.4764268487788001e-06,
+        9.163020298053048e-05
+      ],
+      "floquet_all": [
+        [
+          5.616396141297431e-17,
+          0.0
+        ],
+        [
+          0.99755213859274,
+          0.0
+        ],
+        [
+          0.9999999999997982,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          5.616396141297431e-17,
+          0.0
+        ],
+        [
+          0.99755213859274,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 0.99755213859274,
+      "liouville_transverse_multiplier": 1.5881016041960972e-29,
+      "liouville_log_determinant": -66.31487921587613,
+      "direct_transverse_eigenvalue": [
+        5.616396141297431e-17,
+        0.0
+      ],
+      "max_nontrivial_modulus": 0.99755213859274,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4193540433080902,
+          0.0
+        ],
+        [
+          2.6227134766288168e-05,
+          0.1345215866192169
+        ],
+        [
+          2.6227134766288168e-05,
+          -0.1345215866192169
+        ]
+      ],
+      "shooting_residual_inf": 1.2212453270876722e-15,
+      "physical_min_state": 0.1339492904164759,
+      "min_rate": 0.5714546133341079,
+      "max_rate": 0.6111076266783563,
+      "matched_abs_delta_I": 0.00020000000000000573,
+      "matched_input_residual": 8.715250743307479e-15
+    },
+    {
+      "arm": "native",
+      "rho": 0.024877924580897267,
+      "I": -0.07008716049131677,
+      "delta_I": 0.0005999999999945216,
+      "initial_state": [
+        0.6396612190195266,
+        0.14100406677521596,
+        0.20385753217365268
+      ],
+      "period": 46.930012322297415,
+      "period_ratio_H": 1.0048813617711487,
+      "period_seconds": 0.46930012322297415,
+      "rate_min": 0.542298238096283,
+      "rate_max": 0.6400661961871751,
+      "rate_pp": 0.09776795809089212,
+      "availability_mean": 0.21369853898273375,
+      "availability_eq": 0.21289892947854722,
+      "firing_rate_mean": 0.5897704086466686,
+      "firing_rate_eq": 0.5915303171880084,
+      "firing_rate_mean_minus_eq": -0.001759908541339783,
+      "synaptic_release_drive_mean": 0.15726029220345322,
+      "synaptic_release_drive_eq": 0.15742021410429058,
+      "synaptic_release_drive_mean_minus_eq": -0.00015992190083735647,
+      "release_drive_proxy_mean": 0.1258082337627626,
+      "release_drive_proxy_eq": 0.12593617128343246,
+      "release_drive_proxy_mean_minus_eq": -0.00012793752066986297,
+      "release_drive_proxy_mean_shift_per_rho2": -0.20671387888847056,
+      "exact_mean_cycle_identity_D": 0.0,
+      "availability_clock_identity_rhs": null,
+      "availability_clock_identity_difference": null,
+      "mean_cycle_identity_D_per_rho2": 0.0,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.542298238096283,
+          0.6400661961871751
+        ],
+        "synaptic_state_s": [
+          0.13095378596679544,
+          0.1411976317029506
+        ],
+        "availability_d": [
+          0.20244401256976302,
+          0.2250864451483094
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.0007996095041865325,
+      "state_means": [
+        0.5897704086466686,
+        0.13587502301252125,
+        0.21369853898273375
+      ],
+      "equilibrium": [
+        0.5915303171880084,
+        0.13600956004221476,
+        0.21289892947854722
+      ],
+      "mean_state_minus_eq": [
+        -0.001759908541339783,
+        -0.00013453702969351555,
+        0.0007996095041865325
+      ],
+      "floquet_all": [
+        [
+          -2.220446049250313e-16,
+          0.0
+        ],
+        [
+          1.009842004153614,
+          0.0
+        ],
+        [
+          0.9999999999995562,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          -2.220446049250313e-16,
+          0.0
+        ],
+        [
+          1.009842004153614,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 1.009842004153614,
+      "liouville_transverse_multiplier": 1.192950802309431e-29,
+      "liouville_log_determinant": -66.58874390611065,
+      "direct_transverse_eigenvalue": [
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 1.009842004153614,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4191601331426944,
+          0.0
+        ],
+        [
+          -0.00010324448758320878,
+          0.13460733549658788
+        ],
+        [
+          -0.00010324448758320878,
+          -0.13460733549658788
+        ]
+      ],
+      "shooting_residual_inf": 1.4432899320127035e-15,
+      "physical_min_state": 0.13095378596679544,
+      "min_rate": 0.542298238096283,
+      "max_rate": 0.6400661961871751,
+      "matched_abs_delta_I": 0.0006000000000000033,
+      "matched_input_residual": 5.4817261840867104e-15
+    },
+    {
+      "arm": "availability",
+      "rho": 0.017767930871580656,
+      "I": -0.07128716049130852,
+      "delta_I": -0.0005999999999972278,
+      "initial_state": [
+        0.6254616102940409,
+        0.1395538603092644,
+        0.20658266850522528
+      ],
+      "period": 46.766805334222994,
+      "period_ratio_H": 1.0013867183156884,
+      "period_seconds": 0.46766805334222994,
+      "rate_min": 0.5569245139302554,
+      "rate_max": 0.625620447239714,
+      "rate_pp": 0.06869593330945856,
+      "availability_mean": 0.21331382731429985,
+      "availability_eq": 0.21303805508929458,
+      "firing_rate_mean": 0.5908542906776869,
+      "firing_rate_eq": 0.5910395264026244,
+      "firing_rate_mean_minus_eq": -0.00018523572493744922,
+      "synaptic_release_drive_mean": 0.15740821454768827,
+      "synaptic_release_drive_eq": 0.15739238898214108,
+      "synaptic_release_drive_mean_minus_eq": 1.5825565547189502e-05,
+      "release_drive_proxy_mean": 0.12592657163815063,
+      "release_drive_proxy_eq": 0.12591391118571285,
+      "release_drive_proxy_mean_minus_eq": 1.2660452437779357e-05,
+      "release_drive_proxy_mean_shift_per_rho2": 0.040102875529178864,
+      "exact_mean_cycle_identity_D": 5.6784008438615086e-05,
+      "availability_clock_identity_rhs": 5.6784008438589986e-05,
+      "availability_clock_identity_difference": 2.5099280293039428e-17,
+      "mean_cycle_identity_D_per_rho2": 0.17986734942160126,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5569245139302554,
+          0.625620447239714
+        ],
+        "synaptic_state_s": [
+          0.13246999269438878,
+          0.1396539081681459
+        ],
+        "availability_d": [
+          0.2054667577707582,
+          0.2213391093975779
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.0002757722250052719,
+      "state_means": [
+        0.5908542906776869,
+        0.1359931397722842,
+        0.21331382731429985
+      ],
+      "equilibrium": [
+        0.5910395264026244,
+        0.13598878866013495,
+        0.21303805508929458
+      ],
+      "mean_state_minus_eq": [
+        -0.00018523572493744922,
+        4.351112149247882e-06,
+        0.0002757722250052719
+      ],
+      "floquet_all": [
+        [
+          1.1102230246251565e-16,
+          0.0
+        ],
+        [
+          0.9926668849557038,
+          0.0
+        ],
+        [
+          0.9999999999999363,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          1.1102230246251565e-16,
+          0.0
+        ],
+        [
+          0.9926668849557038,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 0.9926668849557038,
+      "liouville_transverse_multiplier": 1.5009008880536037e-29,
+      "liouville_log_determinant": -66.37626231147131,
+      "direct_transverse_eigenvalue": [
+        1.1102230246251565e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 0.9926668849557038,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4194571098616073,
+          0.0
+        ],
+        [
+          7.868880374988516e-05,
+          0.13448932891013882
+        ],
+        [
+          7.868880374988516e-05,
+          -0.13448932891013882
+        ]
+      ],
+      "shooting_residual_inf": 6.661338147750939e-16,
+      "physical_min_state": 0.13246999269438878,
+      "min_rate": 0.5569245139302554,
+      "max_rate": 0.625620447239714,
+      "matched_abs_delta_I": 0.0006000000000000033,
+      "matched_input_residual": 2.7755575615628914e-15
+    },
+    {
+      "arm": "native",
+      "rho": 0.03481108249856801,
+      "I": -0.0694871604913153,
+      "delta_I": 0.001199999999995996,
+      "initial_state": [
+        0.6589969062472061,
+        0.14301412225609642,
+        0.2001726182353635
+      ],
+      "period": 47.160461100476475,
+      "period_ratio_H": 1.0098158092723493,
+      "period_seconds": 0.47160461100476475,
+      "rate_min": 0.5220377933838054,
+      "rate_max": 0.6601076408433074,
+      "rate_pp": 0.13806984745950202,
+      "availability_mean": 0.2144344332930557,
+      "availability_eq": 0.21282951626309168,
+      "firing_rate_mean": 0.5882493328106211,
+      "firing_rate_eq": 0.5917754248062761,
+      "firing_rate_mean_minus_eq": -0.003526091995655012,
+      "synaptic_release_drive_mean": 0.1571131133413889,
+      "synaptic_release_drive_eq": 0.15743409674738165,
+      "synaptic_release_drive_mean_minus_eq": -0.0003209834059927641,
+      "release_drive_proxy_mean": 0.1256904906731111,
+      "release_drive_proxy_eq": 0.12594727739790532,
+      "release_drive_proxy_mean_minus_eq": -0.0002567867247942057,
+      "release_drive_proxy_mean_shift_per_rho2": -0.21190319803839444,
+      "exact_mean_cycle_identity_D": 2.7755575615628914e-17,
+      "availability_clock_identity_rhs": null,
+      "availability_clock_identity_difference": null,
+      "mean_cycle_identity_D_per_rho2": 2.290420285963692e-14,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5220377933838054,
+          0.6601076408433074
+        ],
+        "synaptic_state_s": [
+          0.1288919728627422,
+          0.14341376414203644
+        ],
+        "availability_d": [
+          0.19849974579705026,
+          0.23063522567458633
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.0016049170299640148,
+      "state_means": [
+        0.5882493328106211,
+        0.13574990475266704,
+        0.2144344332930557
+      ],
+      "equilibrium": [
+        0.5917754248062761,
+        0.1360199230261166,
+        0.21282951626309168
+      ],
+      "mean_state_minus_eq": [
+        -0.003526091995655012,
+        -0.00027001827344955154,
+        0.0016049170299640148
+      ],
+      "floquet_all": [
+        [
+          -2.220446049250313e-16,
+          0.0
+        ],
+        [
+          1.0200897293135485,
+          0.0
+        ],
+        [
+          0.9999999999998654,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          -2.220446049250313e-16,
+          0.0
+        ],
+        [
+          1.0200897293135485,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 1.0200897293135485,
+      "liouville_transverse_multiplier": 8.682049458364474e-30,
+      "liouville_log_determinant": -66.89640458296223,
+      "direct_transverse_eigenvalue": [
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 1.0200897293135485,
+      "equilibrium_eigenvalues": [
+        [
+          -1.419017778707396,
+          0.0
+        ],
+        [
+          -0.0002064484218252849,
+          0.13467682835143843
+        ],
+        [
+          -0.0002064484218252849,
+          -0.13467682835143843
+        ]
+      ],
+      "shooting_residual_inf": 1.1102230246251565e-16,
+      "physical_min_state": 0.1288919728627422,
+      "min_rate": 0.5220377933838054,
+      "max_rate": 0.6601076408433074,
+      "matched_abs_delta_I": 0.0012000000000000066,
+      "matched_input_residual": 4.010680676458378e-15
+    },
+    {
+      "arm": "availability",
+      "rho": 0.02511317587962988,
+      "I": -0.07188716049131388,
+      "delta_I": -0.0012000000000025879,
+      "initial_state": [
+        0.6394044323975924,
+        0.1410190511710739,
+        0.20398193462106012
+      ],
+      "period": 46.83216364870841,
+      "period_ratio_H": 1.0027861927418216,
+      "period_seconds": 0.4683216364870841,
+      "rate_min": 0.5426661115251913,
+      "rate_max": 0.6398486787122687,
+      "rate_pp": 0.0971825671870774,
+      "availability_mean": 0.21366198350357543,
+      "availability_eq": 0.21310776797551303,
+      "firing_rate_mean": 0.5904198896126588,
+      "firing_rate_eq": 0.5907938425706972,
+      "firing_rate_mean_minus_eq": -0.0003739529580384371,
+      "synaptic_release_drive_mean": 0.1574098574397549,
+      "synaptic_release_drive_eq": 0.1573784464048974,
+      "synaptic_release_drive_mean_minus_eq": 3.141103485751473e-05,
+      "release_drive_proxy_mean": 0.12592788595180393,
+      "release_drive_proxy_eq": 0.1259027571239179,
+      "release_drive_proxy_mean_minus_eq": 2.5128827886022886e-05,
+      "release_drive_proxy_mean_shift_per_rho2": 0.039844552657838324,
+      "exact_mean_cycle_identity_D": 0.0001138033123760096,
+      "availability_clock_identity_rhs": 0.00011380331237602889,
+      "availability_clock_identity_difference": -1.928524614308591e-17,
+      "mean_cycle_identity_D_per_rho2": 0.1804478144849915,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5426661115251913,
+          0.6398486787122687
+        ],
+        "synaptic_state_s": [
+          0.13103398457735965,
+          0.14121604515215655
+        ],
+        "availability_d": [
+          0.20258405355626963,
+          0.22509735830986102
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.0005542155280623962,
+      "state_means": [
+        0.5904198896126588,
+        0.13598684494880098,
+        0.21366198350357543
+      ],
+      "equilibrium": [
+        0.5907938425706972,
+        0.1359783801864927,
+        0.21310776797551303
+      ],
+      "mean_state_minus_eq": [
+        -0.0003739529580384371,
+        8.464762308285634e-06,
+        0.0005542155280623962
+      ],
+      "floquet_all": [
+        [
+          2.220446049250313e-16,
+          0.0
+        ],
+        [
+          0.9853651747242956,
+          0.0
+        ],
+        [
+          0.9999999999999529,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          2.220446049250313e-16,
+          0.0
+        ],
+        [
+          0.9853651747242956,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 0.9853651747242956,
+      "liouville_transverse_multiplier": 1.3780503673236963e-29,
+      "liouville_log_determinant": -66.46904094462553,
+      "direct_transverse_eigenvalue": [
+        2.220446049250313e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 0.9853651747242956,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4196117433686855,
+          0.0
+        ],
+        [
+          0.0001573998150133588,
+          0.1344408530029343
+        ],
+        [
+          0.0001573998150133588,
+          -0.1344408530029343
+        ]
+      ],
+      "shooting_residual_inf": 9.992007221626409e-16,
+      "physical_min_state": 0.13103398457735965,
+      "min_rate": 0.5426661115251913,
+      "max_rate": 0.6398486787122687,
+      "matched_abs_delta_I": 0.0012000000000000066,
+      "matched_input_residual": 2.581268532253489e-15
+    }
+  ],
+  "rows": [
+    {
+      "arm": "native",
+      "rho": 0.008,
+      "I": -0.07062656696210054,
+      "delta_I": 6.0593529210756225e-05,
+      "initial_state": [
+        0.6068160827558604,
+        0.1376050653659251,
+        0.21005521945957595
+      ],
+      "period": 46.72495479433812,
+      "period_ratio_H": 1.0004906003427896,
+      "period_seconds": 0.4672495479433812,
+      "rate_min": 0.5757202462966976,
+      "rate_max": 0.6068296360112075,
+      "rate_pp": 0.03110938971450994,
+      "availability_mean": 0.21304191675094838,
+      "availability_eq": 0.21296141775928876,
+      "firing_rate_mean": 0.5911323433836527,
+      "firing_rate_eq": 0.5913097991338916,
+      "firing_rate_mean_minus_eq": -0.00017745575023886406,
+      "synaptic_release_drive_mean": 0.15739161664981036,
+      "synaptic_release_drive_eq": 0.15740771644814225,
+      "synaptic_release_drive_mean_minus_eq": -1.6099798331892234e-05,
+      "release_drive_proxy_mean": 0.12591329331984832,
+      "release_drive_proxy_eq": 0.12592617315851382,
+      "release_drive_proxy_mean_minus_eq": -1.2879838665491583e-05,
+      "release_drive_proxy_mean_shift_per_rho2": -0.20124747914830599,
+      "exact_mean_cycle_identity_D": 8.326672684688674e-17,
+      "availability_clock_identity_rhs": null,
+      "availability_clock_identity_difference": null,
+      "mean_cycle_identity_D_per_rho2": 1.3010426069826053e-12,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5757202462966976,
+          0.6068296360112075
+        ],
+        "synaptic_state_s": [
+          0.1343826594825814,
+          0.13763110461180467
+        ],
+        "availability_d": [
+          0.20946229298557653,
+          0.21663503768082193
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 8.04989916596277e-05,
+      "state_means": [
+        0.5911323433836527,
+        0.13598668582706352,
+        0.21304191675094838
+      ],
+      "equilibrium": [
+        0.5913097991338916,
+        0.1360002306976108,
+        0.21296141775928876
+      ],
+      "mean_state_minus_eq": [
+        -0.00017745575023886406,
+        -1.3544870547277377e-05,
+        8.04989916596277e-05
+      ],
+      "floquet_all": [
+        [
+          -2.1682562524187187e-16,
+          0.0
+        ],
+        [
+          1.0009760545748219,
+          0.0
+        ],
+        [
+          0.9999999999994421,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          -2.1682562524187187e-16,
+          0.0
+        ],
+        [
+          1.0009760545748219,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 1.0009760545748219,
+      "liouville_transverse_multiplier": 1.5825966274824975e-29,
+      "liouville_log_determinant": -66.3149251850914,
+      "direct_transverse_eigenvalue": [
+        -2.1682562524187187e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 1.0009760545748219,
+      "equilibrium_eigenvalues": [
+        [
+          -1.419288136228685,
+          0.0
+        ],
+        [
+          -1.0428422208120288e-05,
+          0.13454473689964475
+        ],
+        [
+          -1.0428422208120288e-05,
+          -0.13454473689964475
+        ]
+      ],
+      "shooting_residual_inf": 9.992007221626409e-16,
+      "physical_min_state": 0.1343826594825814,
+      "min_rate": 0.5757202462966976,
+      "max_rate": 0.6068296360112075,
+      "local_prediction_delta_I": 6.0238541964588443e-05,
+      "local_delta_I_error": 3.5498724616778166e-07
+    },
+    {
+      "arm": "native",
+      "rho": 0.012,
+      "I": -0.07055024825261606,
+      "delta_I": 0.00013691223869523317,
+      "initial_state": [
+        0.6145936006477695,
+        0.13840909983657668,
+        0.20859297871873195
+      ],
+      "period": 46.753847977930164,
+      "period_ratio_H": 1.0011092710022917,
+      "period_seconds": 0.46753847977930163,
+      "rate_min": 0.5678850687211111,
+      "rate_max": 0.6146392292765693,
+      "rate_pp": 0.046754160555458224,
+      "availability_mean": 0.21313454076008218,
+      "availability_eq": 0.21295257161604464,
+      "firing_rate_mean": 0.5909399570967481,
+      "firing_rate_eq": 0.5913410088725362,
+      "firing_rate_mean_minus_eq": -0.00040105177578808604,
+      "synaptic_release_drive_mean": 0.15737309184798356,
+      "synaptic_release_drive_eq": 0.15740948567679106,
+      "synaptic_release_drive_mean_minus_eq": -3.6393828807490536e-05,
+      "release_drive_proxy_mean": 0.12589847347838684,
+      "release_drive_proxy_eq": 0.12592758854143285,
+      "release_drive_proxy_mean_minus_eq": -2.9115063046009082e-05,
+      "release_drive_proxy_mean_shift_per_rho2": -0.2021879378195075,
+      "exact_mean_cycle_identity_D": 0.0,
+      "availability_clock_identity_rhs": null,
+      "availability_clock_identity_difference": null,
+      "mean_cycle_identity_D_per_rho2": 0.0,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5678850687211111,
+          0.6146392292765693
+        ],
+        "synaptic_state_s": [
+          0.13357437553406043,
+          0.1384588036659842
+        ],
+        "availability_d": [
+          0.2077564554912941,
+          0.2185431176251344
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.00018196914403753595,
+      "state_means": [
+        0.5909399570967481,
+        0.13597093324276183,
+        0.21313454076008218
+      ],
+      "equilibrium": [
+        0.5913410088725362,
+        0.13600155141699607,
+        0.21295257161604464
+      ],
+      "mean_state_minus_eq": [
+        -0.00040105177578808604,
+        -3.0618174234248174e-05,
+        0.00018196914403753595
+      ],
+      "floquet_all": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0022110628883125,
+          0.0
+        ],
+        [
+          1.000000000000738,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0022110628883125,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 1.0022110628883125,
+      "liouville_transverse_multiplier": 1.5208187332596855e-29,
+      "liouville_log_determinant": -66.35351024459538,
+      "direct_transverse_eigenvalue": [
+        0.0,
+        0.0
+      ],
+      "max_nontrivial_modulus": 1.0022110628883125,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4192700240928424,
+          0.0
+        ],
+        [
+          -2.3562630325523956e-05,
+          0.13455360088125107
+        ],
+        [
+          -2.3562630325523956e-05,
+          -0.13455360088125107
+        ]
+      ],
+      "shooting_residual_inf": 3.1086244689504383e-15,
+      "physical_min_state": 0.13357437553406043,
+      "min_rate": 0.5678850687211111,
+      "max_rate": 0.6146392292765693,
+      "local_prediction_delta_I": 0.00013553671942032053,
+      "local_delta_I_error": 1.37551927491264e-06
+    },
+    {
+      "arm": "native",
+      "rho": 0.018,
+      "I": -0.070376651946511,
+      "delta_I": 0.0003105085448002892,
+      "initial_state": [
+        0.6262696051176495,
+        0.13961679989158082,
+        0.2063921470402494
+      ],
+      "period": 46.81971529030612,
+      "period_ratio_H": 1.0025196442641182,
+      "period_seconds": 0.46819715290306124,
+      "rate_min": 0.5560420991537693,
+      "rate_max": 0.6264232048608648,
+      "rate_pp": 0.07038110570709544,
+      "availability_mean": 0.2133455662339345,
+      "availability_eq": 0.2129324559883088,
+      "firing_rate_mean": 0.5905019743837097,
+      "firing_rate_eq": 0.5914119876999161,
+      "firing_rate_mean_minus_eq": -0.0009100133162064372,
+      "synaptic_release_drive_mean": 0.1573308867532132,
+      "synaptic_release_drive_eq": 0.15741350880233826,
+      "synaptic_release_drive_mean_minus_eq": -8.262204912506954e-05,
+      "release_drive_proxy_mean": 0.12586470940257055,
+      "release_drive_proxy_eq": 0.1259308070418706,
+      "release_drive_proxy_mean_minus_eq": -6.609763930004453e-05,
+      "release_drive_proxy_mean_shift_per_rho2": -0.2040050595680387,
+      "exact_mean_cycle_identity_D": 8.326672684688674e-17,
+      "availability_clock_identity_rhs": null,
+      "availability_clock_identity_difference": null,
+      "mean_cycle_identity_D_per_rho2": 2.569960705150826e-13,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5560420991537693,
+          0.6264232048608648
+        ],
+        "synaptic_state_s": [
+          0.13235829572898927,
+          0.13971911950151933
+        ],
+        "availability_d": [
+          0.20524967197312433,
+          0.2215105643430045
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.00041311024562570853,
+      "state_means": [
+        0.5905019743837097,
+        0.13593504566181938,
+        0.2133455662339345
+      ],
+      "equilibrium": [
+        0.5914119876999161,
+        0.1360045546429,
+        0.2129324559883088
+      ],
+      "mean_state_minus_eq": [
+        -0.0009100133162064372,
+        -6.95089810806293e-05,
+        0.00041311024562570853
+      ],
+      "floquet_all": [
+        [
+          -2.220446049250313e-16,
+          0.0
+        ],
+        [
+          1.005043882907304,
+          0.0
+        ],
+        [
+          0.9999999999995233,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          -2.220446049250313e-16,
+          0.0
+        ],
+        [
+          1.005043882907304,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 1.005043882907304,
+      "liouville_transverse_multiplier": 1.388839473309586e-29,
+      "liouville_log_determinant": -66.44146800456319,
+      "direct_transverse_eigenvalue": [
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 1.005043882907304,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4192288275678262,
+          0.0
+        ],
+        [
+          -5.343555881052748e-05,
+          0.13457375434576857
+        ],
+        [
+          -5.343555881052748e-05,
+          -0.13457375434576857
+        ]
+      ],
+      "shooting_residual_inf": 1.4432899320127035e-15,
+      "physical_min_state": 0.13235829572898927,
+      "min_rate": 0.5560420991537693,
+      "max_rate": 0.6264232048608648,
+      "local_prediction_delta_I": 0.00030495761869571425,
+      "local_delta_I_error": 5.550926104574971e-06
+    },
+    {
+      "arm": "native",
+      "rho": 0.027,
+      "I": -0.0699775517260967,
+      "delta_I": 0.0007096087652146005,
+      "initial_state": [
+        0.643793169368653,
+        0.1414327875627033,
+        0.2030728224313865
+      ],
+      "period": 46.971923726738794,
+      "period_ratio_H": 1.0057787829966016,
+      "period_seconds": 0.46971923726738796,
+      "rate_min": 0.538014590331418,
+      "rate_max": 0.6443108336399598,
+      "rate_pp": 0.10629624330854182,
+      "availability_mean": 0.21383253437099292,
+      "availability_eq": 0.21288624155208036,
+      "firing_rate_mean": 0.5894930284231565,
+      "firing_rate_eq": 0.5915751080647347,
+      "firing_rate_mean_minus_eq": -0.0020820796415781384,
+      "synaptic_release_drive_mean": 0.15723349312580145,
+      "synaptic_release_drive_eq": 0.15742275168958395,
+      "synaptic_release_drive_mean_minus_eq": -0.00018925856378249062,
+      "release_drive_proxy_mean": 0.12578679450064115,
+      "release_drive_proxy_eq": 0.12593820135166714,
+      "release_drive_proxy_mean_minus_eq": -0.0001514068510259925,
+      "release_drive_proxy_mean_shift_per_rho2": -0.20769115367077162,
+      "exact_mean_cycle_identity_D": 2.7755575615628914e-17,
+      "availability_clock_identity_rhs": null,
+      "availability_clock_identity_difference": null,
+      "mean_cycle_identity_D_per_rho2": 3.807349192816038e-14,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.538014590331418,
+          0.6443108336399598
+        ],
+        "synaptic_state_s": [
+          0.13051717845309024,
+          0.14166233560702168
+        ],
+        "availability_d": [
+          0.2015914464083174,
+          0.2262312986410334
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.0009462928189125641,
+      "state_means": [
+        0.5894930284231565,
+        0.1358522388427203,
+        0.21383253437099292
+      ],
+      "equilibrium": [
+        0.5915751080647347,
+        0.1360114542934128,
+        0.21288624155208036
+      ],
+      "mean_state_minus_eq": [
+        -0.0020820796415781384,
+        -0.00015921545069250143,
+        0.0009462928189125641
+      ],
+      "floquet_all": [
+        [
+          2.220446049250313e-16,
+          0.0
+        ],
+        [
+          1.0116832243117988,
+          0.0
+        ],
+        [
+          0.999999999999891,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          2.220446049250313e-16,
+          0.0
+        ],
+        [
+          1.0116832243117988,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 1.0116832243117988,
+      "liouville_transverse_multiplier": 1.1259751405939798e-29,
+      "liouville_log_determinant": -66.64470274256907,
+      "direct_transverse_eigenvalue": [
+        2.220446049250313e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 1.0116832243117988,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4191341254743524,
+          0.0
+        ],
+        [
+          -0.00012210093987397507,
+          0.13462004135464464
+        ],
+        [
+          -0.00012210093987397507,
+          -0.13462004135464464
+        ]
+      ],
+      "shooting_residual_inf": 6.661338147750939e-16,
+      "physical_min_state": 0.13051717845309024,
+      "min_rate": 0.538014590331418,
+      "max_rate": 0.6443108336399598,
+      "local_prediction_delta_I": 0.0006861546420653536,
+      "local_delta_I_error": 2.3454123149246886e-05
+    },
+    {
+      "arm": "native",
+      "rho": 0.04,
+      "I": -0.069081469554597,
+      "delta_I": 0.0016056909367142963,
+      "initial_state": [
+        0.6690872951803661,
+        0.14406780188126428,
+        0.1982349947714476
+      ],
+      "period": 47.317722408478566,
+      "period_ratio_H": 1.0131831418068853,
+      "period_seconds": 0.4731772240847857,
+      "rate_min": 0.5112139162318442,
+      "rate_max": 0.6707758811399358,
+      "rate_pp": 0.1595619649080916,
+      "availability_mean": 0.2149353973594658,
+      "availability_eq": 0.212782638751122,
+      "firing_rate_mean": 0.5872170329530436,
+      "firing_rate_eq": 0.5919410462201364,
+      "firing_rate_mean_minus_eq": -0.004724013267092819,
+      "synaptic_release_drive_mean": 0.15701292052810684,
+      "synaptic_release_drive_eq": 0.15744347224977562,
+      "synaptic_release_drive_mean_minus_eq": -0.00043055172166878153,
+      "release_drive_proxy_mean": 0.12561033642248548,
+      "release_drive_proxy_eq": 0.1259547777998205,
+      "release_drive_proxy_mean_minus_eq": -0.0003444413773350252,
+      "release_drive_proxy_mean_shift_per_rho2": -0.21527586083439076,
+      "exact_mean_cycle_identity_D": 0.0,
+      "availability_clock_identity_rhs": null,
+      "availability_clock_identity_difference": null,
+      "mean_cycle_identity_D_per_rho2": 0.0,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5112139162318442,
+          0.6707758811399358
+        ],
+        "synaptic_state_s": [
+          0.12779255917968688,
+          0.14461825914007292
+        ],
+        "availability_d": [
+          0.1964814698710097,
+          0.23374477526146645
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.0021527586083437966,
+      "state_means": [
+        0.5872170329530436,
+        0.1356647452737468,
+        0.2149353973594658
+      ],
+      "equilibrium": [
+        0.5919410462201364,
+        0.13602692142169634,
+        0.212782638751122
+      ],
+      "mean_state_minus_eq": [
+        -0.004724013267092819,
+        -0.00036217614794953334,
+        0.0021527586083437966
+      ],
+      "floquet_all": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.027258477807461,
+          0.0
+        ],
+        [
+          0.9999999999999992,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.027258477807461,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 1.027258477807461,
+      "liouville_transverse_multiplier": 6.989028234434366e-30,
+      "liouville_log_determinant": -67.10631768383276,
+      "direct_transverse_eigenvalue": [
+        0.0,
+        0.0
+      ],
+      "max_nontrivial_modulus": 1.027258477807461,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4189215420669328,
+          0.0
+        ],
+        [
+          -0.00027620696902816,
+          0.13472373406789329
+        ],
+        [
+          -0.00027620696902816,
+          -0.13472373406789329
+        ]
+      ],
+      "shooting_residual_inf": 3.3306690738754696e-15,
+      "physical_min_state": 0.12779255917968688,
+      "min_rate": 0.5112139162318442,
+      "max_rate": 0.6707758811399358,
+      "local_prediction_delta_I": 0.0015059635491146417,
+      "local_delta_I_error": 9.97273875996546e-05
+    },
+    {
+      "arm": "availability",
+      "rho": 0.008,
+      "I": -0.0708090310291466,
+      "delta_I": -0.00012187053783530022,
+      "initial_state": [
+        0.6067441000490064,
+        0.1376017919715203,
+        0.21007648994565764
+      ],
+      "period": 46.71514946718289,
+      "period_ratio_H": 1.0002806453477495,
+      "period_seconds": 0.4671514946718289,
+      "rate_min": 0.5758065510562308,
+      "rate_max": 0.6067587969370029,
+      "rate_pp": 0.030952245880772056,
+      "availability_mean": 0.21303837411661666,
+      "availability_eq": 0.21298257381905794,
+      "firing_rate_mean": 0.591197824080135,
+      "firing_rate_eq": 0.5912351697652505,
+      "firing_rate_mean_minus_eq": -3.7345685115486305e-05,
+      "synaptic_release_drive_mean": 0.15740671882965016,
+      "synaptic_release_drive_eq": 0.15740348523618838,
+      "synaptic_release_drive_mean_minus_eq": 3.2335934617711004e-06,
+      "release_drive_proxy_mean": 0.1259253750637201,
+      "release_drive_proxy_eq": 0.12592278818895072,
+      "release_drive_proxy_mean_minus_eq": 2.5868747693669203e-06,
+      "release_drive_proxy_mean_shift_per_rho2": 0.04041991827135813,
+      "exact_mean_cycle_identity_D": 1.1514922378746961e-05,
+      "availability_clock_identity_rhs": 1.1514922378787187e-05,
+      "availability_clock_identity_difference": -4.0225594665106723e-17,
+      "mean_cycle_identity_D_per_rho2": 0.17992066216792127,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5758065510562308,
+          0.6067587969370029
+        ],
+        "synaptic_state_s": [
+          0.13439589501644253,
+          0.13762792008765648
+        ],
+        "availability_d": [
+          0.20948806928288388,
+          0.21662479472967983
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 5.58002975587224e-05,
+      "state_means": [
+        0.591197824080135,
+        0.13599797485240184,
+        0.21303837411661666
+      ],
+      "equilibrium": [
+        0.5912351697652505,
+        0.13599707210495177,
+        0.21298257381905794
+      ],
+      "mean_state_minus_eq": [
+        -3.7345685115486305e-05,
+        9.027474500711286e-07,
+        5.58002975587224e-05
+      ],
+      "floquet_all": [
+        [
+          -1.4401643378698453e-16,
+          0.0
+        ],
+        [
+          0.998507973698541,
+          0.0
+        ],
+        [
+          0.9999999999997232,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          -1.4401643378698453e-16,
+          0.0
+        ],
+        [
+          0.998507973698541,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 0.998507973698541,
+      "liouville_transverse_multiplier": 1.6056486562479576e-29,
+      "liouville_log_determinant": -66.30293301517693,
+      "direct_transverse_eigenvalue": [
+        -1.4401643378698453e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 0.998507973698541,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4193339140681065,
+          0.0
+        ],
+        [
+          1.5981281594486425e-05,
+          0.13452788175821215
+        ],
+        [
+          1.5981281594486425e-05,
+          -0.13452788175821215
+        ]
+      ],
+      "shooting_residual_inf": 2.6645352591003757e-15,
+      "physical_min_state": 0.13439589501644253,
+      "min_rate": 0.5758065510562308,
+      "max_rate": 0.6067587969370029,
+      "local_prediction_delta_I": -0.00012244151137429105,
+      "local_delta_I_error": 5.709735389908266e-07
+    },
+    {
+      "arm": "availability",
+      "rho": 0.012,
+      "I": -0.07096101749578027,
+      "delta_I": -0.0002738570044689692,
+      "initial_state": [
+        0.6144314863260699,
+        0.13840173244082318,
+        0.20864086544096402
+      ],
+      "period": 46.73152899962499,
+      "period_ratio_H": 1.0006313694590614,
+      "period_seconds": 0.46731528999624994,
+      "rate_min": 0.5680784096470194,
+      "rate_max": 0.6144808112527159,
+      "rate_pp": 0.04640240160569653,
+      "availability_mean": 0.21312574509067314,
+      "availability_eq": 0.21300020316487744,
+      "firing_rate_mean": 0.5910888737671669,
+      "firing_rate_eq": 0.5911729924320707,
+      "firing_rate_mean_minus_eq": -8.411866490376507e-05,
+      "synaptic_release_drive_mean": 0.1574072120078991,
+      "synaptic_release_drive_eq": 0.1573999593670245,
+      "synaptic_release_drive_mean_minus_eq": 7.252640874588767e-06,
+      "release_drive_proxy_mean": 0.12592576960631927,
+      "release_drive_proxy_eq": 0.1259199674936196,
+      "release_drive_proxy_mean_minus_eq": 5.80211269965436e-06,
+      "release_drive_proxy_mean_shift_per_rho2": 0.04029244930315528,
+      "exact_mean_cycle_identity_D": 2.5888820826963643e-05,
+      "availability_clock_identity_rhs": 2.5888820826997365e-05,
+      "availability_clock_identity_difference": -3.3722075696088205e-17,
+      "mean_cycle_identity_D_per_rho2": 0.1797834779650253,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5680784096470194,
+          0.6144808112527159
+        ],
+        "synaptic_state_s": [
+          0.13360398534822865,
+          0.13845160421537112
+        ],
+        "availability_d": [
+          0.20781327110261577,
+          0.218519433958713
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.0001255419257956969,
+      "state_means": [
+        0.5910888737671669,
+        0.1359964551200925,
+        0.21312574509067314
+      ],
+      "equilibrium": [
+        0.5911729924320707,
+        0.13599444003186734,
+        0.21300020316487744
+      ],
+      "mean_state_minus_eq": [
+        -8.411866490376507e-05,
+        2.0150882251712687e-06,
+        0.0001255419257956969
+      ],
+      "floquet_all": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9966490623672671,
+          0.0
+        ],
+        [
+          0.9999999999999827,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9966490623672671,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 0.9966490623672671,
+      "liouville_transverse_multiplier": 1.5716705903118515e-29,
+      "liouville_log_determinant": -66.32618513752443,
+      "direct_transverse_eigenvalue": [
+        0.0,
+        0.0
+      ],
+      "max_nontrivial_modulus": 0.9966490623672671,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4193730724237406,
+          0.0
+        ],
+        [
+          3.591304632877485e-05,
+          0.13451563405728298
+        ],
+        [
+          3.591304632877485e-05,
+          -0.13451563405728298
+        ]
+      ],
+      "shooting_residual_inf": 9.992007221626409e-16,
+      "physical_min_state": 0.13360398534822865,
+      "min_rate": 0.5680784096470194,
+      "max_rate": 0.6144808112527159,
+      "local_prediction_delta_I": -0.0002754934005921583,
+      "local_delta_I_error": 1.63639612318911e-06
+    },
+    {
+      "arm": "availability",
+      "rho": 0.018,
+      "I": -0.07130293789497887,
+      "delta_I": -0.0006157774036675695,
+      "initial_state": [
+        0.6259039621425985,
+        0.13960018453315767,
+        0.20650015199480046
+      ],
+      "period": 46.76851630231511,
+      "period_ratio_H": 1.0014233541455395,
+      "period_seconds": 0.46768516302315116,
+      "rate_min": 0.5564751798071089,
+      "rate_max": 0.626069049608372,
+      "rate_pp": 0.06959386980126303,
+      "availability_mean": 0.21332294662936258,
+      "availability_eq": 0.21303988695351034,
+      "firing_rate_mean": 0.5908429151004965,
+      "firing_rate_eq": 0.5910330684456064,
+      "firing_rate_mean_minus_eq": -0.00019015334510996684,
+      "synaptic_release_drive_mean": 0.15740826110516423,
+      "synaptic_release_drive_eq": 0.1573920226092979,
+      "synaptic_release_drive_mean_minus_eq": 1.6238495866321978e-05,
+      "release_drive_proxy_mean": 0.1259266088841314,
+      "release_drive_proxy_eq": 0.12591361808743834,
+      "release_drive_proxy_mean_minus_eq": 1.2990796693063134e-05,
+      "release_drive_proxy_mean_shift_per_rho2": 0.0400950515217998,
+      "exact_mean_cycle_identity_D": 5.8280344829408914e-05,
+      "availability_clock_identity_rhs": 5.828034482943105e-05,
+      "availability_clock_identity_difference": -2.2138053109438394e-17,
+      "mean_cycle_identity_D_per_rho2": 0.1798776074981757,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5564751798071089,
+          0.626069049608372
+        ],
+        "synaptic_state_s": [
+          0.13242451664187177,
+          0.1397026932985806
+        ],
+        "availability_d": [
+          0.20537394033900552,
+          0.22145486708594614
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.00028305967585223746,
+      "state_means": [
+        0.5908429151004965,
+        0.1359929775038793,
+        0.21332294662936258
+      ],
+      "equilibrium": [
+        0.5910330684456064,
+        0.13598851515708857,
+        0.21303988695351034
+      ],
+      "mean_state_minus_eq": [
+        -0.00019015334510996684,
+        4.462346790717886e-06,
+        0.00028305967585223746
+      ],
+      "floquet_all": [
+        [
+          -1.1102230246251565e-16,
+          0.0
+        ],
+        [
+          0.9924744795450052,
+          0.0
+        ],
+        [
+          0.9999999999999474,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          -1.1102230246251565e-16,
+          0.0
+        ],
+        [
+          0.9924744795450052,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 0.9924744795450052,
+      "liouville_transverse_multiplier": 1.497550162521937e-29,
+      "liouville_log_determinant": -66.37869112892658,
+      "direct_transverse_eigenvalue": [
+        -1.1102230246251565e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 0.9924744795450052,
+      "equilibrium_eigenvalues": [
+        [
+          -1.419461175536282,
+          0.0
+        ],
+        [
+          8.075827837153438e-05,
+          0.134488055576838
+        ],
+        [
+          8.075827837153438e-05,
+          -0.134488055576838
+        ]
+      ],
+      "shooting_residual_inf": 2.55351295663786e-15,
+      "physical_min_state": 0.13242451664187177,
+      "min_rate": 0.5564751798071089,
+      "max_rate": 0.626069049608372,
+      "local_prediction_delta_I": -0.0006198601513323493,
+      "local_delta_I_error": 4.0827476647797845e-06
+    },
+    {
+      "arm": "availability",
+      "rho": 0.027,
+      "I": -0.07207514868420968,
+      "delta_I": -0.0013879881928983845,
+      "initial_state": [
+        0.6429656685059975,
+        0.1413951140744497,
+        0.20331754225974447
+      ],
+      "period": 46.85276555155498,
+      "period_ratio_H": 1.0032273276821955,
+      "period_seconds": 0.4685276555155498,
+      "rate_min": 0.5389878113207799,
+      "rate_max": 0.6435164856567599,
+      "rate_pp": 0.10452867433598001,
+      "availability_mean": 0.21377164336792287,
+      "availability_eq": 0.21312963061573434,
+      "firing_rate_mean": 0.5902830205592536,
+      "firing_rate_eq": 0.5907168268333121,
+      "firing_rate_mean_minus_eq": -0.00043380627405842365,
+      "synaptic_release_drive_mean": 0.15741031769683952,
+      "synaptic_release_drive_eq": 0.15737407387685312,
+      "synaptic_release_drive_mean_minus_eq": 3.624381998640347e-05,
+      "release_drive_proxy_mean": 0.1259282541574716,
+      "release_drive_proxy_eq": 0.1258992591014825,
+      "release_drive_proxy_mean_minus_eq": 2.8995055989106122e-05,
+      "release_drive_proxy_mean_shift_per_rho2": 0.03977373935405504,
+      "exact_mean_cycle_identity_D": 0.0001317170963392733,
+      "availability_clock_identity_rhs": 0.00013171709633928274,
+      "availability_clock_identity_difference": -9.432558900623889e-18,
+      "mean_cycle_identity_D_per_rho2": 0.18068188798254228,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5389878113207799,
+          0.6435164856567599
+        ],
+        "synaptic_state_s": [
+          0.13066572968093612,
+          0.14162394302829934
+        ],
+        "availability_d": [
+          0.20186098631109275,
+          0.2260961190823164
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.000642012752188531,
+      "state_means": [
+        0.5902830205592536,
+        0.13598481984893154,
+        0.21377164336792287
+      ],
+      "equilibrium": [
+        0.5907168268333121,
+        0.13597511593611006,
+        0.21312963061573434
+      ],
+      "mean_state_minus_eq": [
+        -0.00043380627405842365,
+        9.703912821484861e-06,
+        0.000642012752188531
+      ],
+      "floquet_all": [
+        [
+          -1.1102230246251565e-16,
+          0.0
+        ],
+        [
+          0.9830839097735047,
+          0.0
+        ],
+        [
+          0.9999999999999718,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          -1.1102230246251565e-16,
+          0.0
+        ],
+        [
+          0.9830839097735047,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 0.9830839097735047,
+      "liouville_transverse_multiplier": 1.3414389669658449e-29,
+      "liouville_log_determinant": -66.49828560465974,
+      "direct_transverse_eigenvalue": [
+        -1.1102230246251565e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 0.9830839097735047,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4196602004754806,
+          0.0
+        ],
+        [
+          0.00018206562121446867,
+          0.1344256427469814
+        ],
+        [
+          0.00018206562121446867,
+          -0.1344256427469814
+        ]
+      ],
+      "shooting_residual_inf": 6.661338147750939e-16,
+      "physical_min_state": 0.13066572968093612,
+      "min_rate": 0.5389878113207799,
+      "max_rate": 0.6435164856567599,
+      "local_prediction_delta_I": -0.0013946853404978032,
+      "local_delta_I_error": 6.697147599418751e-06
+    },
+    {
+      "arm": "availability",
+      "rho": 0.04,
+      "I": -0.07375851174961051,
+      "delta_I": -0.0030713512582992153,
+      "initial_state": [
+        0.6672476673730873,
+        0.14398344258815385,
+        0.1987814449039138
+      ],
+      "period": 47.03995612610384,
+      "period_ratio_H": 1.0072355158363249,
+      "period_seconds": 0.4703995612610384,
+      "rate_min": 0.5133748845088189,
+      "rate_max": 0.6690125622959391,
+      "rate_pp": 0.15563767778712023,
+      "availability_mean": 0.21476619163348482,
+      "availability_eq": 0.21332584271734656,
+      "firing_rate_mean": 0.5890407676796904,
+      "firing_rate_eq": 0.5900263351215143,
+      "firing_rate_mean_minus_eq": -0.0009855674418238758,
+      "synaptic_release_drive_mean": 0.15741324243108357,
+      "synaptic_release_drive_eq": 0.1573348314565307,
+      "synaptic_release_drive_mean_minus_eq": 7.841097455285606e-05,
+      "release_drive_proxy_mean": 0.12593059394486686,
+      "release_drive_proxy_eq": 0.12586786516522455,
+      "release_drive_proxy_mean_minus_eq": 6.272877964230705e-05,
+      "release_drive_proxy_mean_shift_per_rho2": 0.03920548727644191,
+      "exact_mean_cycle_identity_D": 0.00029318460622443365,
+      "availability_clock_identity_rhs": 0.0002931846062244137,
+      "availability_clock_identity_difference": 1.9949319973733282e-17,
+      "mean_cycle_identity_D_per_rho2": 0.18324037889027103,
+      "cycle_state_bounds": {
+        "firing_rate_r": [
+          0.5133748845088189,
+          0.6690125622959391
+        ],
+        "synaptic_state_s": [
+          0.128121811367699,
+          0.14452550215575163
+        ],
+        "availability_d": [
+          0.19704982347141664,
+          0.23340567609921095
+        ]
+      },
+      "direct_transverse_precision_limited": true,
+      "resource_mean_minus_eq": 0.0014403489161382566,
+      "state_means": [
+        0.5890407676796904,
+        0.13596552808417542,
+        0.21476619163348482
+      ],
+      "equilibrium": [
+        0.5900263351215143,
+        0.13594581894551766,
+        0.21332584271734656
+      ],
+      "mean_state_minus_eq": [
+        -0.0009855674418238758,
+        1.9709138657758585e-05,
+        0.0014403489161382566
+      ],
+      "floquet_all": [
+        [
+          1.1102230246251565e-16,
+          0.0
+        ],
+        [
+          0.9627934248941761,
+          0.0
+        ],
+        [
+          0.9999999999999752,
+          0.0
+        ]
+      ],
+      "floquet_nontrivial": [
+        [
+          1.1102230246251565e-16,
+          0.0
+        ],
+        [
+          0.9627934248941761,
+          0.0
+        ]
+      ],
+      "radial_multiplier": 0.9627934248941761,
+      "liouville_transverse_multiplier": 1.0501056466711293e-29,
+      "liouville_log_determinant": -66.76399332408882,
+      "direct_transverse_eigenvalue": [
+        1.1102230246251565e-16,
+        0.0
+      ],
+      "max_nontrivial_modulus": 0.9627934248941761,
+      "equilibrium_eigenvalues": [
+        [
+          -1.4200942925330837,
+          0.0
+        ],
+        [
+          0.00040303589204976125,
+          0.134288969321257
+        ],
+        [
+          0.00040303589204976125,
+          -0.134288969321257
+        ]
+      ],
+      "shooting_residual_inf": 6.661338147750939e-16,
+      "physical_min_state": 0.128121811367699,
+      "min_rate": 0.5133748845088189,
+      "max_rate": 0.6690125622959391,
+      "local_prediction_delta_I": -0.003061037784357304,
+      "local_delta_I_error": -1.03134739419114e-05
+    }
+  ]
+}

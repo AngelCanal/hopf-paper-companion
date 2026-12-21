@@ -1,0 +1,550 @@
+{
+  "study": "Cortes high-rate Hopf, full-field periodic branches at fixed calibration",
+  "source": "Cortes et al. (2013), Table S1/Fig. 2; constants and exact symbolic fields and Jacobians are reused from reproduction/cortes_tm_clock_factorial/availability/availability_clock.py",
+  "calibration": {
+    "E_H_Hz": 7.301875888218465,
+    "I0_H_Hz": -1.1510593969186687,
+    "x_H": 0.45007448427376245,
+    "u_H": 0.8366716157774252,
+    "fixed_k": 2.221854459520393,
+    "omega_rad_s": 19.365035403498158,
+    "tauE_s": 0.013,
+    "tauD_s": 0.2
+  },
+  "unfolding": "I0 varied on the nearby high-rate equilibrium branch; availability clock calibration k frozen at high-rate Hopf. Native facilitation retained.",
+  "method": "Full three-state periodic shooting varies every initial-state coordinate, period and I0. Flow closure and fixed Hopf-mode phase/radius conditions are solved with DOP853; the full variational equation gives Floquet multipliers. Matched rows fix each input offset and solve for the mode radius.",
+  "balance_identity": "D=<E x u>-(1-<x>)/tauD. Native D=0; availability D=<s^2/(1+s)>/tauD with s=x_dot/((k/tauD)x).",
+  "validation": {
+    "closure_inf_max": 6.217248937900877e-15,
+    "matched_input_residual_max_Hz": 2.220446049250313e-16,
+    "all_physical_bounds_ok": true,
+    "period_guard": "Every cycle period is between 0.7 and 1.3 times 2 pi / omega_H; all mode radii are positive.",
+    "tolerance": {
+      "rtol": 3e-12,
+      "atol": 2e-14,
+      "max_step": "T/120"
+    },
+    "tight_convergence_at_6e-5_Hz": [
+      {
+        "arm": "N",
+        "offset_Hz": 6e-05,
+        "tighter_rtol": 1e-13,
+        "tighter_atol": 5e-15,
+        "tighter_max_step": "T/180",
+        "period_abs_difference_s": 1.7985612998927536e-14,
+        "rate_peak_to_peak_abs_difference_Hz": 4.909761486260322e-11,
+        "radial_multiplier_abs_difference": 3.5922376184771565e-12
+      },
+      {
+        "arm": "A",
+        "offset_Hz": 6e-05,
+        "tighter_rtol": 1e-13,
+        "tighter_atol": 5e-15,
+        "tighter_max_step": "T/180",
+        "period_abs_difference_s": 3.219646771412954e-15,
+        "rate_peak_to_peak_abs_difference_Hz": 1.1008793876499112e-10,
+        "radial_multiplier_abs_difference": 6.583622536027178e-14
+      }
+    ]
+  },
+  "rows": [
+    {
+      "arm": "N",
+      "rho": 0.07705464209323314,
+      "I0_Hz": -1.1510393969186687,
+      "delta_I0_Hz": 1.999999999990898e-05,
+      "initial_state_E_x_u": [
+        7.456006408008319,
+        0.4488245727098541,
+        0.8367275809295736
+      ],
+      "period_seconds": 0.32447538532806386,
+      "period_ratio_H": 1.0000464759907277,
+      "E_min_Hz": 7.1498109509824035,
+      "E_max_Hz": 7.456015268212069,
+      "E_peak_to_peak_Hz": 0.3062043172296658,
+      "x_bounds": [
+        0.44749534303993627,
+        0.45267784971515146
+      ],
+      "u_bounds": [
+        0.836284999289242,
+        0.837051495399052
+      ],
+      "mean_release_drive_E_x_u": 2.749561261248036,
+      "equilibrium_release_drive_E_x_u": 2.7496370933362106,
+      "mean_release_drive_minus_eq": -7.583208817463216e-05,
+      "mean_release_drive_shift_per_rho2": -0.012771896783928255,
+      "mean_state_E_x_u": [
+        7.301725907908137,
+        0.45008774775039245,
+        0.8366685941022459
+      ],
+      "equilibrium_state_E_x_u": [
+        7.301924719974353,
+        0.45007258133275774,
+        0.8366724531869943
+      ],
+      "mean_state_minus_eq_E_x_u": [
+        -0.00019881206621530367,
+        1.516641763471549e-05,
+        -3.859084748425445e-06
+      ],
+      "mean_cycle_balance_D": -1.7763568394002505e-15,
+      "mean_cycle_balance_D_per_rho2": -2.991800272201204e-13,
+      "availability_balance_rhs_A": null,
+      "availability_balance_D_minus_rhs_A": null,
+      "radial_floquet_multiplier": 1.000098931019461,
+      "transverse_floquet_multiplier": 0.4237481968511314,
+      "all_floquet_multipliers": [
+        [
+          0.4237481968511314,
+          0.0
+        ],
+        [
+          1.000098931019461,
+          0.0
+        ],
+        [
+          1.0000000000050109,
+          0.0
+        ]
+      ],
+      "equilibrium_eigenvalues_per_s": [
+        [
+          -0.00015258310094568017,
+          19.365166838483763
+        ],
+        [
+          -0.00015258310094568017,
+          -19.365166838483763
+        ],
+        [
+          -2.6462250774391975,
+          0.0
+        ]
+      ],
+      "shooting_closure_inf": 1.3322676295501878e-15,
+      "cycle_physical_bounds_ok": true,
+      "requested_I0_Hz": -1.1510393969186687,
+      "matched_input_residual_Hz": 0.0,
+      "local_rho_prediction": 0.07652393729170795,
+      "matched_abs_delta_I0_Hz": 2e-05
+    },
+    {
+      "arm": "A",
+      "rho": 0.062335991404626805,
+      "I0_Hz": -1.1510793969186686,
+      "delta_I0_Hz": -1.999999999990898e-05,
+      "initial_state_E_x_u": [
+        7.4265286587369905,
+        0.44905977298091126,
+        0.8367274371508823
+      ],
+      "period_seconds": 0.3244639237937634,
+      "period_ratio_H": 1.0000111510708571,
+      "E_min_Hz": 7.179332818550462,
+      "E_max_Hz": 7.426533466303866,
+      "E_peak_to_peak_Hz": 0.2472006477534041,
+      "x_bounds": [
+        0.4479838306351337,
+        0.4521674306983076
+      ],
+      "u_bounds": [
+        0.836370336034324,
+        0.8369890890366644
+      ],
+      "mean_release_drive_E_x_u": 2.7497906787822717,
+      "equilibrium_release_drive_E_x_u": 2.74961806374361,
+      "mean_release_drive_minus_eq": 0.00017261503866183858,
+      "mean_release_drive_shift_per_rho2": 0.04442228436803706,
+      "mean_state_E_x_u": [
+        7.302373888843877,
+        0.4500746832660852,
+        0.8366798625012996
+      ],
+      "equilibrium_state_E_x_u": [
+        7.301827055918761,
+        0.450076387251278,
+        0.8366707783499427
+      ],
+      "mean_state_minus_eq_E_x_u": [
+        0.0005468329251163695,
+        -1.7039851928357663e-06,
+        9.084151356808512e-06
+      ],
+      "mean_cycle_balance_D": 0.00016409511269754873,
+      "mean_cycle_balance_D_per_rho2": 0.042229691086974476,
+      "availability_balance_rhs_A": 0.00016409511269519043,
+      "availability_balance_D_minus_rhs_A": 2.358302355481845e-15,
+      "radial_floquet_multiplier": 0.9999166025237138,
+      "transverse_floquet_multiplier": 0.4237422936502644,
+      "all_floquet_multipliers": [
+        [
+          0.4237422936502644,
+          0.0
+        ],
+        [
+          0.9999166025237138,
+          0.0
+        ],
+        [
+          1.0000000000002938,
+          0.0
+        ]
+      ],
+      "equilibrium_eigenvalues_per_s": [
+        [
+          0.00012850353205084986,
+          19.364949263627327
+        ],
+        [
+          0.00012850353205084986,
+          -19.364949263627327
+        ],
+        [
+          -2.646185942946836,
+          0.0
+        ]
+      ],
+      "shooting_closure_inf": 6.217248937900877e-15,
+      "cycle_physical_bounds_ok": true,
+      "requested_I0_Hz": -1.1510793969186686,
+      "matched_input_residual_Hz": 0.0,
+      "local_rho_prediction": 0.06181001244922986,
+      "matched_abs_delta_I0_Hz": 2e-05
+    },
+    {
+      "arm": "N",
+      "rho": 0.13421345985458147,
+      "I0_Hz": -1.1509993969186687,
+      "delta_I0_Hz": 5.999999999994898e-05,
+      "initial_state_E_x_u": [
+        7.570394809196198,
+        0.44789586452070995,
+        0.836768657260401
+      ],
+      "period_seconds": 0.3245056373780284,
+      "period_ratio_H": 1.000139714052308,
+      "E_min_Hz": 7.039545974701213,
+      "E_max_Hz": 7.5704413681705836,
+      "E_peak_to_peak_Hz": 0.530895393469371,
+      "x_bounds": [
+        0.4456181184079289,
+        0.4546036720688434
+      ],
+      "u_bounds": [
+        0.8359969821829913,
+        0.8373259937827106
+      ],
+      "mean_release_drive_E_x_u": 2.7494281994855236,
+      "equilibrium_release_drive_E_x_u": 2.7496561221986275,
+      "mean_release_drive_minus_eq": -0.00022792271310390078,
+      "mean_release_drive_shift_per_rho2": -0.012653056921859472,
+      "mean_state_E_x_u": [
+        7.3014249065527075,
+        0.45011436010289485,
+        0.8366625299024816
+      ],
+      "equilibrium_state_E_x_u": [
+        7.302022381854785,
+        0.45006877556027436,
+        0.8366741279523969
+      ],
+      "mean_state_minus_eq_E_x_u": [
+        -0.0005974753020776546,
+        4.55845426204915e-05,
+        -1.1598049915351183e-05
+      ],
+      "mean_cycle_balance_D": -1.7763568394002505e-15,
+      "mean_cycle_balance_D_per_rho2": -9.861388492782506e-14,
+      "availability_balance_rhs_A": null,
+      "availability_balance_D_minus_rhs_A": null,
+      "radial_floquet_multiplier": 1.0002962861473574,
+      "transverse_floquet_multiplier": 0.42372523365503256,
+      "all_floquet_multipliers": [
+        [
+          0.42372523365503256,
+          0.0
+        ],
+        [
+          1.0002962861473574,
+          0.0
+        ],
+        [
+          1.000000000000564,
+          0.0
+        ]
+      ],
+      "equilibrium_eigenvalues_per_s": [
+        [
+          -0.00045774367397388716,
+          19.365429697497515
+        ],
+        [
+          -0.00045774367397388716,
+          -19.365429697497515
+        ],
+        [
+          -2.646263019109044,
+          0.0
+        ]
+      ],
+      "shooting_closure_inf": 1.7763568394002505e-15,
+      "cycle_physical_bounds_ok": true,
+      "requested_I0_Hz": -1.1509993969186687,
+      "matched_input_residual_Hz": 0.0,
+      "local_rho_prediction": 0.1325433473844529,
+      "matched_abs_delta_I0_Hz": 6e-05
+    },
+    {
+      "arm": "A",
+      "rho": 0.10862837410370976,
+      "I0_Hz": -1.1511193969186686,
+      "delta_I0_Hz": -5.999999999994898e-05,
+      "initial_state_E_x_u": [
+        7.519098106449791,
+        0.4483004868997541,
+        0.8367818519940101
+      ],
+      "period_seconds": 0.3244711570830441,
+      "period_ratio_H": 1.0000334443657637,
+      "E_min_Hz": 7.090970569352951,
+      "E_max_Hz": 7.519123531231725,
+      "E_peak_to_peak_Hz": 0.42815296187877383,
+      "x_bounds": [
+        0.44645531858230514,
+        0.45370052652047516
+      ],
+      "u_bounds": [
+        0.8361601069644413,
+        0.837231690188751
+      ],
+      "mean_release_drive_E_x_u": 2.7501167831893882,
+      "equilibrium_release_drive_E_x_u": 2.74959903342076,
+      "mean_release_drive_minus_eq": 0.000517749768628395,
+      "mean_release_drive_shift_per_rho2": 0.04387663922245398,
+      "mean_state_E_x_u": [
+        7.303369588647119,
+        0.45007508175679095,
+        0.8366963482388599
+      ],
+      "equilibrium_state_E_x_u": [
+        7.3017293896878215,
+        0.4500801933158478,
+        0.8366691034412358
+      ],
+      "mean_state_minus_eq_E_x_u": [
+        0.0016401989592971233,
+        -5.11155905685845e-06,
+        2.7244797624059736e-05
+      ],
+      "mean_cycle_balance_D": 0.000492191973342937,
+      "mean_cycle_balance_D_per_rho2": 0.04171074706564602,
+      "availability_balance_rhs_A": 0.0004921919733427202,
+      "availability_balance_D_minus_rhs_A": 2.1673201427985234e-16,
+      "radial_floquet_multiplier": 0.9997497512332822,
+      "transverse_floquet_multiplier": 0.42370758385523477,
+      "all_floquet_multipliers": [
+        [
+          0.42370758385523477,
+          0.0
+        ],
+        [
+          0.9997497512332822,
+          0.0
+        ],
+        [
+          0.9999999999998681,
+          0.0
+        ]
+      ],
+      "equilibrium_eigenvalues_per_s": [
+        [
+          0.00038551541711751014,
+          19.36477697486189
+        ],
+        [
+          0.00038551541711751014,
+          -19.36477697486189
+        ],
+        [
+          -2.6461456155272485,
+          0.0
+        ]
+      ],
+      "shooting_closure_inf": 2.7755575615628914e-16,
+      "cycle_physical_bounds_ok": true,
+      "requested_I0_Hz": -1.1511193969186686,
+      "matched_input_residual_Hz": 0.0,
+      "local_rho_prediction": 0.10705808197853092,
+      "matched_abs_delta_I0_Hz": 6e-05
+    },
+    {
+      "arm": "N",
+      "rho": 0.21402345898847866,
+      "I0_Hz": -1.1509093969186688,
+      "delta_I0_Hz": 0.00014999999999987246,
+      "initial_state_E_x_u": [
+        7.730188041258331,
+        0.4465970789425539,
+        0.836825364585907
+      ],
+      "period_seconds": 0.324574163629308,
+      "period_ratio_H": 1.0003509147757026,
+      "E_min_Hz": 6.88903496944856,
+      "E_max_Hz": 7.730375106165571,
+      "E_peak_to_peak_Hz": 0.8413401367170108,
+      "x_bounds": [
+        0.4430457039021086,
+        0.45728616509084324
+      ],
+      "u_bounds": [
+        0.8355929720948293,
+        0.8376993641988579
+      ],
+      "mean_release_drive_E_x_u": 2.7491266984066134,
+      "equilibrium_release_drive_E_x_u": 2.7496989344696634,
+      "mean_release_drive_minus_eq": -0.0005722360630500134,
+      "mean_release_drive_shift_per_rho2": -0.012492589418120231,
+      "mean_state_E_x_u": [
+        7.300742505654843,
+        0.45017466031867687,
+        0.8366487823203146
+      ],
+      "equilibrium_state_E_x_u": [
+        7.302242113133823,
+        0.45006021310606725,
+        0.8366778959126203
+      ],
+      "mean_state_minus_eq_E_x_u": [
+        -0.0014996074789799252,
+        0.0001144472126096141,
+        -2.911359230572952e-05
+      ],
+      "mean_cycle_balance_D": -1.7763568394002505e-15,
+      "mean_cycle_balance_D_per_rho2": -3.877996877096079e-14,
+      "availability_balance_rhs_A": null,
+      "availability_balance_D_minus_rhs_A": null,
+      "radial_floquet_multiplier": 1.0007378204136637,
+      "transverse_floquet_multiplier": 0.4236733079883842,
+      "all_floquet_multipliers": [
+        [
+          0.4236733079883842,
+          0.0
+        ],
+        [
+          1.0007378204136637,
+          0.0
+        ],
+        [
+          1.0000000000008318,
+          0.0
+        ]
+      ],
+      "equilibrium_eigenvalues_per_s": [
+        [
+          -0.0011443275249272133,
+          19.366021076867785
+        ],
+        [
+          -0.0011443275249272133,
+          -19.366021076867785
+        ],
+        [
+          -2.646348383180544,
+          0.0
+        ]
+      ],
+      "shooting_closure_inf": 1.4432899320127035e-15,
+      "cycle_physical_bounds_ok": true,
+      "requested_I0_Hz": -1.1509093969186686,
+      "matched_input_residual_Hz": 2.220446049250313e-16,
+      "local_rho_prediction": 0.20956943321889615,
+      "matched_abs_delta_I0_Hz": 0.00015
+    },
+    {
+      "arm": "A",
+      "rho": 0.17317181954220692,
+      "I0_Hz": -1.1512093969186687,
+      "delta_I0_Hz": -0.0001500000000000945,
+      "initial_state_E_x_u": [
+        7.648162488820378,
+        0.4472340044670984,
+        0.8368754273026566
+      ],
+      "period_seconds": 0.32448741802815007,
+      "period_ratio_H": 1.000083561267029,
+      "E_min_Hz": 6.971335383353157,
+      "E_max_Hz": 7.648265393948066,
+      "E_peak_to_peak_Hz": 0.6769300105949085,
+      "x_bounds": [
+        0.4443570080313962,
+        0.45580913957837466
+      ],
+      "u_bounds": [
+        0.8358853476026922,
+        0.8375792137953453
+      ],
+      "mean_release_drive_E_x_u": 2.75085005187225,
+      "equilibrium_release_drive_E_x_u": 2.7495562125240496,
+      "mean_release_drive_minus_eq": 0.0012938393482002652,
+      "mean_release_drive_shift_per_rho2": 0.04314454709740911,
+      "mean_state_E_x_u": [
+        7.305608447582644,
+        0.45007598082379985,
+        0.8367334036514822
+      ],
+      "equilibrium_state_E_x_u": [
+        7.301509632713634,
+        0.4500887574951901,
+        0.8366653346346205
+      ],
+      "mean_state_minus_eq_E_x_u": [
+        0.004098814869010425,
+        -1.2776671390268834e-05,
+        6.806901686173816e-05
+      ],
+      "mean_cycle_balance_D": 0.0012299559912491986,
+      "mean_cycle_balance_D_per_rho2": 0.041014283779517435,
+      "availability_balance_rhs_A": 0.0012299559912493055,
+      "availability_balance_D_minus_rhs_A": -1.0690233420707074e-16,
+      "radial_floquet_multiplier": 0.9993740624845846,
+      "transverse_floquet_multiplier": 0.42362952365290285,
+      "all_floquet_multipliers": [
+        [
+          0.42362952365290285,
+          0.0
+        ],
+        [
+          0.9993740624845846,
+          0.0
+        ],
+        [
+          0.9999999999999982,
+          0.0
+        ]
+      ],
+      "equilibrium_eigenvalues_per_s": [
+        [
+          0.0009638156626814443,
+          19.36438928114326
+        ],
+        [
+          0.0009638156626814443,
+          -19.36438928114326
+        ],
+        [
+          -2.646054873635746,
+          0.0
+        ]
+      ],
+      "shooting_closure_inf": 5.329070518200751e-15,
+      "cycle_physical_bounds_ok": true,
+      "requested_I0_Hz": -1.1512093969186687,
+      "matched_input_residual_Hz": 0.0,
+      "local_rho_prediction": 0.16927369049059166,
+      "matched_abs_delta_I0_Hz": 0.00015
+    }
+  ]
+}

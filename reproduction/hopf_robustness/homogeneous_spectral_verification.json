@@ -1,0 +1,991 @@
+{
+  "scope": "Homogeneous e=0, X=8, all 48 previously frozen graph draws; no new graphs or perturbation outcomes.",
+  "formula": "For each rho in eig(P), include one -1 and roots of lambda^2+A lambda+C=0, A=(a+1)(1-rho), C=a-(a+1)rho+(X+1)rho^2.",
+  "counts": {
+    "directed_2regular": {
+      "graphs": 24,
+      "stable_transverse_predicted": 5,
+      "stable_transverse_direct": 5,
+      "max_assignment_residual": 0.0002642574113608087,
+      "max_transverse_abscissa_error": 4.947431353485854e-15
+    },
+    "symmetric_connected_4regular": {
+      "graphs": 24,
+      "stable_transverse_predicted": 24,
+      "stable_transverse_direct": 24,
+      "max_assignment_residual": 5.46229728115577e-14,
+      "max_transverse_abscissa_error": 1.4210854715202004e-14
+    }
+  },
+  "max_full_spectrum_assignment_residual": 0.0002642574113608087,
+  "max_direct_vs_predicted_transverse_abscissa_error": 1.4210854715202004e-14,
+  "synchronous_l1_scaling_check": {
+    "motif_l1_native": -0.0151043378893,
+    "motif_l1_fixed": 0.00961185138408,
+    "n": 24,
+    "max_abs_graph_l1_minus_motif_over_n_native": 1.2906342661267445e-15,
+    "max_abs_graph_l1_minus_motif_over_n_fixed": 1.6414820891430537e-16
+  },
+  "rows": [
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 0,
+      "seed": 2026113000,
+      "P_eigenvalue_nearest_one": [
+        1.000000000000003,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.27940628343293006,
+      "direct_spectral_abscissa_transverse": 0.2794062834329276,
+      "max_full_spectrum_assignment_residual": 1.3100631690576847e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666663,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120529023,
+      "l1_fixed": 0.00040049380767009213
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 1,
+      "seed": 2026113001,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000004,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.13891611639549195,
+      "direct_spectral_abscissa_transverse": 0.138916116395491,
+      "max_full_spectrum_assignment_residual": 8.117881054159929e-08,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666663,
+        0.041666666666666685
+      ],
+      "l1_native": -0.0006293474120529097,
+      "l1_fixed": 0.0004004938076699958
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 2,
+      "seed": 2026113002,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000009,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.26703643127135956,
+      "direct_spectral_abscissa_transverse": 0.2670364312713565,
+      "max_full_spectrum_assignment_residual": 5.298943561715674e-06,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666666,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120528806,
+      "l1_fixed": 0.00040049380767010823
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 3,
+      "seed": 2026113003,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999997,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.08373003550928804,
+      "direct_spectral_abscissa_transverse": 0.08373003550928883,
+      "max_full_spectrum_assignment_residual": 1.7763568394002505e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120529066,
+      "l1_fixed": 0.00040049380767010324
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 4,
+      "seed": 2026113004,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000009,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.16962771816895317,
+      "direct_spectral_abscissa_transverse": 0.1696277181689525,
+      "max_full_spectrum_assignment_residual": 1.7746907235050534e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120529027,
+      "l1_fixed": 0.00040049380767003266
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 5,
+      "seed": 2026113005,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999989,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.07977019534272056,
+      "direct_spectral_abscissa_transverse": 0.079770195342722,
+      "max_full_spectrum_assignment_residual": 1.5410919384582508e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.041666666666666706
+      ],
+      "l1_native": -0.0006293474120528987,
+      "l1_fixed": 0.0004004938076701641
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 6,
+      "seed": 2026113006,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000036,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.11744146386686283,
+      "direct_spectral_abscissa_transverse": -0.11744146386686465,
+      "max_full_spectrum_assignment_residual": 2.655433864540791e-08,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666665,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120529004,
+      "l1_fixed": 0.0004004938076699863
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 7,
+      "seed": 2026113007,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999998,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.08147126965148588,
+      "direct_spectral_abscissa_transverse": 0.08147126965148495,
+      "max_full_spectrum_assignment_residual": 2.0041590425979745e-08,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666664,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120529156,
+      "l1_fixed": 0.00040049380766997016
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 8,
+      "seed": 2026113008,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000024,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.10240838579377431,
+      "direct_spectral_abscissa_transverse": -0.10240838579377425,
+      "max_full_spectrum_assignment_residual": 1.4528468632963898e-07,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.041666666666666706
+      ],
+      "l1_native": -0.0006293474120529173,
+      "l1_fixed": 0.0004004938076700552
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 9,
+      "seed": 2026113009,
+      "P_eigenvalue_nearest_one": [
+        1.0,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.025307763079695178,
+      "direct_spectral_abscissa_transverse": -0.025307763079695685,
+      "max_full_spectrum_assignment_residual": 0.0002642574113608087,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666665,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120528935,
+      "l1_fixed": 0.0004004938076700166
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 10,
+      "seed": 2026113010,
+      "P_eigenvalue_nearest_one": [
+        1.0,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.05995189934304945,
+      "direct_spectral_abscissa_transverse": 0.05995189934304841,
+      "max_full_spectrum_assignment_residual": 1.9138712208690403e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120528965,
+      "l1_fixed": 0.00040049380767009576
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 11,
+      "seed": 2026113011,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999992,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.009854171008346624,
+      "direct_spectral_abscissa_transverse": -0.009854171008351571,
+      "max_full_spectrum_assignment_residual": 2.4868995751603507e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120528915,
+      "l1_fixed": 0.000400493807670057
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 12,
+      "seed": 2026113012,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000018,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.3660845415945473,
+      "direct_spectral_abscissa_transverse": 0.3660845415945445,
+      "max_full_spectrum_assignment_residual": 1.2442425513123377e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666663,
+        0.041666666666666734
+      ],
+      "l1_native": -0.0006293474120528967,
+      "l1_fixed": 0.000400493807670077
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 13,
+      "seed": 2026113013,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000033,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.07716724187640245,
+      "direct_spectral_abscissa_transverse": 0.0771672418764054,
+      "max_full_spectrum_assignment_residual": 4.088077816624563e-08,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666664,
+        0.041666666666666706
+      ],
+      "l1_native": -0.0006293474120529045,
+      "l1_fixed": 0.00040049380767001705
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 14,
+      "seed": 2026113014,
+      "P_eigenvalue_nearest_one": [
+        1.000000000000002,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.24624208254947066,
+      "direct_spectral_abscissa_transverse": 0.24624208254946867,
+      "max_full_spectrum_assignment_residual": 1.6881232242081456e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120529051,
+      "l1_fixed": 0.00040049380767003017
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 15,
+      "seed": 2026113015,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000016,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.19938936618509828,
+      "direct_spectral_abscissa_transverse": 0.1993893661850969,
+      "max_full_spectrum_assignment_residual": 3.454702397928645e-08,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.041666666666666616,
+        0.04166666666666672
+      ],
+      "l1_native": -0.0006293474120529082,
+      "l1_fixed": 0.0004004938076700091
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 16,
+      "seed": 2026113016,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000013,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.1177579497377681,
+      "direct_spectral_abscissa_transverse": 0.1177579497377677,
+      "max_full_spectrum_assignment_residual": 1.3130704916239927e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666663,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120529076,
+      "l1_fixed": 0.0004004938076700314
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 17,
+      "seed": 2026113017,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000027,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.16391472416041553,
+      "direct_spectral_abscissa_transverse": 0.16391472416041575,
+      "max_full_spectrum_assignment_residual": 1.28904928518214e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666663,
+        0.041666666666666706
+      ],
+      "l1_native": -0.0006293474120529011,
+      "l1_fixed": 0.000400493807670081
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 18,
+      "seed": 2026113018,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999988,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.028826449386433417,
+      "direct_spectral_abscissa_transverse": -0.028826449386435235,
+      "max_full_spectrum_assignment_residual": 3.149944604982515e-08,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.041666666666666706
+      ],
+      "l1_native": -0.0006293474120529262,
+      "l1_fixed": 0.00040049380767002843
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 19,
+      "seed": 2026113019,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999973,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.21172063922202855,
+      "direct_spectral_abscissa_transverse": 0.2117206392220306,
+      "max_full_spectrum_assignment_residual": 0.00010361382990548259,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666664,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120528886,
+      "l1_fixed": 0.0004004938076700885
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 20,
+      "seed": 2026113020,
+      "P_eigenvalue_nearest_one": [
+        0.999999999999997,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.1530952169503963,
+      "direct_spectral_abscissa_transverse": 0.15309521695039896,
+      "max_full_spectrum_assignment_residual": 5.9318258229729085e-08,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666665,
+        0.04166666666666671
+      ],
+      "l1_native": -0.000629347412052897,
+      "l1_fixed": 0.00040049380767007115
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 21,
+      "seed": 2026113021,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000018,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.30657107244533743,
+      "direct_spectral_abscissa_transverse": 0.3065710724453342,
+      "max_full_spectrum_assignment_residual": 1.5987597044060498e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120528965,
+      "l1_fixed": 0.00040049380767013116
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 22,
+      "seed": 2026113022,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000009,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.27964673569336806,
+      "direct_spectral_abscissa_transverse": 0.2796467356933663,
+      "max_full_spectrum_assignment_residual": 1.573856169538366e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.04166666666666664,
+        0.04166666666666672
+      ],
+      "l1_native": -0.000629347412052916,
+      "l1_fixed": 0.00040049380767001206
+    },
+    {
+      "cohort": "directed_2regular",
+      "graph_index": 23,
+      "seed": 2026113023,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000018,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": 0.17209653564639504,
+      "direct_spectral_abscissa_transverse": 0.1720965356463937,
+      "max_full_spectrum_assignment_residual": 1.6087127795820735e-14,
+      "stable_transverse_predicted": false,
+      "stable_transverse_direct": false,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120529048,
+      "l1_fixed": 0.00040049380767010037
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 0,
+      "seed": 2026113100,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000009,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.6029501065452108,
+      "direct_spectral_abscissa_transverse": -0.602950106545213,
+      "max_full_spectrum_assignment_residual": 1.687538997430238e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666664,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120528962,
+      "l1_fixed": 0.000400493807669952
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 1,
+      "seed": 2026113101,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000016,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.5136464684237292,
+      "direct_spectral_abscissa_transverse": -0.5136464684237281,
+      "max_full_spectrum_assignment_residual": 1.5987211554602254e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666662,
+        0.041666666666666706
+      ],
+      "l1_native": -0.0006293474120529122,
+      "l1_fixed": 0.0004004938076700169
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 2,
+      "seed": 2026113102,
+      "P_eigenvalue_nearest_one": [
+        1.000000000000003,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.4677757370134641,
+      "direct_spectral_abscissa_transverse": -0.4677757370134606,
+      "max_full_spectrum_assignment_residual": 2.220446049250313e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666665,
+        0.04166666666666671
+      ],
+      "l1_native": -0.0006293474120529003,
+      "l1_fixed": 0.000400493807670049
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 3,
+      "seed": 2026113103,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000004,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.6036761435173426,
+      "direct_spectral_abscissa_transverse": -0.6036761435173568,
+      "max_full_spectrum_assignment_residual": 1.551136925266137e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666616,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120528833,
+      "l1_fixed": 0.0004004938076700647
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 4,
+      "seed": 2026113104,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999998,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.49111127066790683,
+      "direct_spectral_abscissa_transverse": -0.4911112706679128,
+      "max_full_spectrum_assignment_residual": 1.5987211554602254e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666663,
+        0.04166666666666671
+      ],
+      "l1_native": -0.0006293474120529084,
+      "l1_fixed": 0.00040049380767003277
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 5,
+      "seed": 2026113105,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000024,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.6290174841042011,
+      "direct_spectral_abscissa_transverse": -0.6290174841041988,
+      "max_full_spectrum_assignment_residual": 1.4210854715202004e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120529127,
+      "l1_fixed": 0.0004004938076699849
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 6,
+      "seed": 2026113106,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999996,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.35026989543484244,
+      "direct_spectral_abscissa_transverse": -0.35026989543484,
+      "max_full_spectrum_assignment_residual": 1.9539925233402755e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666662,
+        0.04166666666666671
+      ],
+      "l1_native": -0.0006293474120529268,
+      "l1_fixed": 0.0004004938076698925
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 7,
+      "seed": 2026113107,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999996,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.46838321558237617,
+      "direct_spectral_abscissa_transverse": -0.46838321558237817,
+      "max_full_spectrum_assignment_residual": 1.9539925233402755e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120529215,
+      "l1_fixed": 0.000400493807669967
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 8,
+      "seed": 2026113108,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000022,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.5218831364359988,
+      "direct_spectral_abscissa_transverse": -0.5218831364360011,
+      "max_full_spectrum_assignment_residual": 2.3092638912203256e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.041666666666666685
+      ],
+      "l1_native": -0.0006293474120528997,
+      "l1_fixed": 0.00040049380767001776
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 9,
+      "seed": 2026113109,
+      "P_eigenvalue_nearest_one": [
+        1.000000000000002,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.5071731191463624,
+      "direct_spectral_abscissa_transverse": -0.5071731191463661,
+      "max_full_spectrum_assignment_residual": 1.5987211554602254e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666663,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120529167,
+      "l1_fixed": 0.00040049380767005933
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 10,
+      "seed": 2026113110,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000018,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.46515173157703504,
+      "direct_spectral_abscissa_transverse": -0.4651517315770358,
+      "max_full_spectrum_assignment_residual": 5.46229728115577e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120528832,
+      "l1_fixed": 0.00040049380767003727
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 11,
+      "seed": 2026113111,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000022,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.4272477365961618,
+      "direct_spectral_abscissa_transverse": -0.4272477365961581,
+      "max_full_spectrum_assignment_residual": 1.531343299291801e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120528939,
+      "l1_fixed": 0.000400493807670021
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 12,
+      "seed": 2026113112,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000009,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.47023928806490733,
+      "direct_spectral_abscissa_transverse": -0.4702392880649141,
+      "max_full_spectrum_assignment_residual": 2.1316282072803006e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666664,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120528915,
+      "l1_fixed": 0.00040049380767007527
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 13,
+      "seed": 2026113113,
+      "P_eigenvalue_nearest_one": [
+        1.0,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.5980978973047724,
+      "direct_spectral_abscissa_transverse": -0.598097897304773,
+      "max_full_spectrum_assignment_residual": 9.992007221626409e-15,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120529205,
+      "l1_fixed": 0.0004004938076700617
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 14,
+      "seed": 2026113114,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000038,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.442320517024132,
+      "direct_spectral_abscissa_transverse": -0.44232051702413067,
+      "max_full_spectrum_assignment_residual": 2.042810365310288e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666663,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120529031,
+      "l1_fixed": 0.00040049380767002497
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 15,
+      "seed": 2026113115,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999998,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.5773162924414892,
+      "direct_spectral_abscissa_transverse": -0.5773162924414894,
+      "max_full_spectrum_assignment_residual": 2.5757174171303632e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.041666666666666706
+      ],
+      "l1_native": -0.000629347412052892,
+      "l1_fixed": 0.0004004938076700647
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 16,
+      "seed": 2026113116,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000022,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.44684800646127254,
+      "direct_spectral_abscissa_transverse": -0.4468480064612671,
+      "max_full_spectrum_assignment_residual": 2.220446049250313e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666665,
+        0.04166666666666669
+      ],
+      "l1_native": -0.000629347412052876,
+      "l1_fixed": 0.0004004938076701155
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 17,
+      "seed": 2026113117,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000027,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.5666375065326472,
+      "direct_spectral_abscissa_transverse": -0.5666375065326588,
+      "max_full_spectrum_assignment_residual": 1.865174681370263e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666664,
+        0.04166666666666669
+      ],
+      "l1_native": -0.0006293474120529101,
+      "l1_fixed": 0.00040049380766995596
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 18,
+      "seed": 2026113118,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000004,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.5208535793425886,
+      "direct_spectral_abscissa_transverse": -0.5208535793425855,
+      "max_full_spectrum_assignment_residual": 2.042810365310288e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666662,
+        0.041666666666666706
+      ],
+      "l1_native": -0.0006293474120529011,
+      "l1_fixed": 0.0004004938076700271
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 19,
+      "seed": 2026113119,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000013,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.4873567859404757,
+      "direct_spectral_abscissa_transverse": -0.48735678594048193,
+      "max_full_spectrum_assignment_residual": 1.7763568394002505e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666665,
+        0.041666666666666685
+      ],
+      "l1_native": -0.0006293474120528977,
+      "l1_fixed": 0.0004004938076699839
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 20,
+      "seed": 2026113120,
+      "P_eigenvalue_nearest_one": [
+        0.9999999999999996,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.6239652031503824,
+      "direct_spectral_abscissa_transverse": -0.6239652031503821,
+      "max_full_spectrum_assignment_residual": 2.3092638912203256e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120529095,
+      "l1_fixed": 0.00040049380767002534
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 21,
+      "seed": 2026113121,
+      "P_eigenvalue_nearest_one": [
+        1.000000000000004,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.5705617198237349,
+      "direct_spectral_abscissa_transverse": -0.5705617198237354,
+      "max_full_spectrum_assignment_residual": 3.241851231905457e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.04166666666666662,
+        0.0416666666666667
+      ],
+      "l1_native": -0.0006293474120529038,
+      "l1_fixed": 0.0004004938076700616
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 22,
+      "seed": 2026113122,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000018,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.4123000825398955,
+      "direct_spectral_abscissa_transverse": -0.41230008253989064,
+      "max_full_spectrum_assignment_residual": 1.7042433383863708e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.0416666666666667
+      ],
+      "l1_native": -0.000629347412052902,
+      "l1_fixed": 0.0004004938076699917
+    },
+    {
+      "cohort": "symmetric_connected_4regular",
+      "graph_index": 23,
+      "seed": 2026113123,
+      "P_eigenvalue_nearest_one": [
+        1.0000000000000013,
+        0.0
+      ],
+      "predicted_spectral_abscissa_transverse": -0.6996977053293643,
+      "direct_spectral_abscissa_transverse": -0.6996977053293634,
+      "max_full_spectrum_assignment_residual": 1.1546319456101628e-14,
+      "stable_transverse_predicted": true,
+      "stable_transverse_direct": true,
+      "stationary_distribution_minmax": [
+        0.041666666666666644,
+        0.041666666666666685
+      ],
+      "l1_native": -0.0006293474120529016,
+      "l1_fixed": 0.000400493807669995
+    }
+  ]
+}

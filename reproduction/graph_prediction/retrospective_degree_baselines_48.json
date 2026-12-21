@@ -1,0 +1,63 @@
+{
+  "source": "graph_prediction_results.json prediction_rows (48 graph-level outcomes at e=.20)",
+  "scope": "retrospective resubstitution baselines; not prospective prediction",
+  "topology_by_actual_class": {
+    "degree2_symmetric": {
+      "preempted": 10,
+      "eligible_same_sign": 0,
+      "eligible_reversal": 2
+    },
+    "degree2_directed": {
+      "preempted": 11,
+      "eligible_same_sign": 1,
+      "eligible_reversal": 0
+    },
+    "degree4_symmetric": {
+      "preempted": 0,
+      "eligible_same_sign": 6,
+      "eligible_reversal": 6
+    },
+    "degree4_directed": {
+      "preempted": 0,
+      "eligible_same_sign": 9,
+      "eligible_reversal": 3
+    }
+  },
+  "degree_only_eligibility": {
+    "rule": "modal eligibility outcome within each degree, estimated and scored on the same 48 outcomes",
+    "prediction_by_degree": {
+      "2": "preempted",
+      "4": "eligible"
+    },
+    "correct": 45,
+    "n": 48,
+    "accuracy": 0.9375,
+    "confusion_actual_rows_predicted_columns": {
+      "preempted": {
+        "preempted": 21,
+        "eligible": 0
+      },
+      "eligible": {
+        "preempted": 3,
+        "eligible": 24
+      }
+    }
+  },
+  "degree_only_multiclass": {
+    "rule": "modal outcome class within each degree, estimated and scored on the same 48 outcomes",
+    "prediction_by_degree": {
+      "2": "preempted",
+      "4": "eligible_same_sign"
+    },
+    "correct": 36,
+    "n": 48,
+    "accuracy": 0.75,
+    "comparison_spectral_secant_correct": 32,
+    "comparison_spectral_secant_n": 48
+  },
+  "actual_overall_class_counts": {
+    "preempted": 21,
+    "eligible_reversal": 11,
+    "eligible_same_sign": 16
+  }
+}

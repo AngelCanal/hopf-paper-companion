@@ -1,0 +1,948 @@
+{
+  "title": "Three-arm Chen-Miller Hopf recalculation and secondary weight sensitivity",
+  "status": "full symbolic vector-field jets; common Hopf modes; shared Jacobian, pole, frequency and mu crossing checked",
+  "source": "Chen & Miller (2020), The Journal of Mathematical Neuroscience 10:15, DOI 10.1186/s13408-020-00093-w; Eq. (4)-(7), single-unit Hopf relation Eq. (11)-(13), Fig. 9; same parameter set as reproduce_hopf.py",
+  "arm_definitions": {
+    "native": "beta/mu * (1-d-a*r*d)",
+    "reciprocal": "beta/mu * k*d*(1-(1+a*r)*d)",
+    "availability": "beta/mu * k*((1+a*r)^-1-d), k=1+a*r_H"
+  },
+  "primary_w40": {
+    "w": 40.0,
+    "roots_all": [
+      0.03480336000393253,
+      0.5912850178307174
+    ],
+    "r_H": 0.5912850178307174,
+    "s_H": 0.1359991819327737,
+    "d_H": 0.21296844233895246,
+    "I_H": -0.0706871604913113,
+    "k": 4.695531361441984,
+    "omega": 0.13453769763318926,
+    "eigenvalues": [
+      [
+        -1.4193025167641213,
+        0.0
+      ],
+      [
+        2.1467203015212988e-16,
+        0.13453769763318926
+      ],
+      [
+        2.1467203015212988e-16,
+        -0.13453769763318926
+      ]
+    ],
+    "jacobian_max_abs_from_native": {
+      "native": 0.0,
+      "reciprocal": 0.0,
+      "availability": 0.0
+    },
+    "jacobian": [
+      [
+        -1.0,
+        9.66668182078582,
+        0.0
+      ],
+      [
+        0.0460012271008395,
+        -0.231481262306442,
+        0.127717684779159
+      ],
+      [
+        -0.0532421105847381,
+        0.0,
+        -0.187821254457679
+      ]
+    ],
+    "resource_pole_eigenvalue_native_and_matched": -0.18782125445767936,
+    "resource_decay_rate_native_and_matched": 0.18782125445767936,
+    "mu_crossing_slope_analytic": 0.07527405400445453,
+    "mu_crossing_slope_fd": 0.0752740540343696,
+    "mu_crossing_slope_abs_error": 2.9915070420827305e-11,
+    "l1": {
+      "native": {
+        "l1": 1.204069253377482,
+        "Re_G": 0.3239854102806392,
+        "omega_l1": 0.1619927051403196
+      },
+      "reciprocal": {
+        "l1": 0.21293159167863776,
+        "Re_G": 0.05729465219562857,
+        "omega_l1": 0.028647326097814285
+      },
+      "availability": {
+        "l1": -1.8646836038157817,
+        "Re_G": -0.5017404777434666,
+        "omega_l1": -0.2508702388717333
+      }
+    },
+    "published_input_current_unfolding": {
+      "parameter": "I at fixed published w, theta, and remaining constants",
+      "units": "dRe(lambda)/dI per tau_r model-time unit per input unit",
+      "centered_finite_differences_by_step": {
+        "native": {
+          "1e-05": -0.17210796921872265,
+          "1e-06": -0.17210796926452152
+        },
+        "reciprocal": {
+          "1e-05": -0.13112950913173427,
+          "1e-06": -0.13112950916385013
+        },
+        "availability": {
+          "1e-05": -0.13112950913173427,
+          "1e-06": -0.13112950916385013
+        }
+      }
+    },
+    "equilibrium_checks": {
+      "native": [
+        -4.440892098500626e-16,
+        0.0,
+        0.0
+      ],
+      "reciprocal": [
+        -4.440892098500626e-16,
+        0.0,
+        0.0
+      ],
+      "availability": [
+        -4.440892098500626e-16,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "bounded_secondary_sensitivity": [
+    {
+      "w": 36.0,
+      "roots_all": [
+        0.04064641783436215,
+        0.5517842972579395
+      ],
+      "r_H": 0.5517842972579395,
+      "s_H": 0.13423103630193073,
+      "d_H": 0.22478720114559997,
+      "I_H": 0.37556530132569854,
+      "k": 4.448651857862123,
+      "omega": 0.1299136043296068,
+      "eigenvalues": [
+        [
+          -1.4089545862686612,
+          0.0
+        ],
+        [
+          -9.280770596475918e-17,
+          0.1299136043296068
+        ],
+        [
+          -9.280770596475918e-17,
+          -0.1299136043296068
+        ]
+      ],
+      "jacobian_max_abs_from_native": {
+        "native": 0.0,
+        "reciprocal": 0.0,
+        "availability": 0.0
+      },
+      "jacobian": [
+        [
+          -1.0,
+          8.90346191607005,
+          0.0
+        ],
+        [
+          0.0486534455471039,
+          -0.231008511954176,
+          0.119429429805468
+        ],
+        [
+          -0.0561968002864,
+          0.0,
+          -0.177946074314485
+        ]
+      ],
+      "resource_pole_eigenvalue_native_and_matched": -0.17794607431448492,
+      "resource_decay_rate_native_and_matched": 0.17794607431448492,
+      "mu_crossing_slope_analytic": 0.07189188774955522,
+      "mu_crossing_slope_fd": 0.07189188777588507,
+      "mu_crossing_slope_abs_error": 2.6329841085193095e-11,
+      "l1": {
+        "native": {
+          "l1": 0.4423531135912361,
+          "Re_G": 0.11493537474612292,
+          "omega_l1": 0.05746768737306146
+        },
+        "reciprocal": {
+          "l1": -0.4487731672870158,
+          "Re_G": -0.11660347937733961,
+          "omega_l1": -0.05830173968866981
+        },
+        "availability": {
+          "l1": -2.3088825682086984,
+          "Re_G": -0.5999105128195825,
+          "omega_l1": -0.29995525640979126
+        }
+      },
+      "published_input_current_unfolding": {
+        "parameter": "I at fixed published w, theta, and remaining constants",
+        "units": "dRe(lambda)/dI per tau_r model-time unit per input unit",
+        "centered_finite_differences_by_step": {
+          "native": {
+            "1e-05": -0.1615382544368858,
+            "1e-06": -0.1615382544916221
+          },
+          "reciprocal": {
+            "1e-05": -0.11835672461846017,
+            "1e-06": -0.11835672463907743
+          },
+          "availability": {
+            "1e-05": -0.11835672461846017,
+            "1e-06": -0.11835672463907743
+          }
+        }
+      },
+      "equilibrium_checks": {
+        "native": [
+          -6.661338147750939e-16,
+          -6.938893903907228e-18,
+          8.881784197001253e-18
+        ],
+        "reciprocal": [
+          -6.661338147750939e-16,
+          -6.938893903907228e-18,
+          0.0
+        ],
+        "availability": [
+          -6.661338147750939e-16,
+          -6.938893903907228e-18,
+          0.0
+        ]
+      }
+    },
+    {
+      "w": 38.0,
+      "roots_all": [
+        0.03749145745105818,
+        0.5724937344416587
+      ],
+      "r_H": 0.5724937344416587,
+      "s_H": 0.1351827193419002,
+      "d_H": 0.21843190252263323,
+      "I_H": 0.1550895116233546,
+      "k": 4.578085840260368,
+      "omega": 0.1323657405469507,
+      "eigenvalues": [
+        [
+          -1.4143861575095094,
+          0.0
+        ],
+        [
+          -3.207070026212122e-16,
+          0.1323657405469507
+        ],
+        [
+          -3.207070026212122e-16,
+          -0.1323657405469507
+        ]
+      ],
+      "jacobian_max_abs_from_native": {
+        "native": 0.0,
+        "reciprocal": 0.0,
+        "availability": 0.0
+      },
+      "jacobian": [
+        [
+          -1.0,
+          9.30029702173469,
+          0.0
+        ],
+        [
+          0.0472259209871497,
+          -0.231262723899095,
+          0.123775618653409
+        ],
+        [
+          -0.0546079756306583,
+          0.0,
+          -0.183123433610415
+        ]
+      ],
+      "resource_pole_eigenvalue_native_and_matched": -0.18312343361041472,
+      "resource_decay_rate_native_and_matched": 0.18312343361041472,
+      "mu_crossing_slope_analytic": 0.0736699925550946,
+      "mu_crossing_slope_fd": 0.07366999258490917,
+      "mu_crossing_slope_abs_error": 2.981456748152311e-11,
+      "l1": {
+        "native": {
+          "l1": 0.8283355606802053,
+          "Re_G": 0.21928649982161796,
+          "omega_l1": 0.10964324991080898
+        },
+        "reciprocal": {
+          "l1": -0.11413099987300152,
+          "Re_G": -0.03021406863510756,
+          "omega_l1": -0.01510703431755378
+        },
+        "availability": {
+          "l1": -2.087830762382154,
+          "Re_G": -0.552714529998837,
+          "omega_l1": -0.2763572649994185
+        }
+      },
+      "published_input_current_unfolding": {
+        "parameter": "I at fixed published w, theta, and remaining constants",
+        "units": "dRe(lambda)/dI per tau_r model-time unit per input unit",
+        "centered_finite_differences_by_step": {
+          "native": {
+            "1e-05": -0.16713267063941456,
+            "1e-06": -0.16713267071073248
+          },
+          "reciprocal": {
+            "1e-05": -0.12506675866958,
+            "1e-06": -0.12506675868938952
+          },
+          "availability": {
+            "1e-05": -0.12506675866958,
+            "1e-06": -0.12506675868938952
+          }
+        }
+      },
+      "equilibrium_checks": {
+        "native": [
+          -6.661338147750939e-16,
+          -6.938893903907228e-18,
+          0.0
+        ],
+        "reciprocal": [
+          -6.661338147750939e-16,
+          -6.938893903907228e-18,
+          0.0
+        ],
+        "availability": [
+          -6.661338147750939e-16,
+          -6.938893903907228e-18,
+          0.0
+        ]
+      }
+    },
+    {
+      "w": 40.0,
+      "roots_all": [
+        0.03480336000393253,
+        0.5912850178307174
+      ],
+      "r_H": 0.5912850178307174,
+      "s_H": 0.1359991819327737,
+      "d_H": 0.21296844233895246,
+      "I_H": -0.0706871604913113,
+      "k": 4.695531361441984,
+      "omega": 0.13453769763318926,
+      "eigenvalues": [
+        [
+          -1.4193025167641213,
+          0.0
+        ],
+        [
+          2.1467203015212988e-16,
+          0.13453769763318926
+        ],
+        [
+          2.1467203015212988e-16,
+          -0.13453769763318926
+        ]
+      ],
+      "jacobian_max_abs_from_native": {
+        "native": 0.0,
+        "reciprocal": 0.0,
+        "availability": 0.0
+      },
+      "jacobian": [
+        [
+          -1.0,
+          9.66668182078582,
+          0.0
+        ],
+        [
+          0.0460012271008395,
+          -0.231481262306442,
+          0.127717684779159
+        ],
+        [
+          -0.0532421105847381,
+          0.0,
+          -0.187821254457679
+        ]
+      ],
+      "resource_pole_eigenvalue_native_and_matched": -0.18782125445767936,
+      "resource_decay_rate_native_and_matched": 0.18782125445767936,
+      "mu_crossing_slope_analytic": 0.07527405400445453,
+      "mu_crossing_slope_fd": 0.0752740540343696,
+      "mu_crossing_slope_abs_error": 2.9915070420827305e-11,
+      "l1": {
+        "native": {
+          "l1": 1.204069253377482,
+          "Re_G": 0.3239854102806392,
+          "omega_l1": 0.1619927051403196
+        },
+        "reciprocal": {
+          "l1": 0.21293159167863776,
+          "Re_G": 0.05729465219562857,
+          "omega_l1": 0.028647326097814285
+        },
+        "availability": {
+          "l1": -1.8646836038157817,
+          "Re_G": -0.5017404777434666,
+          "omega_l1": -0.2508702388717333
+        }
+      },
+      "published_input_current_unfolding": {
+        "parameter": "I at fixed published w, theta, and remaining constants",
+        "units": "dRe(lambda)/dI per tau_r model-time unit per input unit",
+        "centered_finite_differences_by_step": {
+          "native": {
+            "1e-05": -0.17210796921872265,
+            "1e-06": -0.17210796926452152
+          },
+          "reciprocal": {
+            "1e-05": -0.13112950913173427,
+            "1e-06": -0.13112950916385013
+          },
+          "availability": {
+            "1e-05": -0.13112950913173427,
+            "1e-06": -0.13112950916385013
+          }
+        }
+      },
+      "equilibrium_checks": {
+        "native": [
+          -4.440892098500626e-16,
+          0.0,
+          0.0
+        ],
+        "reciprocal": [
+          -4.440892098500626e-16,
+          0.0,
+          0.0
+        ],
+        "availability": [
+          -4.440892098500626e-16,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "w": 42.0,
+      "roots_all": [
+        0.03248337757704292,
+        0.6084299025113444
+      ],
+      "r_H": 0.6084299025113444,
+      "s_H": 0.1367080206346659,
+      "d_H": 0.20821678005644492,
+      "I_H": -0.301019705957593,
+      "k": 4.802686890695902,
+      "omega": 0.136477491368071,
+      "eigenvalues": [
+        [
+          -1.4237788044255786,
+          0.0
+        ],
+        [
+          5.568462357885551e-16,
+          0.136477491368071
+        ],
+        [
+          5.568462357885551e-16,
+          -0.136477491368071
+        ]
+      ],
+      "jacobian_max_abs_from_native": {
+        "native": 0.0,
+        "reciprocal": 0.0,
+        "availability": 0.0
+      },
+      "jacobian": [
+        [
+          -1.0,
+          10.006204162138,
+          0.0
+        ],
+        [
+          0.0449379690480012,
+          -0.231671328797742,
+          0.131313163711019
+        ],
+        [
+          -0.0520541950141112,
+          0.0,
+          -0.192107475627836
+        ]
+      ],
+      "resource_pole_eigenvalue_native_and_matched": -0.1921074756278361,
+      "resource_decay_rate_native_and_matched": 0.1921074756278361,
+      "mu_crossing_slope_analytic": 0.0767298821586459,
+      "mu_crossing_slope_fd": 0.07672988218529377,
+      "mu_crossing_slope_abs_error": 2.664786447059697e-11,
+      "l1": {
+        "native": {
+          "l1": 1.574760476791498,
+          "Re_G": 0.42983871875618207,
+          "omega_l1": 0.21491935937809103
+        },
+        "reciprocal": {
+          "l1": 0.5368973352675539,
+          "Re_G": 0.14654880287903582,
+          "omega_l1": 0.07327440143951791
+        },
+        "availability": {
+          "l1": -1.6376623047018313,
+          "Re_G": -0.44700808610751885,
+          "omega_l1": -0.22350404305375943
+        }
+      },
+      "published_input_current_unfolding": {
+        "parameter": "I at fixed published w, theta, and remaining constants",
+        "units": "dRe(lambda)/dI per tau_r model-time unit per input unit",
+        "centered_finite_differences_by_step": {
+          "native": {
+            "1e-05": -0.17657002110312325,
+            "1e-06": -0.1765700211225351
+          },
+          "reciprocal": {
+            "1e-05": -0.1366461804525063,
+            "1e-06": -0.13664618047055754
+          },
+          "availability": {
+            "1e-05": -0.1366461804525063,
+            "1e-06": -0.13664618047055754
+          }
+        }
+      },
+      "equilibrium_checks": {
+        "native": [
+          -5.551115123125783e-16,
+          -3.469446951953614e-18,
+          -8.881784197001253e-18
+        ],
+        "reciprocal": [
+          -5.551115123125783e-16,
+          -3.469446951953614e-18,
+          0.0
+        ],
+        "availability": [
+          -5.551115123125783e-16,
+          -3.469446951953614e-18,
+          0.0
+        ]
+      }
+    },
+    {
+      "w": 44.0,
+      "roots_all": [
+        0.030459292011334942,
+        0.6241471403805356
+      ],
+      "r_H": 0.6241471403805356,
+      "s_H": 0.13732964347811058,
+      "d_H": 0.2040433379918394,
+      "I_H": -0.5353159065731692,
+      "k": 4.900919627378348,
+      "omega": 0.13822219407434283,
+      "eigenvalues": [
+        [
+          -1.4278750515754632,
+          0.0
+        ],
+        [
+          1.691355389077387e-15,
+          0.13822219407434283
+        ],
+        [
+          1.691355389077387e-15,
+          -0.13822219407434283
+        ]
+      ],
+      "jacobian_max_abs_from_native": {
+        "native": 0.0,
+        "reciprocal": 0.0,
+        "availability": 0.0
+      },
+      "jacobian": [
+        [
+          -1.0,
+          10.3218494515548,
+          0.0
+        ],
+        [
+          0.0440055347828341,
+          -0.231838266480326,
+          0.134608309028549
+        ],
+        [
+          -0.0510108344979599,
+          0.0,
+          -0.196036785095134
+        ]
+      ],
+      "resource_pole_eigenvalue_native_and_matched": -0.19603678509513395,
+      "resource_decay_rate_native_and_matched": 0.19603678509513395,
+      "mu_crossing_slope_analytic": 0.07805808621230804,
+      "mu_crossing_slope_fd": 0.07805808624322934,
+      "mu_crossing_slope_abs_error": 3.09212933036207e-11,
+      "l1": {
+        "native": {
+          "l1": 1.9441232017934742,
+          "Re_G": 0.5374419490054607,
+          "omega_l1": 0.26872097450273036
+        },
+        "reciprocal": {
+          "l1": 0.8609887559878362,
+          "Re_G": 0.2380155098519554,
+          "omega_l1": 0.1190077549259777
+        },
+        "availability": {
+          "l1": -1.4053707553757675,
+          "Re_G": -0.38850685859191025,
+          "omega_l1": -0.19425342929595513
+        }
+      },
+      "published_input_current_unfolding": {
+        "parameter": "I at fixed published w, theta, and remaining constants",
+        "units": "dRe(lambda)/dI per tau_r model-time unit per input unit",
+        "centered_finite_differences_by_step": {
+          "native": {
+            "1e-05": -0.1806000121614798,
+            "1e-06": -0.18060001219911936
+          },
+          "reciprocal": {
+            "1e-05": -0.14169530934530636,
+            "1e-06": -0.1416953093633769
+          },
+          "availability": {
+            "1e-05": -0.14169530934530636,
+            "1e-06": -0.1416953093633769
+          }
+        }
+      },
+      "equilibrium_checks": {
+        "native": [
+          -6.661338147750939e-16,
+          0.0,
+          4.440892098500626e-18
+        ],
+        "reciprocal": [
+          -6.661338147750939e-16,
+          0.0,
+          0.0
+        ],
+        "availability": [
+          -6.661338147750939e-16,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "near_onset_full_ode_return_checks": {
+    "mu": 1.002,
+    "delta_mu": 0.002,
+    "normal_form_radial_cubic": "omega*l1; the shared crossing slope is positive, so l1>0 predicts outward radial displacement and l1<0 predicts an attracting small cycle",
+    "physical_observable": "rate-equivalent first-harmonic amplitude 2*abs(q_r)*projected radius; phase-zero initial point lies on Re(p* x)>0, Im(p* x)=0; the first half-period is integrated without event detection, then the positively oriented return is located",
+    "arms": {
+      "native": {
+        "l1_sign": 1,
+        "predicted_small_cycle_radius": null,
+        "returns": [
+          {
+            "projected_radius_start": 0.01,
+            "projected_radius_return": 0.010078002195515997,
+            "rate_first_harmonic_equivalent_start": 0.019389145021830246,
+            "rate_first_harmonic_equivalent_return": 0.019540384609918325,
+            "rate_amplitude_return_change": 0.00015123958808807916,
+            "return_direction": "outward",
+            "section_time": 46.78883802915069,
+            "return_period_ratio": 1.0018584898620153,
+            "state_bounds": {
+              "r": [
+                0.5716893674805755,
+                0.6108436426776153
+              ],
+              "s": [
+                0.13396995184932325,
+                0.13805729479025114
+              ],
+              "d": [
+                0.20861803470427356,
+                0.217606904473979
+              ]
+            }
+          },
+          {
+            "projected_radius_start": 0.04,
+            "projected_radius_return": 0.04080735102861962,
+            "rate_first_harmonic_equivalent_start": 0.07755658008732098,
+            "rate_first_harmonic_equivalent_return": 0.07912196470506394,
+            "rate_amplitude_return_change": 0.001565384617742957,
+            "return_direction": "outward",
+            "section_time": 47.46156932843844,
+            "return_period_ratio": 1.0162632409089942,
+            "state_bounds": {
+              "r": [
+                0.5095818125273375,
+                0.6717082079469414
+              ],
+              "s": [
+                0.1276692549608379,
+                0.14475624950287438
+              ],
+              "d": [
+                0.19665258767138746,
+                0.23425994918563398
+              ]
+            }
+          }
+        ]
+      },
+      "reciprocal": {
+        "l1_sign": 1,
+        "predicted_small_cycle_radius": null,
+        "returns": [
+          {
+            "projected_radius_start": 0.01,
+            "projected_radius_return": 0.010071208256764592,
+            "rate_first_harmonic_equivalent_start": 0.019389145021830246,
+            "rate_first_harmonic_equivalent_return": 0.019527211743546286,
+            "rate_amplitude_return_change": 0.00013806672171604029,
+            "return_direction": "outward",
+            "section_time": 46.77661553459739,
+            "return_period_ratio": 1.0015967776577521,
+            "state_bounds": {
+              "r": [
+                0.5714889614111314,
+                0.6108347662619011
+              ],
+              "s": [
+                0.13395052431745108,
+                0.13805574198151108
+              ],
+              "d": [
+                0.208624036234282,
+                0.2176664179602205
+              ]
+            }
+          },
+          {
+            "projected_radius_start": 0.04,
+            "projected_radius_return": 0.04035956870578687,
+            "rate_first_harmonic_equivalent_start": 0.07755658008732098,
+            "rate_first_harmonic_equivalent_return": 0.07825375306550232,
+            "rate_amplitude_return_change": 0.0006971729781813374,
+            "return_direction": "outward",
+            "section_time": 47.25228470688492,
+            "return_period_ratio": 1.01178196751703,
+            "state_bounds": {
+              "r": [
+                0.5063875436499797,
+                0.6709196711857695
+              ],
+              "s": [
+                0.1273416535450472,
+                0.14468116261924466
+              ],
+              "d": [
+                0.196728120510866,
+                0.2353865022585485
+              ]
+            }
+          }
+        ]
+      },
+      "availability": {
+        "l1_sign": -1,
+        "predicted_small_cycle_radius": 0.024497009990403103,
+        "returns": [
+          {
+            "projected_radius_start": 0.01,
+            "projected_radius_return": 0.010058769703342053,
+            "rate_first_harmonic_equivalent_start": 0.019389145021830246,
+            "rate_first_harmonic_equivalent_return": 0.019503094451929145,
+            "rate_amplitude_return_change": 0.00011394943009889955,
+            "return_direction": "outward",
+            "section_time": 46.764157715981156,
+            "return_period_ratio": 1.0013300266147351,
+            "state_bounds": {
+              "r": [
+                0.57196049923134,
+                0.6108133771153132
+              ],
+              "s": [
+                0.1339968155263321,
+                0.1380533054394655
+              ],
+              "d": [
+                0.2086252947501039,
+                0.2175555563040641
+              ]
+            }
+          },
+          {
+            "projected_radius_start": 0.04,
+            "projected_radius_return": 0.039540858963376085,
+            "rate_first_harmonic_equivalent_start": 0.07755658008732098,
+            "rate_first_harmonic_equivalent_return": 0.07666634487286353,
+            "rate_amplitude_return_change": -0.0008902352144574549,
+            "return_direction": "inward",
+            "section_time": 46.98663412335915,
+            "return_period_ratio": 1.0060937670048422,
+            "state_bounds": {
+              "r": [
+                0.5149838367877085,
+                0.6694102436998316
+              ],
+              "s": [
+                0.12820587218002308,
+                0.14449899447135672
+              ],
+              "d": [
+                0.19674722824651403,
+                0.23285058694222394
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "ten_ulp_initial_section_regression": {
+      "native": [
+        {
+          "radius": 0.01,
+          "direction": "-inf",
+          "initial_section_value": 1.4901274658640773e-15,
+          "unguarded_time": 46.788838029148145,
+          "guarded_return_time": 46.78883802914821,
+          "guarded_return_period_ratio": 1.001858489861962,
+          "guarded_radius": 0.010078002195515162,
+          "guarded_radius_difference_from_primary": -8.344019919448442e-16
+        },
+        {
+          "radius": 0.01,
+          "direction": "inf",
+          "initial_section_value": -1.3912482277333993e-15,
+          "unguarded_time": 9.62184497379293e-13,
+          "guarded_return_time": 46.78883802915109,
+          "guarded_return_period_ratio": 1.0018584898620237,
+          "guarded_radius": 0.010078002195517364,
+          "guarded_radius_difference_from_primary": 1.366962099069724e-15
+        },
+        {
+          "radius": 0.04,
+          "direction": "-inf",
+          "initial_section_value": 1.4779844015322396e-15,
+          "unguarded_time": 47.46156932843734,
+          "guarded_return_time": 47.46156932843782,
+          "guarded_return_period_ratio": 1.016263240908981,
+          "guarded_radius": 0.040807351028619966,
+          "guarded_radius_difference_from_primary": 3.469446951953614e-16
+        },
+        {
+          "radius": 0.04,
+          "direction": "inf",
+          "initial_section_value": -1.4016565685892601e-15,
+          "unguarded_time": 2.3951159089024837e-13,
+          "guarded_return_time": 47.46156932843818,
+          "guarded_return_period_ratio": 1.0162632409089887,
+          "guarded_radius": 0.04080735102862228,
+          "guarded_radius_difference_from_primary": 2.6575963651964685e-15
+        }
+      ],
+      "reciprocal": [
+        {
+          "radius": 0.01,
+          "direction": "-inf",
+          "initial_section_value": 1.4901274658640773e-15,
+          "unguarded_time": 46.776615534596225,
+          "guarded_return_time": 46.776615534596274,
+          "guarded_return_period_ratio": 1.0015967776577284,
+          "guarded_radius": 0.01007120825676383,
+          "guarded_radius_difference_from_primary": -7.615436059538183e-16
+        },
+        {
+          "radius": 0.01,
+          "direction": "inf",
+          "initial_section_value": -1.3912482277333993e-15,
+          "unguarded_time": 9.788631928938888e-13,
+          "guarded_return_time": 46.77661553459823,
+          "guarded_return_period_ratio": 1.00159677765777,
+          "guarded_radius": 0.010071208256766441,
+          "guarded_radius_difference_from_primary": 1.8492152253912764e-15
+        },
+        {
+          "radius": 0.04,
+          "direction": "-inf",
+          "initial_section_value": 1.4779844015322396e-15,
+          "unguarded_time": 47.252284706884495,
+          "guarded_return_time": 47.25228470688369,
+          "guarded_return_period_ratio": 1.0117819675170037,
+          "guarded_radius": 0.04035956870579192,
+          "guarded_radius_difference_from_primary": 5.051514762044462e-15
+        },
+        {
+          "radius": 0.04,
+          "direction": "inf",
+          "initial_section_value": -1.4016565685892601e-15,
+          "unguarded_time": 2.417452659768575e-13,
+          "guarded_return_time": 47.25228470688441,
+          "guarded_return_period_ratio": 1.0117819675170192,
+          "guarded_radius": 0.04035956870579192,
+          "guarded_radius_difference_from_primary": 5.051514762044462e-15
+        }
+      ],
+      "availability": [
+        {
+          "radius": 0.01,
+          "direction": "-inf",
+          "initial_section_value": 1.4901274658640773e-15,
+          "unguarded_time": 46.76415771598129,
+          "guarded_return_time": 46.764157715980566,
+          "guarded_return_period_ratio": 1.0013300266147225,
+          "guarded_radius": 0.010058769703341507,
+          "guarded_radius_difference_from_primary": -5.464378949326942e-16
+        },
+        {
+          "radius": 0.01,
+          "direction": "inf",
+          "initial_section_value": -1.3912482277333993e-15,
+          "unguarded_time": 9.871644382534918e-13,
+          "guarded_return_time": 46.7641577159824,
+          "guarded_return_period_ratio": 1.0013300266147618,
+          "guarded_radius": 0.01005876970334341,
+          "guarded_radius_difference_from_primary": 1.3565537582138631e-15
+        },
+        {
+          "radius": 0.04,
+          "direction": "-inf",
+          "initial_section_value": 1.4779844015322396e-15,
+          "unguarded_time": 46.986634123358634,
+          "guarded_return_time": 46.986634123358584,
+          "guarded_return_period_ratio": 1.00609376700483,
+          "guarded_radius": 0.03954085896337699,
+          "guarded_radius_difference_from_primary": 9.020562075079397e-16
+        },
+        {
+          "radius": 0.04,
+          "direction": "inf",
+          "initial_section_value": -1.4016565685892601e-15,
+          "unguarded_time": 2.419041310059744e-13,
+          "guarded_return_time": 46.986634123359345,
+          "guarded_return_period_ratio": 1.0060937670048464,
+          "guarded_radius": 0.039540858963377244,
+          "guarded_radius_difference_from_primary": 1.1587952819525071e-15
+        }
+      ]
+    }
+  },
+  "reciprocal_zero_w38_to_40": 38.69425707897714,
+  "limits": "Only w changes across the secondary rows; each ON Hopf is recalibrated by the source Hopf condition. These are local coefficient comparisons, not a population survey."
+}

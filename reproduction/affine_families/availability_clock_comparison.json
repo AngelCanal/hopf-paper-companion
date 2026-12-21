@@ -1,0 +1,98 @@
+{
+  "status": "exact symbolic field construction and unit-q tensor calculations completed",
+  "availability_filter": "tau_rec * b_dot = a_star * (b_eq(r)-b)",
+  "equivalent_native_row_multiplier": "a_star/(1+kappa*r)",
+  "affine_family_rate_denominator": "1+kappa*r = a+(a-1)*R when r=r_star*(1+R), a=1+kappa*r_star",
+  "static_map": "b_eq(r)=1/(1+kappa*r), shared by all three clocks",
+  "common_jacobian_max_difference": "each arm's directly differentiated Jacobian is asserted exactly equal as a floating-point matrix at the stated rational operating point; all recorded differences are zero",
+  "affine_cases": [
+    {
+      "a": 3,
+      "D": 20,
+      "X": 8000,
+      "frequency_squared": 8000.0,
+      "clocks": {
+        "native": {
+          "l1": 2.1747322009738525e-05,
+          "q_norm": 1.0000000000000002,
+          "omega": 89.44271909999149,
+          "jacobian_max_abs_difference": 0.0
+        },
+        "reciprocal_fixed": {
+          "l1": -2.8464143456265598e-05,
+          "q_norm": 1.0000000000000002,
+          "omega": 89.44271909999149,
+          "jacobian_max_abs_difference": 0.0
+        },
+        "availability_fixed": {
+          "l1": 0.5696709802824456,
+          "q_norm": 1.0000000000000002,
+          "omega": 89.44271909999149,
+          "jacobian_max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "D": 1,
+      "X": 8,
+      "frequency_squared": 8.0,
+      "clocks": {
+        "native": {
+          "l1": -0.015104337889269598,
+          "q_norm": 1.0,
+          "omega": 2.8284271247461903,
+          "jacobian_max_abs_difference": 0.0
+        },
+        "reciprocal_fixed": {
+          "l1": 0.009611851384080468,
+          "q_norm": 1.0,
+          "omega": 2.8284271247461903,
+          "jacobian_max_abs_difference": 0.0
+        },
+        "availability_fixed": {
+          "l1": 0.8626424715726859,
+          "q_norm": 1.0,
+          "omega": 2.8284271247461903,
+          "jacobian_max_abs_difference": 0.0
+        }
+      }
+    }
+  ],
+  "logistic_case_a2_D1_X1": {
+    "a": 2,
+    "D": 1,
+    "X": 1,
+    "clocks": {
+      "native": {
+        "l1_exact_target": "-194/1485",
+        "l1_tensor_evaluation": -0.13063973063973439,
+        "q_norm": 1.0000000000000002,
+        "omega": 1.0000000000000004,
+        "jacobian_max_abs_difference": 0.0
+      },
+      "reciprocal_fixed": {
+        "l1_exact_target": "14/135",
+        "l1_tensor_evaluation": 0.10370370370370248,
+        "q_norm": 1.0000000000000002,
+        "omega": 1.0000000000000004,
+        "jacobian_max_abs_difference": 0.0
+      },
+      "availability_fixed": {
+        "l1_exact_target": "2371/5940",
+        "l1_tensor_evaluation": 0.3991582491582473,
+        "q_norm": 1.0000000000000002,
+        "omega": 1.0000000000000004,
+        "jacobian_max_abs_difference": 0.0
+      }
+    }
+  },
+  "invariant_plane_control_at_a3_D1_X8": {
+    "native_radial_cubic": "-3/272",
+    "reciprocal_fixed_radial_cubic": "21/2992",
+    "both_row_invariant_preserving_control": "3/68",
+    "control_multiplier": "1-a*z applied to both I and resource rows",
+    "normalization": "shared canonical center-plane coordinates from D=1 audit"
+  },
+  "method": "SymPy differentiates the complete rational or cubic-jet vector fields through order three; NumPy evaluates the standard Kuznetsov tensor formula with unit-Euclidean q and p^T q=1."
+}

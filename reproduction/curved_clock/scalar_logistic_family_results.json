@@ -1,0 +1,140 @@
+{
+  "status": "exact cubic-jet, characteristic, and boundary checks passed",
+  "model": {
+    "equilibrium": "r*=p, b*=1/2",
+    "gain": "J=10/(3p(1-p))",
+    "rate_rhs": "3*(sigmoid(logit(p)+J*(r*b-p/2))-r)",
+    "native_resource": "mu*b'=1-(1+r/p)*b",
+    "availability_fixed_resource": "mu*b'=2*(1-(1+r/p)*b)/(1+r/p)",
+    "shared_static_map": "positive-resource equilibrium branch b_eq(r)=1/(1+r/p); reciprocal clock also has a boundary equilibrium b=0",
+    "rate_range": "(0,1) by logistic saturation; state square [0,1]^2 is forward invariant"
+  },
+  "jacobian": [
+    [
+      2,
+      "10p"
+    ],
+    [
+      "-1/(2p)",
+      -2
+    ]
+  ],
+  "characteristic_polynomial": "lambda^2+1",
+  "hopf_frequency": 1,
+  "crossing_slope_dReLambda_dmu": "1",
+  "unit_q_l1_formulas": {
+    "common_prefactor": "20/(9*(1 - p)**2*(20*p**2 + 1))",
+    "native": "20*(151*p**2 - 82*p + 6)/(9*(20*p**4 - 40*p**3 + 21*p**2 - 2*p + 1))",
+    "reciprocal_fixed": "20*(172*p**2 - 109*p + 12)/(9*(20*p**4 - 40*p**3 + 21*p**2 - 2*p + 1))",
+    "availability_fixed": "25*(152*p**2 - 107*p + 15)/(9*(20*p**4 - 40*p**3 + 21*p**2 - 2*p + 1))"
+  },
+  "sign_boundaries": {
+    "native_roots": [
+      "41/151 - 5*sqrt(31)/151",
+      "5*sqrt(31)/151 + 41/151"
+    ],
+    "reciprocal_fixed_roots": [
+      "109/344 - 5*sqrt(145)/344",
+      "5*sqrt(145)/344 + 109/344"
+    ],
+    "availability_fixed_roots": [
+      "107/304 - sqrt(2329)/304",
+      "sqrt(2329)/304 + 107/304"
+    ],
+    "reversal_native_negative_reciprocal_positive": [
+      "41/151 - 5*sqrt(31)/151",
+      "109/344 - 5*sqrt(145)/344"
+    ],
+    "reversal_native_positive_reciprocal_negative": [
+      "5*sqrt(31)/151 + 41/151",
+      "5*sqrt(145)/344 + 109/344"
+    ],
+    "decimal_boundaries_native_and_reciprocal": [
+      0.08716012043609199,
+      0.1418372880989492,
+      0.45588623717980203,
+      0.49188364213360897
+    ],
+    "availability_fixed_roots_numeric": [
+      0.1932246248419256,
+      0.5107227435791271
+    ],
+    "reversal_native_negative_availability_positive": [
+      "41/151 - 5*sqrt(31)/151",
+      "107/304 - sqrt(2329)/304"
+    ],
+    "reversal_native_positive_availability_negative": [
+      "5*sqrt(31)/151 + 41/151",
+      "sqrt(2329)/304 + 107/304"
+    ]
+  },
+  "exact_examples": [
+    {
+      "p": "1/10",
+      "l1_native_exact": "-1150/729",
+      "l1_reciprocal_fixed_exact": "4700/729",
+      "l1_availability_fixed_exact": "12125/729",
+      "l1_native_decimal": -1.5775034293552812,
+      "l1_reciprocal_fixed_decimal": 6.44718792866941,
+      "l1_availability_fixed_decimal": 16.632373113854594,
+      "signs": {
+        "native": "negative",
+        "reciprocal_fixed": "positive",
+        "availability_fixed": "positive"
+      }
+    },
+    {
+      "p": "7/15",
+      "l1_native_exact": "3475/3856",
+      "l1_reciprocal_fixed_exact": "-7925/3856",
+      "l1_availability_fixed_exact": "-12875/3856",
+      "l1_native_decimal": 0.9011929460580913,
+      "l1_reciprocal_fixed_decimal": -2.0552385892116183,
+      "l1_availability_fixed_decimal": -3.3389522821576763,
+      "signs": {
+        "native": "positive",
+        "reciprocal_fixed": "negative",
+        "availability_fixed": "negative"
+      }
+    }
+  ],
+  "reciprocal_vs_availability_sign_examples": [
+    {
+      "p": "1/6",
+      "signs": {
+        "native": "negative",
+        "reciprocal_fixed": "negative",
+        "availability_fixed": "positive"
+      }
+    },
+    {
+      "p": "1/2",
+      "signs": {
+        "native": "positive",
+        "reciprocal_fixed": "positive",
+        "availability_fixed": "negative"
+      }
+    }
+  ],
+  "forward_invariance_boundary_signs": {
+    "symbolic_boundary_identity_checks": {
+      "r_zero_full_field": true,
+      "r_one_full_field": true,
+      "native_b1": true,
+      "reciprocal_b0": true,
+      "reciprocal_b1": true,
+      "availability_b0": true,
+      "availability_b1": true
+    },
+    "rate_at_r_zero": "3*p*exp(5/(3*(p - 1)))/(p*exp(5/(3*(p - 1))) - p + 1) > 0 for all b in [0,1]",
+    "rate_at_r_one": "3*(p - 1)*exp(5*(2*b_edge - p)/(3*p*(p - 1)))/(p - (p - 1)*exp(5*(2*b_edge - p)/(3*p*(p - 1)))) < 0 for all b in [0,1] (finite sigmoid argument)",
+    "resource_native_at_b_zero": "1/mu > 0",
+    "resource_native_at_b_one": "(-p - u)/p/mu <= 0 for r in [0,1]",
+    "resource_reciprocal_at_b_zero": "0/mu = 0",
+    "resource_reciprocal_at_b_one": "-2 - 2*u/p/mu <= 0 for r in [0,1]",
+    "resource_availability_fixed_at_b_zero": "2*p/(2*p + u)/mu > 0",
+    "resource_availability_fixed_at_b_one": "2*(-p - u)/(2*p + u)/mu <= 0 for r in [0,1]"
+  },
+  "causal_scope": "At each p the native, reciprocal-fixed, and availability-fixed models share the interior positive-resource equilibrium, complete Jacobian, and Hopf frequency; only the resource vector-field row changes. The reciprocal filter additionally has b=0 as a boundary equilibrium. Parameter values are retuned with p, so across-p changes are not themselves a matched causal comparison.",
+  "method": "SymPy exact derivatives through order three and direct 2D Kuznetsov tensor formula; no finite differences."
+}

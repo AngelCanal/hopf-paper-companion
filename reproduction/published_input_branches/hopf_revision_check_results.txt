@@ -1,0 +1,58 @@
+
+Chen-Miller: direct cubic, mean response, second harmonic, total
+N -3.94551025 +10.4057964 -5.25621694 +1.20406925
+F -2.31726631 +5.62589617 -3.09569827 +0.212931592
+A -3.34510562 +3.77533494 -2.29491292 -1.8646836
+A minus N +0.600404625 -6.6304615 +2.96130402 -3.06875286
+mean-response vectors (native, availability, difference) [ 2.7560283   0.21032643 -1.24999174] [ 0.58515024 -0.01424681 -0.87511368] [-2.17087806 -0.22457324  0.37487806]
+Clock interpolation N to A: interior zero at 0.33695041
+Clock interpolation F to A: interior zero at 0.07924558
+rho=0.010, return/T=1.001858490, oriented radial change=+7.80021955e-05, return state=(0.610817,0.138021,0.209307)
+10-ULP N rho=0.010 -inf: initial g=+1.49e-15, unguarded t/T=1, guarded return/T=1.001858490
+10-ULP N rho=0.010 +inf: initial g=-1.39e-15, unguarded t/T=2.06e-14, guarded return/T=1.001858490
+rho=0.040, return/T=1.016263241, oriented radial change=+0.000807351029, return state=(0.669979,0.144203,0.198127)
+10-ULP N rho=0.040 -inf: initial g=+1.48e-15, unguarded t/T=1.02, guarded return/T=1.016263241
+10-ULP N rho=0.040 +inf: initial g=-1.4e-15, unguarded t/T=5.13e-15, guarded return/T=1.016263241
+rho=0.010, return/T=1.001596778, oriented radial change=+7.12082568e-05, return state=(0.610806,0.138019,0.20931)
+10-ULP F rho=0.010 -inf: initial g=+1.49e-15, unguarded t/T=1, guarded return/T=1.001596778
+10-ULP F rho=0.010 +inf: initial g=-1.39e-15, unguarded t/T=2.1e-14, guarded return/T=1.001596778
+rho=0.040, return/T=1.011781968, oriented radial change=+0.000359568706, return state=(0.669166,0.144111,0.198292)
+10-ULP F rho=0.040 -inf: initial g=+1.48e-15, unguarded t/T=1.01, guarded return/T=1.011781968
+10-ULP F rho=0.040 +inf: initial g=-1.4e-15, unguarded t/T=5.18e-15, guarded return/T=1.011781968
+rho=0.010, return/T=1.001330027, oriented radial change=+5.87697033e-05, return state=(0.610784,0.138017,0.209314)
+10-ULP A rho=0.010 -inf: initial g=+1.49e-15, unguarded t/T=1, guarded return/T=1.001330027
+10-ULP A rho=0.010 +inf: initial g=-1.39e-15, unguarded t/T=2.11e-14, guarded return/T=1.001330027
+rho=0.040, return/T=1.006093767, oriented radial change=-0.000459141037, return state=(0.667621,0.143944,0.198591)
+10-ULP A rho=0.040 -inf: initial g=+1.48e-15, unguarded t/T=1.01, guarded return/T=1.006093767
+10-ULP A rho=0.040 +inf: initial g=-1.4e-15, unguarded t/T=5.18e-15, guarded return/T=1.006093767
+
+Chen-Miller: same-input mean release shift per |z|^2
+A excess-balance prediction D_A=+0.180688251
+N: h11_x=+1.24999174+1.73768076e-17j, balance=-0.199998678, grad(P)h11+D2P=-0.199998678
+A: h11_x=+0.875113682+1.73768076e-17j, balance=+0.0406700622, grad(P)h11+D2P=+0.0406700622
+
+Fixed-calibration sensitivity (w=40; each k frozen after +/-5% target-rate perturbation)
+rel_rate  target_rate  k_fixed  arm  relocated_rH  omega  l1  J_mismatch_vs_nominal_k
+ -5.0% 0.561720767 4.510754793 N 0.591285018 0.134537698 +1.20406925 0
+ -5.0% 0.561720767 4.510754793 F 0.600455672 0.133687104 +0.243753561 0.00968
+ -5.0% 0.561720767 4.510754793 A 0.600455672 0.133687104 -1.87661512 0.00968
+ +0.0% 0.591285018 4.695531361 N 0.591285018 0.134537698 +1.20406925 0
+ +0.0% 0.591285018 4.695531361 F 0.591285018 0.134537698 +0.212931592 9.99e-16
+ +0.0% 0.591285018 4.695531361 A 0.591285018 0.134537698 -1.8646836 9.99e-16
+ +5.0% 0.620849269 4.880307930 N 0.591285018 0.134537698 +1.20406925 0
+ +5.0% 0.620849269 4.880307930 F 0.581974657 0.135203035 +0.186455483 0.00972
+ +5.0% 0.620849269 4.880307930 A 0.581974657 0.135203035 -1.85091874 0.00972
+
+Cortes: direct cubic, mean response, second harmonic, total
+N -0.0047181417 +0.0120864133 -0.00602273287 +0.00134553871
+F -0.00383753307 +0.0095190234 -0.00484059747 +0.000840892861
+A -0.00459437267 +0.00637903756 -0.0035215712 -0.00173690631
+A minus N +0.000123769035 -0.00570737572 +0.00250116167 -0.00308244502
+mean-response vectors (native, availability, difference) [ 0.03392125 -0.00258752  0.00065842] [-0.14314518  0.00044603 -0.00237809] [-0.17706643  0.00303355 -0.00303651]
+Clock interpolation N to A: interior zero at 0.27271739
+Clock interpolation F to A: interior zero at 0.18963709
+
+Cortes: same-input mean release shift per |z|^2
+A excess-balance prediction D_A=+0.042955543
+N: h11_x=+0.00258751875-5.06251835e-19j, balance=-0.0129375937, grad(P)h11+D2P=-0.0129375937
+A: h11_x=-0.00044603097-5.11934549e-19j, balance=+0.0451856978, grad(P)h11+D2P=+0.0451856978

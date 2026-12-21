@@ -1,0 +1,70 @@
+{
+  "selection": "geometric mean of independently estimated local D=10 edge amplitudes at mu=.999; selected before these trajectory outcomes",
+  "equilibria": {
+    "OFF": [
+      0.009821630605761331,
+      0.01143473051336167,
+      0.9421650200229079
+    ],
+    "middle": [
+      0.103168956831226,
+      0.07270469189356868,
+      0.6079744432114396
+    ],
+    "ON": [
+      0.5912850178307174,
+      0.1359991819327737,
+      0.21296844233895246
+    ]
+  },
+  "results": [
+    {
+      "arm": "native",
+      "mu": 0.999,
+      "pulse_duration_model_time": 10.0,
+      "pulse_duration_seconds": 0.1,
+      "pulse_delta_I": 0.09614593358362586,
+      "edge_native_delta_I": 0.06130026230756839,
+      "edge_fixed_delta_I": 0.15079936360281587,
+      "edge_geometric_mean": 0.09614593358362586,
+      "Tmax_model_time": 212349.15989714483,
+      "Tmax_seconds": 2123.491598971448,
+      "status": "OFF",
+      "window_start_model_time": 3768.0,
+      "classification_time_model_time": 4018.0,
+      "classification_time_seconds": 40.18,
+      "final_250_model_unit_max_distance": 1.1102230246251565e-15,
+      "final_250_model_unit_max_rhs_inf": 5.334404923123875e-17,
+      "final_250_model_unit_min_distance": 1.1102230246251565e-15,
+      "pulse_offset_distance_from_on_inf": 0.070696068576521,
+      "states_sampled_in_unit_interval": true,
+      "solver_success": true,
+      "rhs_evaluations": 3191687,
+      "message": "The solver successfully reached the end of the integration interval."
+    },
+    {
+      "arm": "fixed",
+      "mu": 0.999,
+      "pulse_duration_model_time": 10.0,
+      "pulse_duration_seconds": 0.1,
+      "pulse_delta_I": 0.09614593358362586,
+      "edge_native_delta_I": 0.06130026230756839,
+      "edge_fixed_delta_I": 0.15079936360281587,
+      "edge_geometric_mean": 0.09614593358362586,
+      "Tmax_model_time": 212349.15989714483,
+      "Tmax_seconds": 2123.491598971448,
+      "status": "ON",
+      "window_start_model_time": 185127.0,
+      "classification_time_model_time": 185377.0,
+      "classification_time_seconds": 1853.77,
+      "final_250_model_unit_max_distance": 9.735320882775511e-09,
+      "final_250_model_unit_max_rhs_inf": 1.3129481946094756e-09,
+      "final_250_model_unit_min_distance": 1.0890305324195992e-09,
+      "pulse_offset_distance_from_on_inf": 0.07131795444092592,
+      "states_sampled_in_unit_interval": true,
+      "solver_success": true,
+      "rhs_evaluations": 3185915,
+      "message": "The solver successfully reached the end of the integration interval."
+    }
+  ]
+}

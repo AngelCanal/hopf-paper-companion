@@ -1,0 +1,33 @@
+{
+  "method": "Independent SciPy solve_bvp periodic collocation at fixed I, with free period and Hopf-mode phase pin; the collocation solver updates the orbit independently of the shooting solver.",
+  "rows": [
+    {
+      "arm": "native",
+      "abs_delta_I": 0.0006,
+      "period_seconds": 0.4693001230288944,
+      "period_model_units": 46.93001230288944,
+      "rate_peak_to_peak": 0.09776794830090152,
+      "shooting_rate_peak_to_peak": 0.09776795809089212,
+      "rate_peak_to_peak_abs_difference": 9.789990595976406e-09,
+      "shooting_period_seconds": 0.46930012322297415,
+      "period_seconds_abs_difference": 1.9407975226926055e-10,
+      "periodic_boundary_residual_inf": 0.0,
+      "phase_residual": 2.0816681711721685e-17,
+      "bvp_nodes": 295
+    },
+    {
+      "arm": "availability",
+      "abs_delta_I": 0.0006,
+      "period_seconds": 0.4676680537363062,
+      "period_model_units": 46.76680537363062,
+      "rate_peak_to_peak": 0.06869593730826495,
+      "shooting_rate_peak_to_peak": 0.06869593330945856,
+      "rate_peak_to_peak_abs_difference": 3.998806397120802e-09,
+      "shooting_period_seconds": 0.46766805334222994,
+      "period_seconds_abs_difference": 3.940762716148072e-10,
+      "periodic_boundary_residual_inf": 0.0,
+      "phase_residual": 6.938893903907228e-18,
+      "bvp_nodes": 305
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+[
+  {
+    "cell_index": 0,
+    "graph_index": 0,
+    "seed": 2026120100,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 1,
+    "seed": 2026120201,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 2,
+    "seed": 2026120302,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 3,
+    "seed": 2026120403,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 4,
+    "seed": 2026120504,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 5,
+    "seed": 2026120605,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 6,
+    "seed": 2026120706,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 7,
+    "seed": 2026120807,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 8,
+    "seed": 2026120908,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 9,
+    "seed": 2026121009,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 10,
+    "seed": 2026121110,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 0,
+    "graph_index": 11,
+    "seed": 2026121211,
+    "degree": 2,
+    "topology": "symmetric",
+    "edge_count": 48,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 0,
+    "seed": 2026121300,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 1,
+    "seed": 2026121401,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 2,
+    "seed": 2026121502,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 3,
+    "seed": 2026121603,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 4,
+    "seed": 2026121704,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 5,
+    "seed": 2026121805,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 6,
+    "seed": 2026121906,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 7,
+    "seed": 2026122007,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 8,
+    "seed": 2026122108,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 9,
+    "seed": 2026122209,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 10,
+    "seed": 2026122310,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 1,
+    "graph_index": 11,
+    "seed": 2026122411,
+    "degree": 2,
+    "topology": "directed",
+    "edge_count": 48,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 0,
+    "seed": 2026122500,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 1,
+    "seed": 2026122601,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 2,
+    "seed": 2026122702,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 3,
+    "seed": 2026122803,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 4,
+    "seed": 2026122904,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 5,
+    "seed": 2026123005,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 6,
+    "seed": 2026123106,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 7,
+    "seed": 2026123207,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 8,
+    "seed": 2026123308,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 9,
+    "seed": 2026123409,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 10,
+    "seed": 2026123510,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 2,
+    "graph_index": 11,
+    "seed": 2026123611,
+    "degree": 4,
+    "topology": "symmetric",
+    "edge_count": 96,
+    "symmetric_is_regular": true
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 0,
+    "seed": 2026123700,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 1,
+    "seed": 2026123801,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 2,
+    "seed": 2026123902,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 3,
+    "seed": 2026124003,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 4,
+    "seed": 2026124104,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 5,
+    "seed": 2026124205,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 6,
+    "seed": 2026124306,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 7,
+    "seed": 2026124407,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 8,
+    "seed": 2026124508,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 9,
+    "seed": 2026124609,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 10,
+    "seed": 2026124710,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  },
+  {
+    "cell_index": 3,
+    "graph_index": 11,
+    "seed": 2026124811,
+    "degree": 4,
+    "topology": "directed",
+    "edge_count": 96,
+    "symmetric_is_regular": false
+  }
+]

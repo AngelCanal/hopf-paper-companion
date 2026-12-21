@@ -1,0 +1,30 @@
+{
+  "status": "exact symbolic planar Hopf derivation completed; native and reciprocal controls match the manuscript",
+  "operating_point": "r0>0, kappa>0, tau>0; a=1+kappa*r0>1; omega>0",
+  "hopf_constraints": {
+    "ell": "(a + omega**2*tau**2)/(tau*(a - 1))",
+    "v": "a*(a**2 + omega**2*tau**2)/(tau*(a - 1))",
+    "trace": "0",
+    "determinant": "omega**2"
+  },
+  "shared_jacobian": [
+    [
+      "a/tau",
+      "-a*r_0*(a**2 + omega**2*tau**2)/(tau*(a - 1))"
+    ],
+    [
+      "(a - 1)/(a*r_0*tau)",
+      "-a/tau"
+    ]
+  ],
+  "canonical_radial_cubic_coefficients": {
+    "native": "a*(2*a + omega**2*tau**2 - 1)/(8*omega**2*r_0**2*tau**3)",
+    "reciprocal": "a*(a + omega**2*tau**2)/(8*omega**2*r_0**2*tau**3)",
+    "availability": "(a**2 + omega**2*tau**2)/(8*omega**2*r_0**2*tau**3)"
+  },
+  "native_control_expected": "a*(2*a + omega**2*tau**2 - 1)/(8*omega**2*r_0**2*tau**3)",
+  "reciprocal_control_expected": "a*(a + omega**2*tau**2)/(8*omega**2*r_0**2*tau**3)",
+  "availability_sign": "strictly positive for every interior Hopf in this model class",
+  "scope": "one rate and one resource, locally affine rate field, positive interior equilibrium, equal static availability map and matched Jacobian; no claim for nonlinear activation, multiple resources, networks, or finite-amplitude behavior",
+  "method": "SymPy differentiates each full two-state vector field through order three, transforms the exact Hopf Jacobian to the canonical planar rotation, and evaluates the standard planar first-Lyapunov formula."
+}

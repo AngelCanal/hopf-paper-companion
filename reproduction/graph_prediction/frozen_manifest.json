@@ -1,0 +1,48 @@
+{
+  "script": "run_graph_prediction.py",
+  "scope": "designed graph stress test; no biological prevalence claim",
+  "n_per_cell": 12,
+  "cells": [
+    {
+      "degree": 2,
+      "topology": "symmetric"
+    },
+    {
+      "degree": 2,
+      "topology": "directed"
+    },
+    {
+      "degree": 4,
+      "topology": "symmetric"
+    },
+    {
+      "degree": 4,
+      "topology": "directed"
+    }
+  ],
+  "n_nodes": 24,
+  "seed_rule": "2026120100 + 100*(cell_index*12+graph_index) + graph_index (fixed unique seeds)",
+  "e_values": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "X": 8.0,
+  "a_base": 3.0,
+  "mu_bounds": [
+    0.5,
+    2.0
+  ],
+  "near_zero": 1e-05,
+  "predictors": {
+    "spectral_secant": "marginhat(.20)=2*margin(.10)-margin(0); <=0 predicts preempted",
+    "spectral_last": "margin(.10)<=0 predicts preempted",
+    "l1_secant": "l1hat(.20)=2*l1(.10)-l1(0), per arm",
+    "l1_last": "use reversal label at .10",
+    "combine": "if either support root/pair/slope unresolved or predicted min(abs(l1))<=1e-5 => unresolved; else spectral preemption first, then l1 same/reversal"
+  },
+  "analysis_timing_note": "The spectral-margin two-level classifier was specified after the first descriptive .20 status summary had been viewed. It is a fixed algebraic rule with no fitted thresholds, but predictive metrics are exploratory, not a blinded holdout estimate.",
+  "archive": "all full eigenvalues and normalized critical p/q for all four conditions, plus frozen topology/perturbation arrays",
+  "symmetric_degree2_note": "connected 2-regular simple graphs are cycles and are isomorphic; random labels do not create distinct unlabeled topology."
+}

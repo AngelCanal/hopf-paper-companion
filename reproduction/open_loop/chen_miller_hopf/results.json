@@ -1,0 +1,466 @@
+{
+  "source": {
+    "paper": "Chen & Miller (2020), The Journal of Mathematical Neuroscience 10:15",
+    "doi": "10.1186/s13408-020-00093-w",
+    "equations": "Eqs. (4)-(7); single-unit Hopf Eqs. (11)-(13), (18)-(20); Fig. 9 caption",
+    "url": "https://link.springer.com/article/10.1186/s13408-020-00093-w",
+    "parameter_source": "Paper standard set a=6.25,b=1.25,w_ii=40,theta=5; paper-released n1_phase_diagram.m sets tau_r=0.01,tau_s=0.05,tau_d=0.25 s, hence alpha=tau_r/tau_s=0.2 and beta=epsilon=tau_r/tau_d=0.04.",
+    "code": "https://github.com/blchen00/attractor-itinerancy-paper/blob/master/n1_phase_diagram.m"
+  },
+  "parameters": {
+    "a": 6.25,
+    "b": 1.25,
+    "w": 40.0,
+    "theta": 5.0,
+    "alpha": 0.2,
+    "beta": 0.04,
+    "mu": 1.0,
+    "k": 4.695531361441984
+  },
+  "published_hopf_calibration": {
+    "algebraic_H2_candidate_diagnostics": [
+      {
+        "r": 0.03480336000393253,
+        "A0": -0.0005672828851124852,
+        "A1": -0.0004517133026720032,
+        "A2": 1.255847197230803,
+        "H2": -1.940721888749053e-17,
+        "admissible_hopf": false
+      },
+      {
+        "r": 0.5912850178307174,
+        "A0": 0.025689932039862046,
+        "A1": 0.018100392084439344,
+        "A2": 1.4193025167641213,
+        "H2": 9.367506770274758e-17,
+        "admissible_hopf": true
+      }
+    ],
+    "selected_admissible_on_rate": 0.5912850178307174,
+    "s": 0.1359991819327737,
+    "d": 0.21296844233895246,
+    "I_H": -0.0706871604913113,
+    "paper_figure9_I_H_rounded": -0.07069,
+    "difference_from_rounded": 2.839508688706749e-06,
+    "A0": 0.025689932039862046,
+    "A1": 0.018100392084439344,
+    "A2": 1.4193025167641213,
+    "H2": 9.367506770274758e-17,
+    "omega_from_source_coeffs": 0.13453769763318885
+  },
+  "equilibrium_residuals": {
+    "native": [
+      1.1102230246251565e-16,
+      0.0,
+      0.0
+    ],
+    "fixed_clock": [
+      1.1102230246251565e-16,
+      0.0,
+      0.0
+    ]
+  },
+  "jacobian_checks": {
+    "source_formula_max_abs": 3.552713678800501e-15,
+    "native_vs_clock_max_abs": 0.0,
+    "source_eigenvalues": [
+      [
+        -1.4193025167641213,
+        0.0
+      ],
+      [
+        2.1467203015212988e-16,
+        0.13453769763318926
+      ],
+      [
+        2.1467203015212988e-16,
+        -0.13453769763318926
+      ]
+    ]
+  },
+  "modes": {
+    "omega": 0.13453769763318926,
+    "q_norm": 1.0,
+    "q": [
+      [
+        0.9694572510915123,
+        1.1872427194594123e-16
+      ],
+      [
+        0.10028852392833837,
+        0.013492587108349647
+      ],
+      [
+        -0.18162379550660648,
+        0.13009841379994552
+      ]
+    ],
+    "p": [
+      [
+        0.14457178066857526,
+        0.08224630664555105
+      ],
+      [
+        3.020728825496101,
+        5.1902722780354456
+      ],
+      [
+        -0.31328165823283693,
+        3.3049580437908
+      ]
+    ],
+    "vdot_p_q": [
+      1.0,
+      3.469446951953614e-17
+    ],
+    "right_eigen_residual": 2.1193355362348727e-16,
+    "left_eigen_residual": 8.988563055339469e-16
+  },
+  "unfolding": {
+    "parameter": "mu in beta(mu)=beta_H/mu at fixed I=I_H; same full J(mu) for both models",
+    "alpha_prime_complex": [
+      0.07527405400445453,
+      -0.06550226162058433
+    ],
+    "alpha_prime_shared": 0.07527405400445453,
+    "finite_difference_centered_h1e-4": 0.07527405471945527,
+    "fd_abs_error": 7.150007391709678e-10,
+    "native_input_unfolding_dReLambda_dI": -0.1721079692249746,
+    "distinction": "The paper varies I_app at fixed model parameters; this comparison fixes the paper\u2019s I_H and varies only the common depression timescale factor mu. beta/mu scales both use and recovery terms in the depression equation; it is not isolated recovery with release probability held fixed."
+  },
+  "kuznetsov": {
+    "convention": "B=D\u00b2f, C=D\u00b3f; <p,q>=conj(p)^T q; ||q||\u2082=1 and phase largest-magnitude q component real positive; A q=i\u03c9q, A\u1d40p=\u2212i\u03c9p; l1=Re<G>/(2\u03c9). Time is dimensionless in tau_r units; l1 is invariant under constant time rescaling, while omega*l1 is per tau_r and equals 100 times the numerical value per second.",
+    "native": {
+      "G_complex": [
+        0.3239854102806392,
+        -2.268160741946229
+      ],
+      "Re_G": 0.3239854102806392,
+      "l1": 1.204069253377482,
+      "omega_l1": 0.1619927051403196,
+      "term1_norm": 7.211981321773867,
+      "term2_norm": 3.2199590142628316,
+      "term3_norm": 3.276454125165141,
+      "projected_terms": [
+        [
+          -1.0616397299041354,
+          0.30025822730492957
+        ],
+        [
+          2.799943790880251,
+          -1.7140390144941855
+        ],
+        [
+          -1.4143186506954761,
+          -0.8543799547569724
+        ]
+      ]
+    },
+    "fixed_clock": {
+      "G_complex": [
+        0.05729465219562857,
+        -1.5590959520275653
+      ],
+      "Re_G": 0.05729465219562857,
+      "l1": 0.21293159167863776,
+      "omega_l1": 0.028647326097814285,
+      "term1_norm": 7.217604634815657,
+      "term2_norm": 3.2372878163132603,
+      "term3_norm": 2.734460776085159,
+      "projected_terms": [
+        [
+          -0.6235193472351097,
+          1.1382968333258332
+        ],
+        [
+          1.5137902358267539,
+          -1.407704946585853
+        ],
+        [
+          -0.8329762363960153,
+          -1.289687838767546
+        ]
+      ]
+    },
+    "delta_fixed_minus_native_ReG": -0.26669075808501064
+  },
+  "clock_only_tensor_change": {
+    "frobenius_norm_DeltaB": 1.798926266654564,
+    "frobenius_norm_DeltaC": 4.066449443275286,
+    "DeltaB_tensor": [
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0,
+          -0.25
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.25,
+          0.0,
+          -1.76384118130282
+        ]
+      ]
+    ],
+    "DeltaC_tensor": [
+      [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -2.34776568072099
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            -2.34776568072099
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.34776568072099,
+            0.0,
+            0.0
+          ]
+        ]
+      ]
+    ],
+    "analytic_DeltaB_rd": -0.25,
+    "analytic_DeltaB_dd": -1.763841181302817,
+    "analytic_DeltaC_rdd": -2.347765680720992,
+    "DeltaB_analytic_entry_max_abs_error": 3.1086244689504383e-15,
+    "DeltaC_analytic_entry_abs_error": 1.7763568394002505e-15,
+    "DeltaB_q_qbar": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        6.938893903907228e-17,
+        0.0
+      ]
+    ],
+    "expanded_five_nonzero_terms_ReG": {
+      "deltaC": [
+        0.43812038266902587,
+        0.8380386060209044
+      ],
+      "deltaB_outer_first_resolvent": [
+        -1.2861535550534966,
+        0.30633406790833867
+      ],
+      "deltaB_outer_second_resolvent": [
+        0.1395346226083996,
+        -0.09936441777778214
+      ],
+      "deltaB_inner_second_resolvent": [
+        0.4378788165055731,
+        -0.2232341932247957
+      ],
+      "deltaB_quadratic_second_resolvent": [
+        0.003928975185489346,
+        -0.1127092730079964
+      ]
+    },
+    "expanded_five_term_sum_ReG": -0.26669075808500875,
+    "direct_native_to_clock_delta_ReG": -0.26669075808501064,
+    "expanded_vs_direct_delta_ReG_abs_error": 1.887379141862766e-15,
+    "Delta_ReG": -0.26669075808501064,
+    "Delta_l1": -0.9911376616988442,
+    "Delta_omega_l1": -0.13334537904250532
+  },
+  "validation": {
+    "rhs_jacobian_identical_equilibrium": true,
+    "J_mu_identity": "Native and fixed-clock J(mu) have identical analytic entries because k=1+a*rH and dH=1/(1+a*rH); exact entrywise equality at mu=1 is checked against the paper Jacobian above.",
+    "tensor_symmetry_B_max_asymmetry": 0.0,
+    "tensor_symmetry_C_max_asymmetry": 0.0,
+    "native_directional_tensor_checks": {
+      "B_directional_relative_error": 1.0216412702986072e-05,
+      "C_directional_relative_error": 5.194906888875948e-07
+    },
+    "fixed_clock_directional_tensor_checks": {
+      "B_directional_relative_error": 1.021394294211938e-05,
+      "C_directional_relative_error": 5.19490266488082e-07
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "script": "run_ensemble.py",
+  "seed_rule": "2026113000 + 100*k + i; k=0 directed, k=1 symmetric",
+  "graph_count_each": 24,
+  "rows_each": 4,
+  "cases": [
+    {
+      "X": 8.0,
+      "e": 0.0
+    },
+    {
+      "X": 8.0,
+      "e": 0.1
+    },
+    {
+      "X": 8.0,
+      "e": 0.2
+    },
+    {
+      "X": 6.5,
+      "e": 0.2
+    }
+  ],
+  "near_zero_threshold": 1e-05,
+  "mu_bounds": [
+    0.5,
+    2.0
+  ],
+  "draw_order": [
+    "P topology",
+    "xi_EE on ordered P edges",
+    "xi_IE on ordered P edges",
+    "xi_EI on ordered P edges",
+    "h_E",
+    "h_I",
+    "h_rec",
+    "h_kappa"
+  ],
+  "frozen_manifest_written_before_coefficient_calculations": true
+}

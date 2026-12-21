@@ -1,0 +1,28 @@
+{
+  "status": "symbolic sensitivity identities verified",
+  "activation_jet": "f(0)=p, f'(0)=p(1-p), f''(0)=c2, f'''(0)=c3",
+  "gain": "J=10/(3p(1-p)) held fixed so A is independent of c2,c3",
+  "native_l1_general_jet": "10*(125*c2**2 - 210*c2*p**3 + 420*c2*p**2 - 210*c2*p - 25*c3*p**2 + 25*c3*p + 72*p**6 - 288*p**5 + 432*p**4 - 288*p**3 + 72*p**2)/(9*p**2*(p - 1)**4*(20*p**2 + 1))",
+  "reciprocal_fixed_l1_general_jet": "10*(125*c2**2 - 180*c2*p**3 + 360*c2*p**2 - 180*c2*p - 25*c3*p**2 + 25*c3*p + 54*p**6 - 216*p**5 + 324*p**4 - 216*p**3 + 54*p**2)/(9*p**2*(p - 1)**4*(20*p**2 + 1))",
+  "availability_fixed_l1_general_jet": "25*(50*c2**2 - 63*c2*p**3 + 126*c2*p**2 - 63*c2*p - 10*c3*p**2 + 10*c3*p + 18*p**6 - 72*p**5 + 108*p**4 - 72*p**3 + 18*p**2)/(9*p**2*(p - 1)**4*(20*p**2 + 1))",
+  "reciprocal_fixed_minus_native_general_jet": "-20*(-5*c2 + 3*p**3 - 6*p**2 + 3*p)/(3*p*(p - 1)**2*(20*p**2 + 1))",
+  "availability_fixed_minus_native_general_jet": "-5*(-35*c2 + 18*p**3 - 36*p**2 + 18*p)/(3*p*(p - 1)**2*(20*p**2 + 1))",
+  "third_derivative_sensitivity_native": "-250/(9*p*(p - 1)**3*(20*p**2 + 1))",
+  "third_derivative_sensitivity_reciprocal_fixed": "-250/(9*p*(p - 1)**3*(20*p**2 + 1))",
+  "third_derivative_sensitivity_availability_fixed": "-250/(9*p*(p - 1)**3*(20*p**2 + 1))",
+  "third_derivative_sensitivity_reciprocal_difference": "0",
+  "third_derivative_sensitivity_availability_difference": "0",
+  "second_derivative_sensitivity_native": "-100*(-25*c2 + 21*p**3 - 42*p**2 + 21*p)/(9*p**2*(p - 1)**4*(20*p**2 + 1))",
+  "second_derivative_sensitivity_reciprocal_fixed": "-100*(-25*c2 + 18*p**3 - 36*p**2 + 18*p)/(9*p**2*(p - 1)**4*(20*p**2 + 1))",
+  "second_derivative_sensitivity_availability_fixed": "-25*(-100*c2 + 63*p**3 - 126*p**2 + 63*p)/(9*p**2*(p - 1)**4*(20*p**2 + 1))",
+  "second_derivative_sensitivity_reciprocal_difference": "100/(3*p*(p - 1)**2*(20*p**2 + 1))",
+  "second_derivative_sensitivity_availability_difference": "175/(3*p*(p - 1)**2*(20*p**2 + 1))",
+  "logistic_substitution": {
+    "c2": "p*(1 - 2*p)*(1 - p)",
+    "c3": "p*(1 - p)*(-6*p*(1 - p) + 1)",
+    "l1_native": "20*(151*p**2 - 82*p + 6)/(9*(p - 1)**2*(20*p**2 + 1))",
+    "l1_reciprocal_fixed": "20*(172*p**2 - 109*p + 12)/(9*(p - 1)**2*(20*p**2 + 1))",
+    "l1_availability_fixed": "25*(152*p**2 - 107*p + 15)/(9*(p - 1)**2*(20*p**2 + 1))"
+  },
+  "scope": "The common c3 term cancels in each matched-clock l1 difference. It shifts all absolute coefficients; clock-dependent separation is governed by lower-order tensors, including f''."
+}

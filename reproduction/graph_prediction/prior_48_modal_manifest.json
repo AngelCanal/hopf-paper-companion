@@ -1,0 +1,29 @@
+{
+  "source_cohort": "hopf_robustness/frozen_graph_draws.npz and ensemble_results.json",
+  "graphs": 48,
+  "conditions_per_graph": 4,
+  "archive_rows": 192,
+  "condition_order": [
+    {
+      "X": 8.0,
+      "e": 0.0
+    },
+    {
+      "X": 8.0,
+      "e": 0.1
+    },
+    {
+      "X": 8.0,
+      "e": 0.2
+    },
+    {
+      "X": 6.5,
+      "e": 0.2
+    }
+  ],
+  "right_vector": "Euclidean norm 1, tracked by overlap from e=0,X=8 within each graph",
+  "left_vector": "transpose-left, scaled to p^T q=1",
+  "full_spectrum": "complex eigenvalues at matched mu_H; mu=1 fallback for saved no-root rows",
+  "max_eigenpair_residual": 2.8507637160076355e-14,
+  "note": "Modal archive reconstructed from unchanged frozen draws and locked saved conditions; no coefficient outcomes refit."
+}

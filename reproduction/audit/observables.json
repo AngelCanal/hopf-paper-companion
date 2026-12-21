@@ -1,0 +1,841 @@
+{
+  "chen": {
+    "laws": {
+      "N": {
+        "mean_displacement_term": -0.19999867822174885,
+        "balance_residual": 0,
+        "release_per_radius_squared": -0.19999867822174885,
+        "release_per_excursion_squared": -0.013299944116808906,
+        "excursion_per_sqrt_distance": 3.9970668874127333,
+        "log_radial_per_signed_offset": 16.075587476772483
+      },
+      "F": {
+        "mean_displacement_term": -0.19999867822174885,
+        "balance_residual": 0,
+        "release_per_radius_squared": -0.19999867822174885,
+        "release_per_excursion_squared": -0.013299944116808906,
+        "excursion_per_sqrt_distance": 8.296536468901493,
+        "log_radial_per_signed_offset": 12.248031886304663
+      },
+      "A": {
+        "mean_displacement_term": -0.14001818914405312,
+        "balance_residual": 0.18068825133677446,
+        "release_per_radius_squared": 0.040670062192721346,
+        "release_per_excursion_squared": 0.002704565646131932,
+        "excursion_per_sqrt_distance": 2.8035886992269683,
+        "log_radial_per_signed_offset": 12.248031886304663
+      }
+    },
+    "limiting_excursion_ratio": 2.959255924804195,
+    "orbits": [
+      {
+        "distance": 1e-05,
+        "laws": {
+          "N": {
+            "offset": 1e-05,
+            "fine": {
+              "period_seconds": 0.467058223315695,
+              "rate_pp": 0.01263953249387506,
+              "mean_release_shift": -2.1249936364708955e-06,
+              "mean_availability_shift": 1.3281210227616969e-05,
+              "release_residual": -5.551115123125783e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.0001608096795696,
+              "transverse": 1.6248776471035386e-29,
+              "nodes": 2588,
+              "absolute_transverse_discrepancy": 9.214851104388784e-15,
+              "phase_transport_error": 6.244400674094961e-12,
+              "boundary_error": 1.7583463332885428e-14,
+              "closure": 0.0,
+              "rms_defect": 2.9989468192041017e-10
+            },
+            "refinement": {
+              "period_seconds": 1.0517864357240114e-11,
+              "rate_pp": 3.895817002330659e-11,
+              "radial": 1.8238566212858132e-10,
+              "mean_release_shift": 1.3100631690576847e-14,
+              "release_residual": 1.1102230246251565e-16
+            },
+            "shooting": {
+              "period_seconds": 6.611378111642807e-14,
+              "rate_pp": 3.303936985110667e-13,
+              "radial": 1.1024514634527804e-12,
+              "transverse": 1.7030821016018097e-40,
+              "mean_release_shift": 1.637962667247212e-16
+            },
+            "log_radial": 0.0001607967510790287,
+            "release_per_excursion_squared": -0.01330134666581579
+          },
+          "F": {
+            "offset": 1e-05,
+            "fine": {
+              "period_seconds": 0.46714150384702763,
+              "rate_pp": 0.02622955603352628,
+              "mean_release_shift": -9.155503097574291e-06,
+              "mean_availability_shift": 5.722189435963809e-05,
+              "release_residual": -2.7755575615628914e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.0001226128907028,
+              "transverse": 1.6055054650275327e-29,
+              "nodes": 2597,
+              "absolute_transverse_discrepancy": 2.2037927038809373e-14,
+              "phase_transport_error": 6.667665889400184e-12,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.9979013715510027e-10
+            },
+            "refinement": {
+              "period_seconds": 8.870681966755e-12,
+              "rate_pp": 1.861099052646864e-10,
+              "radial": 1.7361667659088198e-10,
+              "mean_release_shift": 1.2981282715429643e-13,
+              "release_residual": 8.049116928532385e-16
+            },
+            "shooting": {
+              "period_seconds": 5.812017533912694e-14,
+              "rate_pp": 9.374680164098148e-10,
+              "radial": 1.0036416142611415e-12,
+              "transverse": 1.4843954632592787e-40,
+              "mean_release_shift": 1.23697303485229e-16
+            },
+            "log_radial": 0.00012260537435672232,
+            "release_per_excursion_squared": -0.013307618266727972
+          },
+          "A": {
+            "offset": -1e-05,
+            "fine": {
+              "period_seconds": 0.46703117307343517,
+              "rate_pp": 0.008865773637799279,
+              "mean_release_shift": 2.1255579840673278e-07,
+              "mean_availability_shift": 4.574570998644445e-06,
+              "release_residual": 9.444871582053871e-07,
+              "balance_rhs": 9.444871582491249e-07,
+              "radial": 0.9998775240447041,
+              "transverse": 1.6310727535821016e-29,
+              "nodes": 2597,
+              "absolute_transverse_discrepancy": 6.328271240363409e-15,
+              "phase_transport_error": 6.378321841219329e-12,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.9975732418325673e-10
+            },
+            "refinement": {
+              "period_seconds": 1.0845935261016848e-11,
+              "rate_pp": 1.1637024677213503e-11,
+              "radial": 1.8641810317632235e-10,
+              "mean_release_shift": 4.996003610813204e-16,
+              "release_residual": 2.3869795029440866e-15
+            },
+            "shooting": {
+              "period_seconds": 6.089573290068984e-14,
+              "rate_pp": 7.773039330249976e-11,
+              "radial": 1.0590417431899368e-12,
+              "transverse": 1.582037940253432e-40,
+              "mean_release_shift": 7.74117439478894e-17
+            },
+            "log_radial": -0.00012248345608817225,
+            "release_per_excursion_squared": 0.0027042054237645247
+          }
+        },
+        "excursion_ratio": 2.9585185800025857
+      },
+      {
+        "distance": 4e-05,
+        "laws": {
+          "N": {
+            "offset": 4e-05,
+            "fine": {
+              "period_seconds": 0.4671716507134059,
+              "rate_pp": 0.02527724884907734,
+              "mean_release_shift": -8.501442722824715e-06,
+              "mean_availability_shift": 5.3134017017480994e-05,
+              "release_residual": -5.551115123125783e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.0006438850183865,
+              "transverse": 1.599676959490435e-29,
+              "nodes": 2573,
+              "absolute_transverse_discrepancy": 1.0269562977782682e-14,
+              "phase_transport_error": 6.676153717190145e-12,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.9963821528148886e-10
+            },
+            "refinement": {
+              "period_seconds": 9.90646453757904e-12,
+              "rate_pp": 5.63677993170586e-11,
+              "radial": 1.7230683546642922e-10,
+              "mean_release_shift": 3.802513859341161e-14,
+              "release_residual": 4.996003610813204e-16
+            },
+            "shooting": {
+              "period_seconds": 6.022959908591474e-14,
+              "rate_pp": 6.366816795999597e-13,
+              "radial": 1.0949019468853294e-12,
+              "transverse": 1.554880776014817e-40,
+              "mean_release_shift": 4.0440571627119865e-16
+            },
+            "log_radial": 0.0006436778133674414,
+            "release_per_excursion_squared": -0.013305555939418337
+          },
+          "F": {
+            "offset": 4e-05,
+            "fine": {
+              "period_seconds": 0.4675048039681606,
+              "rate_pp": 0.05242082247989788,
+              "mean_release_shift": -3.663187834454518e-05,
+              "mean_availability_shift": 0.00022894923965319225,
+              "release_residual": -5.551115123125783e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.000492044142192,
+              "transverse": 1.5247351978256823e-29,
+              "nodes": 2549,
+              "absolute_transverse_discrepancy": 1.8873791418627507e-15,
+              "phase_transport_error": 6.828684176461911e-12,
+              "boundary_error": 4.281320699585124e-15,
+              "closure": 0.0,
+              "rms_defect": 2.995484044505485e-10
+            },
+            "refinement": {
+              "period_seconds": 1.416261552478204e-11,
+              "rate_pp": 1.9250201432896574e-10,
+              "radial": 2.789801722968832e-10,
+              "mean_release_shift": 2.6462165791940606e-13,
+              "release_residual": 9.908740494779522e-15
+            },
+            "shooting": {
+              "period_seconds": 5.340172748447003e-14,
+              "rate_pp": 3.7434513822098836e-11,
+              "radial": 1.0742517986273015e-12,
+              "transverse": 1.3164358293253061e-40,
+              "mean_release_shift": 1.0671530933231699e-15
+            },
+            "log_radial": 0.0004919231281676619,
+            "release_per_excursion_squared": -0.01333065616134213
+          },
+          "A": {
+            "offset": -4e-05,
+            "fine": {
+              "period_seconds": 0.4670634193692799,
+              "rate_pp": 0.017731833725559754,
+              "mean_release_shift": 8.499107178316923e-07,
+              "mean_availability_shift": 1.8302659754165784e-05,
+              "release_residual": 3.77833627845936e-06,
+              "balance_rhs": 3.7783362784829807e-06,
+              "radial": 0.9995101485255836,
+              "transverse": 1.6242200783926193e-29,
+              "nodes": 2596,
+              "absolute_transverse_discrepancy": 2.076117056049041e-14,
+              "phase_transport_error": 5.77704978887999e-12,
+              "boundary_error": 1.2500371594024904e-14,
+              "closure": 0.0,
+              "rms_defect": 2.9877044224752943e-10
+            },
+            "refinement": {
+              "period_seconds": 1.0836054276097684e-11,
+              "rate_pp": 1.6252443835185204e-11,
+              "radial": 1.8223322850730028e-10,
+              "mean_release_shift": 1.2490009027033011e-15,
+              "release_residual": 6.439293542825908e-15
+            },
+            "shooting": {
+              "period_seconds": 6.233902283270254e-14,
+              "rate_pp": 6.15563738870506e-10,
+              "radial": 1.3237189122605741e-12,
+              "transverse": 1.6507856429132075e-40,
+              "mean_release_shift": 2.1677013076247878e-16
+            },
+            "log_radial": -0.000489971490844958,
+            "release_per_excursion_squared": 0.002703124230888465
+          }
+        },
+        "excursion_ratio": 2.9563114165871793
+      },
+      {
+        "distance": 0.0001,
+        "laws": {
+          "N": {
+            "offset": 0.0001,
+            "fine": {
+              "period_seconds": 0.4673986864167749,
+              "rate_pp": 0.03996110172342493,
+              "mean_release_shift": -2.1260960654301275e-05,
+              "mean_availability_shift": 0.00013288100408925807,
+              "release_residual": -2.7755575615628914e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.0016129514918455,
+              "transverse": 1.55040192952215e-29,
+              "nodes": 2573,
+              "absolute_transverse_discrepancy": 8.54871728961369e-15,
+              "phase_transport_error": 6.6314596492164514e-12,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.9998401942676187e-10
+            },
+            "refinement": {
+              "period_seconds": 7.251144129583054e-12,
+              "rate_pp": 1.3259471298709968e-10,
+              "radial": 1.4700973771653025e-10,
+              "mean_release_shift": 1.4127587988355117e-13,
+              "release_residual": 1.4710455076283324e-15
+            },
+            "shooting": {
+              "period_seconds": 4.923839114212569e-14,
+              "rate_pp": 8.15203946014087e-10,
+              "radial": 1.007638417149792e-12,
+              "transverse": 1.2620093969709303e-40,
+              "mean_release_shift": 9.347821724580568e-16
+            },
+            "log_radial": 0.001611652082656305,
+            "release_per_excursion_squared": -0.01331398236669273
+          },
+          "F": {
+            "offset": 0.0001,
+            "fine": {
+              "period_seconds": 0.4682317360679411,
+              "rate_pp": 0.08276406258340552,
+              "mean_release_shift": -9.162975371354576e-05,
+              "mean_availability_shift": 0.0005726859607095847,
+              "release_residual": -2.7755575615628914e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.001238092954095,
+              "transverse": 1.3751091556669207e-29,
+              "nodes": 2666,
+              "absolute_transverse_discrepancy": 3.719247132494261e-15,
+              "phase_transport_error": 2.801110727173098e-12,
+              "boundary_error": 2.6385373889932066e-15,
+              "closure": 0.0,
+              "rms_defect": 2.9947002197539383e-10
+            },
+            "refinement": {
+              "period_seconds": 1.5197287872581455e-12,
+              "rate_pp": 3.032918360901249e-11,
+              "radial": 1.3619994021496495e-11,
+              "mean_release_shift": 6.766809335090329e-14,
+              "release_residual": 2.7755575615628914e-16
+            },
+            "shooting": {
+              "period_seconds": 1.7208456881689926e-15,
+              "rate_pp": 3.621414834675818e-10,
+              "radial": 5.280220705117245e-13,
+              "transverse": 1.0770379996800544e-41,
+              "mean_release_shift": 1.963151321192347e-15
+            },
+            "log_radial": 0.0012373271490401707,
+            "release_per_excursion_squared": -0.013376821083794862
+          },
+          "A": {
+            "offset": -0.0001,
+            "fine": {
+              "period_seconds": 0.4671279559251326,
+              "rate_pp": 0.02803739870862998,
+              "mean_release_shift": 2.1232124788606033e-06,
+              "mean_availability_shift": 4.577854746176668e-05,
+              "release_residual": 9.447780072752154e-06,
+              "balance_rhs": 9.447780072765227e-06,
+              "radial": 0.9987756330594681,
+              "transverse": 1.610591229392758e-29,
+              "nodes": 2595,
+              "absolute_transverse_discrepancy": 6.3282712403633765e-15,
+              "phase_transport_error": 6.228505452885334e-12,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.994076953354702e-10
+            },
+            "refinement": {
+              "period_seconds": 1.0788037130282646e-11,
+              "rate_pp": 2.0451751403527396e-11,
+              "radial": 1.7489931725123142e-10,
+              "mean_release_shift": 2.3037127760972e-15,
+              "release_residual": 1.2434497875801753e-14
+            },
+            "shooting": {
+              "period_seconds": 6.433742427702782e-14,
+              "rate_pp": 9.89524517880369e-10,
+              "radial": 1.0160761121369433e-12,
+              "transverse": 1.6286731531461619e-40,
+              "mean_release_shift": 3.3889788219644557e-17
+            },
+            "log_radial": -0.0012251170901024563,
+            "release_per_excursion_squared": 0.0027009591932627025
+          }
+        },
+        "excursion_ratio": 2.9519165969534304
+      },
+      {
+        "distance": 0.0002,
+        "laws": {
+          "N": {
+            "offset": 0.0002,
+            "fine": {
+              "period_seconds": 0.4677776169653965,
+              "rate_pp": 0.05650003526193215,
+              "mean_release_shift": -4.254651112964303e-05,
+              "mean_availability_shift": 0.00026591569456010933,
+              "release_residual": -5.551115123125783e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.0032367437276295,
+              "transverse": 1.4715134735712336e-29,
+              "nodes": 2569,
+              "absolute_transverse_discrepancy": 4.607425552194385e-15,
+              "phase_transport_error": 6.596024699260416e-12,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.9978634040210463e-10
+            },
+            "refinement": {
+              "period_seconds": 5.3859139370615594e-12,
+              "rate_pp": 1.4554846217151862e-10,
+              "radial": 1.2960388318106197e-10,
+              "mean_release_shift": 2.1893598045608087e-13,
+              "release_residual": 3.469446951953614e-15
+            },
+            "shooting": {
+              "period_seconds": 3.425038030968608e-14,
+              "rate_pp": 4.813961104743747e-10,
+              "radial": 8.779643678735738e-13,
+              "transverse": 8.836588116032296e-41,
+              "mean_release_shift": 1.6837320925520982e-15
+            },
+            "log_radial": 0.0032315167485411672,
+            "release_per_excursion_squared": -0.013328046995915927
+          },
+          "F": {
+            "offset": 0.0002,
+            "fine": {
+              "period_seconds": 0.4694443353718428,
+              "rate_pp": 0.1167642394739471,
+              "mean_release_shift": -0.00018343065619155774,
+              "mean_availability_shift": 0.0011464416011970069,
+              "release_residual": -5.551115123125783e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.0025029135329993,
+              "transverse": 1.157455978042324e-29,
+              "nodes": 2833,
+              "absolute_transverse_discrepancy": 1.043609643147646e-14,
+              "phase_transport_error": 2.136955404623759e-12,
+              "boundary_error": 7.430223400014154e-15,
+              "closure": 0.0,
+              "rms_defect": 2.987516855948237e-10
+            },
+            "refinement": {
+              "period_seconds": 4.17065826319174e-11,
+              "rate_pp": 1.1478312744728214e-09,
+              "radial": 1.0132938932372326e-10,
+              "mean_release_shift": 3.6166070138676787e-12,
+              "release_residual": 2.6451063561694355e-14
+            },
+            "shooting": {
+              "period_seconds": 1.2101430968414206e-14,
+              "rate_pp": 7.857987455173188e-10,
+              "radial": 4.511946372076636e-13,
+              "transverse": 1.4363309259329375e-41,
+              "mean_release_shift": 2.600377595543546e-15
+            },
+            "log_radial": 0.002499786461694936,
+            "release_per_excursion_squared": -0.013454024362312399
+          },
+          "A": {
+            "offset": -0.0002,
+            "fine": {
+              "period_seconds": 0.46723564735685474,
+              "rate_pp": 0.039653012205448035,
+              "mean_release_shift": 4.241199076271407e-06,
+              "mean_availability_shift": 9.163020298913471e-05,
+              "release_residual": 1.8902031554551835e-05,
+              "balance_rhs": 1.890203155453945e-05,
+              "radial": 0.99755213859326,
+              "transverse": 1.588101604174574e-29,
+              "nodes": 2589,
+              "absolute_transverse_discrepancy": 2.4424906541753286e-15,
+              "phase_transport_error": 6.483100547607135e-12,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.99615029020709e-10
+            },
+            "refinement": {
+              "period_seconds": 1.0733247624017395e-11,
+              "rate_pp": 2.4890978167491085e-11,
+              "radial": 1.6892520715572346e-10,
+              "mean_release_shift": 3.7192471324942744e-15,
+              "release_residual": 2.1038726316646716e-14
+            },
+            "shooting": {
+              "period_seconds": 6.38378239159465e-14,
+              "rate_pp": 1.2158221096569832e-09,
+              "radial": 1.0411671524934718e-12,
+              "transverse": 1.5943413407702039e-40,
+              "mean_release_shift": 1.953512086252593e-17
+            },
+            "log_radial": -0.0024508623176829987,
+            "release_per_excursion_squared": 0.0026973437139856085
+          }
+        },
+        "excursion_ratio": 2.9446499264412638
+      },
+      {
+        "distance": 0.0004,
+        "laws": {
+          "N": {
+            "offset": 0.0004,
+            "fine": {
+              "period_seconds": 0.46853750652690596,
+              "rate_pp": 0.07986507294489653,
+              "mean_release_shift": -8.519196184628153e-05,
+              "mean_availability_shift": 0.0005324497615387114,
+              "release_residual": -8.326672684688674e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.0065171854719857,
+              "transverse": 1.325189854128912e-29,
+              "nodes": 2557,
+              "absolute_transverse_discrepancy": 1.2434497875801766e-14,
+              "phase_transport_error": 6.842621454134296e-12,
+              "boundary_error": 2.796447571495479e-15,
+              "closure": 0.0,
+              "rms_defect": 2.990155842003305e-10
+            },
+            "refinement": {
+              "period_seconds": 4.827360733372643e-12,
+              "rate_pp": 2.1252122284209918e-10,
+              "radial": 1.6135914826520548e-10,
+              "mean_release_shift": 4.5169423756874494e-13,
+              "release_residual": 1.326716514427062e-14
+            },
+            "shooting": {
+              "period_seconds": 3.4416913763379853e-15,
+              "rate_pp": 5.165279870489314e-10,
+              "radial": 6.52145004664817e-13,
+              "transverse": 2.1767770344821708e-41,
+              "mean_release_shift": 3.060472339964926e-15
+            },
+            "log_radial": 0.006496040439756572,
+            "release_per_excursion_squared": -0.013356259063102427
+          },
+          "F": {
+            "offset": 0.0004,
+            "fine": {
+              "period_seconds": 0.471873895673336,
+              "rate_pp": 0.1643442459776181,
+              "mean_release_shift": -0.00036757773992746046,
+              "mean_availability_shift": 0.002297360874546295,
+              "release_residual": -2.7755575615628914e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.0051136623218369,
+              "transverse": 8.194966733806181e-30,
+              "nodes": 4609,
+              "absolute_transverse_discrepancy": 8.326672684687854e-17,
+              "phase_transport_error": 1.5091008420649003e-13,
+              "boundary_error": 1.3072833974750272e-15,
+              "closure": 0.0,
+              "rms_defect": 9.855728704856775e-11
+            },
+            "refinement": {
+              "period_seconds": 1.134869975771835e-12,
+              "rate_pp": 1.765787516205819e-11,
+              "radial": 3.389954983390453e-12,
+              "mean_release_shift": 8.132383655379272e-14,
+              "release_residual": 9.992007221626409e-16
+            },
+            "shooting": {
+              "period_seconds": 1.6764367671839864e-14,
+              "rate_pp": 2.630869383457579e-09,
+              "radial": 2.2426505097428162e-14,
+              "transverse": 1.9148743514998625e-41,
+              "mean_release_shift": 1.3382307414988581e-15
+            },
+            "log_radial": 0.005100631953722503,
+            "release_per_excursion_squared": -0.013609438168913218
+          },
+          "A": {
+            "offset": -0.0004,
+            "fine": {
+              "period_seconds": 0.46745152133588164,
+              "rate_pp": 0.05608390303315525,
+              "mean_release_shift": 8.461408007948146e-06,
+              "mean_availability_shift": 0.0001835537002042309,
+              "release_residual": 3.783000004062287e-05,
+              "balance_rhs": 3.783000004068327e-05,
+              "radial": 0.9951077669792674,
+              "transverse": 1.5439556667328348e-29,
+              "nodes": 2575,
+              "absolute_transverse_discrepancy": 1.8873791418627507e-15,
+              "phase_transport_error": 6.864883301216476e-12,
+              "boundary_error": 7.87461622572031e-15,
+              "closure": 0.0,
+              "rms_defect": 2.9935504045327985e-10
+            },
+            "refinement": {
+              "period_seconds": 1.0588030452396424e-11,
+              "rate_pp": 3.149391858414674e-11,
+              "radial": 1.5443679668436516e-10,
+              "mean_release_shift": 6.356026815979021e-15,
+              "release_residual": 3.7247982476174e-14
+            },
+            "shooting": {
+              "period_seconds": 6.888933867799096e-14,
+              "rate_pp": 2.6491378535276056e-11,
+              "radial": 1.0234035840994693e-12,
+              "transverse": 1.6683018737172677e-40,
+              "mean_release_shift": 1.0660756674142624e-17
+            },
+            "log_radial": -0.0049042391666119815,
+            "release_per_excursion_squared": 0.0026900860828242257
+          }
+        },
+        "excursion_ratio": 2.9303282597943006
+      },
+      {
+        "distance": 0.0006,
+        "laws": {
+          "N": {
+            "offset": 0.0006,
+            "fine": {
+              "period_seconds": 0.4693001232229831,
+              "rate_pp": 0.09776796253165387,
+              "mean_release_shift": -0.000127937520667476,
+              "mean_availability_shift": 0.0007996095041711282,
+              "release_residual": -8.326672684688674e-17,
+              "balance_rhs": 0.0,
+              "radial": 1.0098420041538079,
+              "transverse": 1.1929508023071337e-29,
+              "nodes": 2546,
+              "absolute_transverse_discrepancy": 1.9428902930940358e-15,
+              "phase_transport_error": 6.240451569091888e-12,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.997777548093356e-10
+            },
+            "refinement": {
+              "period_seconds": 3.991140751224975e-12,
+              "rate_pp": 3.752577137916546e-10,
+              "radial": 1.2066614374361961e-10,
+              "mean_release_shift": 9.819367541297197e-13,
+              "release_residual": 2.1399548799649892e-14
+            },
+            "shooting": {
+              "period_seconds": 1.2823075934420558e-14,
+              "rate_pp": 4.055759061927233e-10,
+              "radial": 4.929390229335695e-13,
+              "transverse": 7.908928532649268e-42,
+              "mean_release_shift": 3.730793885631245e-15
+            },
+            "log_radial": 0.009793887085596706,
+            "release_per_excursion_squared": -0.013384581633979117
+          },
+          "F": {
+            "offset": 0.0006,
+            "fine": {
+              "period_seconds": 0.47431007614199217,
+              "rate_pp": 0.20033648841488771,
+              "mean_release_shift": -0.0005525040656670366,
+              "mean_availability_shift": 0.0034531504104183264,
+              "release_residual": -1.1102230246251565e-16,
+              "balance_rhs": 0.0,
+              "radial": 1.0078341872740926,
+              "transverse": 5.7963025593374685e-30,
+              "nodes": 2976,
+              "absolute_transverse_discrepancy": 2.164934898019061e-15,
+              "phase_transport_error": 9.237300039746323e-13,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.9952066607832105e-10
+            },
+            "refinement": {
+              "period_seconds": 2.964295475749168e-12,
+              "rate_pp": 4.3420045336972635e-11,
+              "radial": 2.3669954885008337e-13,
+              "mean_release_shift": 2.4877322424288195e-13,
+              "release_residual": 1.0824674490095276e-15
+            },
+            "shooting": {
+              "period_seconds": 1.127986593019159e-13,
+              "rate_pp": 1.1021579482406452e-09,
+              "radial": 6.084022174945858e-14,
+              "transverse": 9.252213240551037e-41,
+              "mean_release_shift": 9.089300492814978e-15
+            },
+            "log_radial": 0.007803659366209996,
+            "release_per_excursion_squared": -0.013766240869108397
+          },
+          "A": {
+            "offset": -0.0006,
+            "fine": {
+              "period_seconds": 0.46766805334230555,
+              "rate_pp": 0.06869593284803965,
+              "mean_release_shift": 1.266045243794589e-05,
+              "mean_availability_shift": 0.0002757722250076311,
+              "release_residual": 5.67840084391702e-05,
+              "balance_rhs": 5.678400843922606e-05,
+              "radial": 0.992666884956606,
+              "transverse": 1.5009008880361146e-29,
+              "nodes": 2568,
+              "absolute_transverse_discrepancy": 1.2490009027033027e-14,
+              "phase_transport_error": 7.332193712612445e-12,
+              "boundary_error": 3.210507400591817e-15,
+              "closure": 0.0,
+              "rms_defect": 2.988758421900536e-10
+            },
+            "refinement": {
+              "period_seconds": 1.0372369629862987e-11,
+              "rate_pp": 3.7209235692614584e-11,
+              "radial": 1.4223322519768544e-10,
+              "mean_release_shift": 8.965050923848139e-15,
+              "release_residual": 5.362377208939506e-14
+            },
+            "shooting": {
+              "period_seconds": 7.133182933216631e-14,
+              "rate_pp": 1.0889821128179378e-09,
+              "radial": 9.683365220780615e-13,
+              "transverse": 1.6714407822773553e-40,
+              "mean_release_shift": 6.761525204752178e-17
+            },
+            "log_radial": -0.007360134503758491,
+            "release_per_excursion_squared": 0.002682793066898213
+          }
+        },
+        "excursion_ratio": 2.9162787389181606
+      }
+    ]
+  },
+  "cortes": {
+    "laws": {
+      "N": {
+        "mean_displacement_term": -0.012937593738719246,
+        "balance_residual": 0,
+        "release_per_radius_squared": -0.012937593738719246,
+        "release_per_excursion_squared": -0.0008088362990333455,
+        "excursion_per_sqrt_distance": 68.43507497585328,
+        "log_radial_per_signed_offset": 4.950746397630589
+      },
+      "F": {
+        "mean_displacement_term": -0.012937593738719246,
+        "balance_residual": 0,
+        "release_per_radius_squared": -0.012937593738719246,
+        "release_per_excursion_squared": -0.0008088362990333455,
+        "excursion_per_sqrt_distance": 79.44345705821864,
+        "log_radial_per_signed_offset": 4.169403459610718
+      },
+      "A": {
+        "mean_displacement_term": 0.0022301548496694796,
+        "balance_residual": 0.042955542964676394,
+        "release_per_radius_squared": 0.04518569781434587,
+        "release_per_excursion_squared": 0.002824932775560526,
+        "excursion_per_sqrt_distance": 55.2764662375865,
+        "log_radial_per_signed_offset": 4.169403459610718
+      }
+    },
+    "limiting_excursion_ratio": 1.4372021669539947,
+    "orbits": [
+      {
+        "distance": 6e-05,
+        "laws": {
+          "N": {
+            "offset": 6e-05,
+            "fine": {
+              "period_seconds": 0.32450563737813193,
+              "rate_pp": 0.5308954718016654,
+              "mean_release_shift": -0.00022792271298710531,
+              "mean_availability_shift": 4.558454259745437e-05,
+              "release_residual": -4.440892098500626e-16,
+              "balance_rhs": 0.0,
+              "radial": 1.0002962861489415,
+              "transverse": 0.4237252336543446,
+              "nodes": 2359,
+              "absolute_transverse_discrepancy": 5.636047184509607e-13,
+              "phase_transport_error": 1.626382673453073e-10,
+              "boundary_error": 0.0,
+              "closure": 0.0,
+              "rms_defect": 2.9974792388321646e-10
+            },
+            "refinement": {
+              "period_seconds": 2.3523016867699198e-11,
+              "rate_pp": 3.3619584449695594e-08,
+              "radial": 2.431799206448204e-10,
+              "mean_release_shift": 2.8886226743907173e-11,
+              "release_residual": 6.439293542825908e-14
+            },
+            "shooting": {
+              "period_seconds": 1.0047518372857667e-13,
+              "rate_pp": 1.281264427888118e-08,
+              "radial": 1.0325074129013956e-12,
+              "transverse": 6.827871601444713e-13,
+              "mean_release_shift": 1.1093635233529187e-13
+            },
+            "log_radial": 0.0002962422648684255,
+            "release_per_excursion_squared": -0.0008086667070652443
+          },
+          "F": {
+            "offset": 6e-05,
+            "fine": {
+              "period_seconds": 0.324512529337973,
+              "rate_pp": 0.6173812078496175,
+              "mean_release_shift": -0.00030826548047935276,
+              "mean_availability_shift": 6.165309609568181e-05,
+              "release_residual": -1.3322676295501878e-15,
+              "balance_rhs": 0.0,
+              "radial": 1.0002486246127225,
+              "transverse": 0.42374727284272157,
+              "nodes": 2359,
+              "absolute_transverse_discrepancy": 5.596079155623102e-13,
+              "phase_transport_error": 1.6209731807860773e-10,
+              "boundary_error": 4.378413429998763e-13,
+              "closure": 0.0,
+              "rms_defect": 2.9959843761232564e-10
+            },
+            "refinement": {
+              "period_seconds": 1.7967849430533533e-11,
+              "rate_pp": 6.042935751793266e-08,
+              "radial": 2.1713497666553394e-10,
+              "mean_release_shift": 6.02664584903323e-11,
+              "release_residual": 1.6076029396572267e-13
+            },
+            "shooting": {
+              "period_seconds": 8.737455203799982e-14,
+              "rate_pp": 3.810392446013111e-09,
+              "radial": 9.834355552129637e-13,
+              "transverse": 6.892819648385284e-13,
+              "mean_release_shift": 2.0268183832661268e-13
+            },
+            "log_radial": 0.0002485937107453219,
+            "release_per_excursion_squared": -0.000808757056680932
+          },
+          "A": {
+            "offset": -6e-05,
+            "fine": {
+              "period_seconds": 0.32447115708318225,
+              "rate_pp": 0.42815298759643916,
+              "mean_release_shift": 0.0005177497687154364,
+              "mean_availability_shift": -5.1115590577466286e-06,
+              "release_residual": 0.0004921919734259816,
+              "balance_rhs": 0.0004921919734271331,
+              "radial": 0.9997497512344741,
+              "transverse": 0.42370758385447366,
+              "nodes": 2326,
+              "absolute_transverse_discrepancy": 5.758171717218374e-13,
+              "phase_transport_error": 1.7297280728489511e-10,
+              "boundary_error": 3.142744146403398e-13,
+              "closure": 0.0,
+              "rms_defect": 2.994412367189773e-10
+            },
+            "refinement": {
+              "period_seconds": 3.148431515498373e-11,
+              "rate_pp": 1.7238698468702296e-08,
+              "radial": 2.9324931372087804e-10,
+              "mean_release_shift": 4.141753606745624e-11,
+              "release_residual": 3.93725052560967e-11
+            },
+            "shooting": {
+              "period_seconds": 1.337263633161001e-13,
+              "rate_pp": 4.219761207124861e-09,
+              "radial": 1.2458922782343507e-12,
+              "transverse": 7.652767308741204e-13,
+              "mean_release_shift": 1.796438432039027e-13
+            },
+            "log_radial": -0.00025028008297312985,
+            "release_per_excursion_squared": 0.002824372380754254
+          }
+        },
+        "excursion_ratio": 1.4419640309307795
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "field_for_homological_solves": "Q(t), t^2=-8, exact Fraction arithmetic",
+  "right_eigenvector_gauge": "q_E=1; q=((1),(3-t)/51,(6-2t)/51)",
+  "sample_theta": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "exact_rational_Re_g32_samples": [
+    "-165/4624",
+    "-29305709/449281712",
+    "4101653599/12130606224",
+    "-228819849/449281712",
+    "-2656984463/449281712"
+  ],
+  "degree_bound": "at most four in theta (checked recurrence structure)",
+  "Newton_forward_differences": [
+    "-165/4624",
+    "-6636907/224640856",
+    "328206295/758162889",
+    "-425499958/252720963",
+    "-410082496/252720963"
+  ],
+  "theta_star": "(55+sqrt(29953))/272",
+  "exact_Re_g32_theta_star_a_plus_b_sqrtD": {
+    "a": "92221116073/2480955892096",
+    "b": "-2122903081/2480955892096",
+    "D": 29953
+  },
+  "sign": "negative",
+  "sign_certificate": "a>0,b<0 and a^2-29953 b^2=-1478915280846951/71968498876380304"
+}

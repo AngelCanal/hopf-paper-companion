@@ -1,0 +1,54 @@
+{
+  "case": "equal_leak_D1",
+  "parameters": {
+    "H": "1",
+    "p": "a+1",
+    "Q": "X+1",
+    "w": "a*(a+1)",
+    "g": "a*(X+1)"
+  },
+  "loop_residual_pair": [
+    "0",
+    "0"
+  ],
+  "G_iw": [
+    "a*(X + a)/(X + 1)",
+    "-a*(a - 1)/(X + 1)"
+  ],
+  "K_iw": [
+    "(a - 1)/(X + 1)",
+    "-(a - 1)/(X + 1)"
+  ],
+  "Fprime_iw": [
+    "4*X/(X + 1)**2",
+    "-2*(X - 1)/(X + 1)**2"
+  ],
+  "Re_G21_native": "a**3*(a - 1)**2*(-X + 2*a + 1)/(X*(X + 1))",
+  "Re_G21_fixed": "a**2*(a - 1)**2*(-2*X**2*a - X**2 + 4*X*a**2 + 9*X*a - X + a**2 + 2*a)/(X*(X + 1)*(4*X + 1))",
+  "Re_delta_G21_fixed_minus_native": "-a**2*(a - 1)**2*(-2*X**2*a + X**2 + 4*X*a**2 - 6*X*a + X + a**2 - a)/(X*(X + 1)*(4*X + 1))",
+  "l1_port_native": "(a**3*(a - 1)**2*(-X + 2*a + 1)/(X*(X + 1)))/(2*sqrt(X))",
+  "l1_port_fixed": "(a**2*(a - 1)**2*(-2*X**2*a - X**2 + 4*X*a**2 + 9*X*a - X + a**2 + 2*a)/(X*(X + 1)*(4*X + 1)))/(2*sqrt(X))",
+  "unit_q_norm_squared": "(X*a**2 + a**4 + a**2 - 2*a + 2)/(X + 1)",
+  "unit_q_ordering_factor": "(-2*X**2*a - X**2 + 4*X*a**2 + 9*X*a - X + a**2 + 2*a)/(a*(4*X + 1)*(-X + 2*a + 1))",
+  "independent_direct_tensor_check": {
+    "point": {
+      "a": 3,
+      "X": 8
+    },
+    "Re_G21_native_direct_tensor": "-1.5",
+    "Re_G21_fixed_direct_tensor": "0.954545454545454545454545454545454545454545454545454545454549",
+    "Re_G21_bothclock_direct_tensor": "5.99999999999999999999999999999999999999999999999999999999999",
+    "expected_exact": {
+      "native": "-3/2",
+      "fixed": "21/22",
+      "bothclock": "6"
+    },
+    "q_eta_norm_squared": "17.5555555555555555555555555555555555555555555555555555555556",
+    "q_normalization": "eta_q=1; p*q=1",
+    "alpha_prime_from_full_eigenvectors": "1.0",
+    "alpha_prime_expected": "1",
+    "status": "both direct full-tensor coefficients match the scalar-port result"
+  },
+  "sign_conditions": "a>1, X>0; l1 signs are signs of Re_G21 because 2*sqrt(X)>0 and Euclidean q norm is positive",
+  "core_gain_legal_domain": "X>max(0,(a-1)-a) = 0 for D=1"
+}

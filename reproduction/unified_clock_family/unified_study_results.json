@@ -1,0 +1,562 @@
+{
+  "grid": {
+    "a": 3.0,
+    "D_min": 0.5,
+    "D_max": 25.0,
+    "D_count": 70,
+    "nu_min": 0.1,
+    "nu_max": 90.0,
+    "nu_count": 96,
+    "points": 6720,
+    "near_zero_threshold": 1e-10,
+    "purpose": "descriptive finite grid; not a zero-surface completeness proof"
+  },
+  "status_counts": {
+    "positive_gain_transverse": 6673,
+    "positive_gain_nontransverse": 0,
+    "positive_gain_reverse_mu": 0,
+    "positive_gain_near_zero_l1": 1,
+    "gain_ineligible": 47
+  },
+  "eligible_sign_class_counts": {
+    "both_supercritical": 2929,
+    "both_subcritical": 660,
+    "native_super_fixed_sub": 5,
+    "native_sub_fixed_super": 3078
+  },
+  "preservation_grid_coverage": {
+    "exact_interval": 3585,
+    "endpoint_absL_plus_absQ_bound": 990,
+    "resource_row_norm_bound": 0,
+    "exact_interior_sign_flip_with_same_sign_endpoints": 4
+  },
+  "examples": [
+    {
+      "label": "D1_preservation_example_X4",
+      "D": 1.0,
+      "nu": 4.0,
+      "X": 4.0,
+      "h": 1.0,
+      "w": 12.0,
+      "g": 15.0,
+      "alpha_prime": 0.9999999999999989,
+      "l1_native": 0.16598360655737712,
+      "l1_fixed": 0.1638138862102218,
+      "L": -0.08027965284474436,
+      "Q": 0.07810993249758913,
+      "decomposition_terms": [
+        -0.1475409836065574,
+        -0.2213114754098359,
+        0.20250723240115726,
+        0.0860655737704917,
+        0.07810993249758913
+      ],
+      "theta_interval": {
+        "endpoint_native": 0.16598360655737712,
+        "endpoint_fixed": 0.1638138862102219,
+        "interior_vertex": [
+          0.5138888888888887,
+          0.1453561957569914
+        ],
+        "minimum": 0.1453561957569914,
+        "maximum": 0.16598360655737712,
+        "preserves_positive_exactly": true,
+        "preserves_negative_exactly": false,
+        "sign_change_exactly": false
+      },
+      "preservation_bound": {
+        "A2": 19.594826861935026,
+        "BN_frobenius_bound": 17.26267650163207,
+        "deltaB_global_bound": 117.56896117161016,
+        "deltaC_global_bound": 155.3640885146886,
+        "resource_A_row_norm": 3.073181485764296,
+        "resource_B_hessian_frobenius": 2.8284271247461903,
+        "p_resource_component": 2.761340254296812,
+        "q_resource_component": 0.18107149208503712,
+        "per_term_L_Q_bounds": [
+          12.727922061357846,
+          12024.431153517864,
+          750.9583316514181,
+          990.7221228945862,
+          191.616660824776
+        ],
+        "R0_2": 11.58299419326702,
+        "R2_2": 1.9087021165690468,
+        "p_norm": 6.826215805424133,
+        "L_bound": 3444.7098825313064,
+        "Q_bound": 47.904165206194,
+        "sum_bound": 3492.6140477375006,
+        "preserves_by_norm_bound": false,
+        "native_margin_over_bound": 4.7524176530441585e-05
+      }
+    },
+    {
+      "label": "D1_reversal_X8",
+      "D": 1.0,
+      "nu": 8.0,
+      "X": 8.0,
+      "h": 1.0,
+      "w": 12.0,
+      "g": 27.0,
+      "alpha_prime": 0.9999999999999993,
+      "l1_native": -0.015104337889269745,
+      "l1_fixed": 0.00961185138408046,
+      "L": -0.016782597654743936,
+      "Q": 0.04149878692809426,
+      "decomposition_terms": [
+        -0.08055646874277123,
+        -0.06041735155707839,
+        0.0872695078046689,
+        0.036921714840436784,
+        0.04149878692809426
+      ],
+      "theta_interval": {
+        "endpoint_native": -0.015104337889269745,
+        "endpoint_fixed": 0.009611851384080577,
+        "interior_vertex": [
+          0.2022058823529404,
+          -0.016801107872745687
+        ],
+        "minimum": -0.016801107872745687,
+        "maximum": 0.009611851384080577,
+        "preserves_positive_exactly": false,
+        "preserves_negative_exactly": false,
+        "sign_change_exactly": true
+      },
+      "preservation_bound": {
+        "A2": 29.756886896851555,
+        "BN_frobenius_bound": 17.26267650163207,
+        "deltaB_global_bound": 178.54132138110933,
+        "deltaC_global_bound": 155.3640885146886,
+        "resource_A_row_norm": 3.073181485764296,
+        "resource_B_hessian_frobenius": 2.8284271247461903,
+        "p_resource_component": 2.2220486043288954,
+        "q_resource_component": 0.15911145683514608,
+        "per_term_L_Q_bounds": [
+          8.999999999999998,
+          8665.146690670636,
+          504.94865804048976,
+          578.4176431658846,
+          98.30470634547055
+        ],
+        "R0_2": 10.569381545624745,
+        "R2_2": 1.411059034908988,
+        "p_norm": 7.065664237077153,
+        "L_bound": 1724.9009010180175,
+        "Q_bound": 17.377981119858614,
+        "sum_bound": 1742.278882137876,
+        "preserves_by_norm_bound": false,
+        "native_margin_over_bound": 8.66929975684252e-06
+      }
+    },
+    {
+      "label": "D1_same_sign_X20",
+      "D": 1.0,
+      "nu": 20.0,
+      "X": 20.0,
+      "h": 1.0,
+      "w": 12.0,
+      "g": 63.0,
+      "alpha_prime": 0.9999999999999997,
+      "l1_native": -0.029506009778286657,
+      "l1_fixed": -0.014430764516446131,
+      "L": -0.000242847817105242,
+      "Q": 0.015318093078945926,
+      "decomposition_terms": [
+        -0.030262574131576087,
+        -0.009078772239472843,
+        0.02749784513683952,
+        0.011600653417104168,
+        0.015318093078945926
+      ],
+      "theta_interval": {
+        "endpoint_native": -0.029506009778286657,
+        "endpoint_fixed": -0.014430764516445973,
+        "interior_vertex": [
+          0.007926829268292739,
+          -0.029506972284878842
+        ],
+        "minimum": -0.029506972284878842,
+        "maximum": -0.014430764516445973,
+        "preserves_positive_exactly": false,
+        "preserves_negative_exactly": true,
+        "sign_change_exactly": false
+      },
+      "preservation_bound": {
+        "A2": 64.2164577967023,
+        "BN_frobenius_bound": 17.26267650163207,
+        "deltaB_global_bound": 385.29874678021383,
+        "deltaC_global_bound": 155.3640885146886,
+        "resource_A_row_norm": 3.073181485764296,
+        "resource_B_hessian_frobenius": 2.8284271247461903,
+        "p_resource_component": 1.823458252881046,
+        "q_resource_component": 0.12262786789699316,
+        "per_term_L_Q_bounds": [
+          5.69209978830308,
+          6546.899506096823,
+          384.00151767693296,
+          373.8043088396973,
+          48.96263782035645
+        ],
+        "R0_2": 10.047463574047963,
+        "R2_2": 1.1473477402215952,
+        "p_norm": 8.574348047778585,
+        "L_bound": 817.3272800695125,
+        "Q_bound": 5.474189326200958,
+        "sum_bound": 822.8014693957135,
+        "preserves_by_norm_bound": false,
+        "native_margin_over_bound": 3.586042426486747e-05
+      }
+    },
+    {
+      "label": "D20_preservation_nu5",
+      "D": 20.0,
+      "nu": 5.0,
+      "X": 2000.0,
+      "h": 1.3608195902048976,
+      "w": 6.245877061469265,
+      "g": 17.658170914542726,
+      "alpha_prime": 0.8454661097633862,
+      "l1_native": 0.0006547157156230759,
+      "l1_fixed": 0.00025065990483210765,
+      "L": -0.0004215610229675648,
+      "Q": 1.750521217658843e-05,
+      "decomposition_terms": [
+        -2.9471808034515146e-05,
+        -3.757074344147237e-05,
+        -0.0003784369639081174,
+        2.391849241654011e-05,
+        1.750521217658843e-05
+      ],
+      "theta_interval": {
+        "endpoint_native": 0.0006547157156230759,
+        "endpoint_fixed": 0.0002506599048320996,
+        "interior_vertex": null,
+        "minimum": 0.0002506599048320996,
+        "maximum": 0.0006547157156230759,
+        "preserves_positive_exactly": true,
+        "preserves_negative_exactly": false,
+        "sign_change_exactly": false
+      },
+      "preservation_bound": {
+        "A2": 376.12237924034946,
+        "BN_frobenius_bound": 178.9323453531819,
+        "deltaB_global_bound": 2256.734275442097,
+        "deltaC_global_bound": 1610.391108178637,
+        "resource_A_row_norm": 3.073181485764296,
+        "resource_B_hessian_frobenius": 2.8284271247461903,
+        "p_resource_component": 1.8195075768041684,
+        "q_resource_component": 0.01473678903658932,
+        "per_term_L_Q_bounds": [
+          0.6825653499846281,
+          11376.001406238036,
+          14.34335389474946,
+          203.18416950494984,
+          0.30856263789913546
+        ],
+        "R0_2": 1.8674717885430834,
+        "R2_2": 0.06670897635806958,
+        "p_norm": 4.422168207635535,
+        "L_bound": 129.62722524151002,
+        "Q_bound": 0.003449835168295599,
+        "sum_bound": 129.6306750766783,
+        "preserves_by_norm_bound": false,
+        "native_margin_over_bound": 5.050623359292102e-06
+      }
+    },
+    {
+      "label": "published_D20_s2000",
+      "D": 20.0,
+      "nu": 20.0,
+      "X": 8000.0,
+      "h": 1.09023872015998,
+      "w": 6.286464191976004,
+      "g": 62.7007874015748,
+      "alpha_prime": 0.9600590593090432,
+      "l1_native": 2.1747322009734802e-05,
+      "l1_fixed": -2.8464143456269345e-05,
+      "L": -5.284530431618867e-05,
+      "Q": 2.633838850184375e-06,
+      "decomposition_terms": [
+        -5.094947798169479e-06,
+        -1.6255951920410037e-06,
+        -4.8283188949548856e-05,
+        2.1584276235706722e-06,
+        2.633838850184375e-06
+      ],
+      "theta_interval": {
+        "endpoint_native": 2.1747322009734802e-05,
+        "endpoint_fixed": -2.846414345626949e-05,
+        "interior_vertex": null,
+        "minimum": -2.846414345626949e-05,
+        "maximum": 2.1747322009734802e-05,
+        "preserves_positive_exactly": false,
+        "preserves_negative_exactly": false,
+        "sign_change_exactly": true
+      },
+      "preservation_bound": {
+        "A2": 1260.6855066642518,
+        "BN_frobenius_bound": 180.06583693082152,
+        "deltaB_global_bound": 7564.11303998551,
+        "deltaC_global_bound": 1620.5925323773936,
+        "resource_A_row_norm": 3.073181485764296,
+        "resource_B_hessian_frobenius": 2.8284271247461903,
+        "p_resource_component": 1.5798725458268719,
+        "q_resource_component": 0.007429555834123821,
+        "per_term_L_Q_bounds": [
+          0.29879436718995667,
+          14676.859162478277,
+          9.597242794627764,
+          142.2656656091057,
+          0.10823583839553749
+        ],
+        "R0_2": 2.7773179699328896,
+        "R2_2": 0.053842172255867696,
+        "p_norm": 7.22587218845443,
+        "L_bound": 82.8967467361499,
+        "Q_bound": 0.000605056730635259,
+        "sum_bound": 82.89735179288053,
+        "preserves_by_norm_bound": false,
+        "native_margin_over_bound": 2.623403708247593e-07
+      }
+    },
+    {
+      "label": "prior_D20_anchor_X4000",
+      "D": 20.0,
+      "nu": 10.0,
+      "X": 4000.0,
+      "h": 1.1804548862784303,
+      "w": 6.2729317670582345,
+      "g": 32.68657835541115,
+      "alpha_prime": 0.9209877762885883,
+      "l1_native": 0.0001300917425551267,
+      "l1_fixed": -1.2781806503941945e-05,
+      "L": -0.00014988597448190884,
+      "Q": 7.012425422846381e-06,
+      "decomposition_terms": [
+        -1.304748115775745e-05,
+        -8.200704390521642e-06,
+        -0.00013555022181437396,
+        6.91243288074422e-06,
+        7.012425422846381e-06
+      ],
+      "theta_interval": {
+        "endpoint_native": 0.0001300917425551267,
+        "endpoint_fixed": -1.2781806503935767e-05,
+        "interior_vertex": null,
+        "minimum": -1.2781806503935767e-05,
+        "maximum": 0.0001300917425551267,
+        "preserves_positive_exactly": false,
+        "preserves_negative_exactly": false,
+        "sign_change_exactly": true
+      },
+      "preservation_bound": {
+        "A2": 666.4378345938276,
+        "BN_frobenius_bound": 179.68789153233078,
+        "deltaB_global_bound": 3998.6270075629654,
+        "deltaC_global_bound": 1617.191023790977,
+        "resource_A_row_norm": 3.073181485764296,
+        "resource_B_hessian_frobenius": 2.8284271247461903,
+        "p_resource_component": 1.6597549165054986,
+        "q_resource_component": 0.010475838911985568,
+        "per_term_L_Q_bounds": [
+          0.4426090384414094,
+          13476.499459460578,
+          11.027536009150497,
+          160.9848211198888,
+          0.17305907847882984
+        ],
+        "R0_2": 2.425207650067158,
+        "R2_2": 0.05794110271722961,
+        "p_norm": 5.483333306862095,
+        "L_bound": 107.90445916204986,
+        "Q_bound": 0.001368152144407325,
+        "sum_bound": 107.90582731419427,
+        "preserves_by_norm_bound": false,
+        "native_margin_over_bound": 1.2056044218662324e-06
+      }
+    },
+    {
+      "label": "nonmonotone_theta_witness_D7_4",
+      "D": 1.75,
+      "nu": 9.05,
+      "X": 27.715625000000003,
+      "h": 1.039177277179236,
+      "w": 9.36141038197845,
+      "g": 28.575073457394716,
+      "alpha_prime": 1.0345713041258198,
+      "l1_native": 0.0008872907042672079,
+      "l1_fixed": 0.0019268007879640814,
+      "L": -0.008201593831189707,
+      "Q": 0.009241103914886105,
+      "decomposition_terms": [
+        -0.011464776796570158,
+        -0.019721016854881833,
+        0.014261628318479816,
+        0.008722571501782472,
+        0.009241103914886105
+      ],
+      "theta_interval": {
+        "endpoint_native": 0.0008872907042672079,
+        "endpoint_fixed": 0.0019268007879636052,
+        "interior_vertex": [
+          0.443756173868909,
+          -0.0009324632448105875
+        ],
+        "minimum": -0.0009324632448105875,
+        "maximum": 0.0019268007879636052,
+        "preserves_positive_exactly": false,
+        "preserves_negative_exactly": false,
+        "sign_change_exactly": true
+      },
+      "preservation_bound": {
+        "A2": 52.80904112660094,
+        "BN_frobenius_bound": 23.471163724480306,
+        "deltaB_global_bound": 316.85424675960564,
+        "deltaC_global_bound": 211.24047352032275,
+        "resource_A_row_norm": 3.073181485764296,
+        "resource_B_hessian_frobenius": 2.8284271247461903,
+        "p_resource_component": 1.8669603184579884,
+        "q_resource_component": 0.10889882060582977,
+        "per_term_L_Q_bounds": [
+          5.175421986792975,
+          5163.3654307375555,
+          185.75462155391395,
+          306.4211753570521,
+          26.214814323536363
+        ],
+        "R0_2": 5.762776447120305,
+        "R2_2": 0.6839867353701136,
+        "p_norm": 5.762284417340842,
+        "L_bound": 537.6245383255823,
+        "Q_bound": 2.489742610397232,
+        "sum_bound": 540.1142809359795,
+        "preserves_by_norm_bound": false,
+        "native_margin_over_bound": 1.6427832693658765e-06
+      }
+    },
+    {
+      "label": "native_transition_near_root",
+      "D": 1.67112720727,
+      "nu": 9.05,
+      "X": 25.273628593046173,
+      "h": 1.034286221771228,
+      "w": 9.528840479068048,
+      "g": 28.609711400156893,
+      "alpha_prime": 1.0355791803426433,
+      "l1_native": -1.1489166392153857e-14,
+      "l1_fixed": 0.0020365808482938307,
+      "L": -0.008376202815916087,
+      "Q": 0.010412783664221511,
+      "decomposition_terms": [
+        -0.013109417979492877,
+        -0.022037959389709445,
+        0.016985235251676688,
+        0.009785939301609547,
+        0.010412783664221511
+      ],
+      "theta_interval": {
+        "endpoint_native": -1.1489166392153857e-14,
+        "endpoint_fixed": 0.0020365808482939347,
+        "interior_vertex": [
+          0.4022076654054022,
+          -0.0016844864897873717
+        ],
+        "minimum": -0.0016844864897873717,
+        "maximum": 0.0020365808482939347,
+        "preserves_positive_exactly": false,
+        "preserves_negative_exactly": false,
+        "sign_change_exactly": true
+      },
+      "preservation_bound": {
+        "A2": 50.579155147329544,
+        "BN_frobenius_bound": 22.81943922018606,
+        "deltaB_global_bound": 303.47493088397727,
+        "deltaC_global_bound": 205.37495298167454,
+        "resource_A_row_norm": 3.073181485764296,
+        "resource_B_hessian_frobenius": 2.8284271247461903,
+        "p_resource_component": 1.883362217206938,
+        "q_resource_component": 0.11267347276966364,
+        "per_term_L_Q_bounds": [
+          5.401856421905992,
+          5313.598639456992,
+          198.98419008259953,
+          317.5094505727189,
+          28.907652643027355
+        ],
+        "R0_2": 6.0261887888190175,
+        "R2_2": 0.7201793064223369,
+        "p_norm": 5.82789645833705,
+        "L_bound": 580.3818758330458,
+        "Q_bound": 2.8750740338940184,
+        "sum_bound": 583.2569498669399,
+        "preserves_by_norm_bound": false,
+        "native_margin_over_bound": 1.969829317040271e-17
+      }
+    },
+    {
+      "label": "fixed_transition_near_root",
+      "D": 18.825363591,
+      "nu": 9.05,
+      "X": 3207.268544716803,
+      "h": 1.1980779244147692,
+      "w": 6.287153350352292,
+      "g": 29.81496899821328,
+      "alpha_prime": 0.9142797650103267,
+      "l1_native": 0.00018627507382691028,
+      "l1_fixed": 1.2742537606574576e-17,
+      "L": -0.00019591283259976847,
+      "Q": 9.637758772857118e-06,
+      "decomposition_terms": [
+        -1.768332550268076e-05,
+        -1.2436476363752204e-05,
+        -0.00017564102621879984,
+        9.847995485464317e-06,
+        9.637758772857118e-06
+      ],
+      "theta_interval": {
+        "endpoint_native": 0.00018627507382691028,
+        "endpoint_fixed": -1.068955579434927e-18,
+        "interior_vertex": null,
+        "minimum": -1.068955579434927e-18,
+        "maximum": 0.00018627507382691028,
+        "preserves_positive_exactly": false,
+        "preserves_negative_exactly": false,
+        "sign_change_exactly": true
+      },
+      "preservation_bound": {
+        "A2": 574.4339936294024,
+        "BN_frobenius_bound": 169.51105046758286,
+        "deltaB_global_bound": 3446.6039617764145,
+        "deltaC_global_bound": 1525.5994542082458,
+        "resource_A_row_norm": 3.073181485764296,
+        "resource_B_hessian_frobenius": 2.8284271247461903,
+        "p_resource_component": 1.6767322443334507,
+        "q_resource_component": 0.011690181360166163,
+        "per_term_L_Q_bounds": [
+          0.49896773995645716,
+          12524.666427462751,
+          12.075047116718467,
+          165.61960827785921,
+          0.21060779693957693
+        ],
+        "R0_2": 2.3622042310956997,
+        "R2_2": 0.062473095262406325,
+        "p_norm": 5.289773634524226,
+        "L_bound": 112.15118204286414,
+        "Q_bound": 0.0018594169565070864,
+        "sum_bound": 112.15304145982064,
+        "preserves_by_norm_bound": false,
+        "native_margin_over_bound": 1.6609007781001124e-06
+      }
+    }
+  ],
+  "coefficient_order": [
+    "direct_delta_C",
+    "mean_h11",
+    "native_second_harmonic",
+    "cross_second_harmonic",
+    "quadratic_self_second_harmonic"
+  ],
+  "theorem_scope": "Exact implicit zero surfaces are defined by the standard B/C-resolvent algorithm in family.py; only D=1 and the fixed-nu slice receive algebraic root-count certificates."
+}

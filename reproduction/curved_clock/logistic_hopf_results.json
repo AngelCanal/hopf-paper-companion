@@ -1,0 +1,185 @@
+{
+  "status": "exact symbolic and neighborhood checks passed",
+  "activation": "(sigmoid(logit(p)+s*u)-p)/(s*p*(1-p))",
+  "parameters": {
+    "p": "1/10",
+    "logit_slope": "10/9"
+  },
+  "activation_derivatives": {
+    "first": "1",
+    "second": "8/9",
+    "third": "46/81"
+  },
+  "jacobian": [
+    [
+      2,
+      -4,
+      -6
+    ],
+    [
+      "1/2",
+      -1,
+      -1
+    ],
+    [
+      "1/2",
+      0,
+      -2
+    ]
+  ],
+  "characteristic_polynomial": "(lambda+1)(lambda^2+1)",
+  "native_l1": "-194/1485",
+  "fixed_l1": "14/135",
+  "full_sigmoid_complex_stencil_check": {
+    "native": {
+      "full_sigmoid_l1": -0.13063965996480786,
+      "exact_cubic_jet_l1": -0.13063973063973064,
+      "absolute_error": 7.06749227752379e-08,
+      "eigenpair_residual": 3.77006140395323e-16
+    },
+    "fixed": {
+      "full_sigmoid_l1": 0.1037037743251279,
+      "exact_cubic_jet_l1": 0.1037037037037037,
+      "absolute_error": 7.062142419467232e-08,
+      "eigenpair_residual": 3.77006140395323e-16
+    }
+  },
+  "full_sigmoid_cauchy_activation_derivatives": [
+    0.9999999999999978,
+    0.8888888888886921,
+    0.567901234617028
+  ],
+  "exact_l1_at_p_0_1_as_function_of_logit_slope": {
+    "native": "(633*s**2 - 1128*s + 400)/550",
+    "fixed": "(633*s**2 - 976*s + 360)/550",
+    "native_sign_boundaries": [
+      "188/211 - 104*sqrt(6)/633",
+      "104*sqrt(6)/633 + 188/211"
+    ],
+    "fixed_sign_boundaries": [
+      "488/633 - 2*sqrt(2566)/633",
+      "2*sqrt(2566)/633 + 488/633"
+    ],
+    "opposite_sign_slope_intervals": [
+      [
+        "188/211 - 104*sqrt(6)/633",
+        "488/633 - 2*sqrt(2566)/633"
+      ],
+      [
+        "2*sqrt(2566)/633 + 488/633",
+        "104*sqrt(6)/633 + 188/211"
+      ]
+    ],
+    "opposite_sign_slope_interval": [
+      "2*sqrt(2566)/633 + 488/633",
+      "104*sqrt(6)/633 + 188/211"
+    ],
+    "opposite_sign_slope_interval_decimal": [
+      0.9309816763591019,
+      1.293439073063903
+    ]
+  },
+  "clock_crossing_slope_dReLambda_dmu_at_mu1": "1/2",
+  "neighborhood": [
+    {
+      "p": 0.09,
+      "logit_slope": 1.08,
+      "activation_second_derivative": 0.8856000000000002,
+      "activation_third_derivative": 0.5932310399999999,
+      "l1_native": -0.09244255999999629,
+      "l1_fixed": 0.14076471272727487,
+      "crossing_slope_native": 0.5,
+      "crossing_slope_fixed": 0.5,
+      "shared_hopf_residual": 0.0
+    },
+    {
+      "p": 0.09,
+      "logit_slope": 1.1111111111111112,
+      "activation_second_derivative": 0.9111111111111112,
+      "activation_third_derivative": 0.6279012345679013,
+      "l1_native": -0.07306397306397416,
+      "l1_fixed": 0.16895622895622986,
+      "crossing_slope_native": 0.5,
+      "crossing_slope_fixed": 0.5,
+      "shared_hopf_residual": 0.0
+    },
+    {
+      "p": 0.09,
+      "logit_slope": 1.14,
+      "activation_second_derivative": 0.9348,
+      "activation_third_derivative": 0.6609765599999998,
+      "l1_native": -0.05291383999999821,
+      "l1_fixed": 0.19728979636363686,
+      "crossing_slope_native": 0.5,
+      "crossing_slope_fixed": 0.5,
+      "shared_hopf_residual": 0.0
+    },
+    {
+      "p": 0.1,
+      "logit_slope": 1.08,
+      "activation_second_derivative": 0.8640000000000001,
+      "activation_third_derivative": 0.5365439999999999,
+      "l1_native": -0.1452887272727259,
+      "l1_fixed": 0.08045672727272901,
+      "crossing_slope_native": 0.5,
+      "crossing_slope_fixed": 0.5,
+      "shared_hopf_residual": 0.0
+    },
+    {
+      "p": 0.1,
+      "logit_slope": 1.1111111111111112,
+      "activation_second_derivative": 0.888888888888889,
+      "activation_third_derivative": 0.5679012345679011,
+      "l1_native": -0.13063973063973133,
+      "l1_fixed": 0.10370370370370452,
+      "crossing_slope_native": 0.5,
+      "crossing_slope_fixed": 0.5,
+      "shared_hopf_residual": 0.0
+    },
+    {
+      "p": 0.1,
+      "logit_slope": 1.14,
+      "activation_second_derivative": 0.9119999999999999,
+      "activation_third_derivative": 0.5978159999999998,
+      "l1_native": -0.11504218181818149,
+      "l1_fixed": 0.12728509090908946,
+      "crossing_slope_native": 0.5,
+      "crossing_slope_fixed": 0.5,
+      "shared_hopf_residual": 0.0
+    },
+    {
+      "p": 0.11,
+      "logit_slope": 1.08,
+      "activation_second_derivative": 0.8424,
+      "activation_third_derivative": 0.48125664,
+      "l1_native": -0.1954627781818159,
+      "l1_fixed": 0.022820858181820114,
+      "crossing_slope_native": 0.5,
+      "crossing_slope_fixed": 0.5,
+      "shared_hopf_residual": 0.0
+    },
+    {
+      "p": 0.11,
+      "logit_slope": 1.1111111111111112,
+      "activation_second_derivative": 0.8666666666666667,
+      "activation_third_derivative": 0.5093827160493828,
+      "l1_native": -0.18538720538720344,
+      "l1_fixed": 0.04127946127946469,
+      "crossing_slope_native": 0.5,
+      "crossing_slope_fixed": 0.5,
+      "shared_hopf_residual": 0.0
+    },
+    {
+      "p": 0.11,
+      "logit_slope": 1.14,
+      "activation_second_derivative": 0.8892,
+      "activation_third_derivative": 0.5362149599999999,
+      "l1_native": -0.1741932581818162,
+      "l1_fixed": 0.06025765090909396,
+      "crossing_slope_native": 0.5,
+      "crossing_slope_fixed": 0.5,
+      "shared_hopf_residual": 0.0
+    }
+  ],
+  "scope": "The neighborhood varies logistic operating probability p and logit slope s while fixing activation value 0 and unit slope at equilibrium. Cubic jets determine local Hopf coefficients. It is not a physiological calibration."
+}

@@ -1,0 +1,1391 @@
+{
+  "source": "Chen-Miller published ON Hopf, same positive rectangular pulse and section method as boundary_edges.csv",
+  "purpose": "small further-from-Hopf probe; a failed bracket is unresolved and does not imply absence of a local edge",
+  "mu_values": [
+    0.99,
+    0.95
+  ],
+  "duration_model_time": 10.0,
+  "duration_seconds": 0.1,
+  "section_windows": "log radial increment from crossings 3->4 and 5->6",
+  "solver": "DOP853, rtol=3e-12, atol=3e-14; tight check rtol=8e-14, atol=8e-16, max_step=period/120",
+  "uniqueness_claim": false,
+  "rows": [
+    {
+      "mu": 0.99,
+      "delta": 0.010000000000000009,
+      "duration_model_time": 10.0,
+      "duration_seconds": 0.1,
+      "arm": "native",
+      "period_model_time": 46.70204275615298,
+      "rho_cubic": 0.0681671166097611,
+      "projection_gain_gD": 0.3709416190001909,
+      "linear_cubic_pulse_amplitude": 0.18376777670161087,
+      "status": "root_found_for_at_least_one_window",
+      "sampled_amplitudes": [
+        {
+          "c": 0.25,
+          "success": true,
+          "growth_34": -0.03363371333949968,
+          "growth_56": -0.033842221190512375,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.35,
+          "success": true,
+          "growth_34": -0.032139142964878895,
+          "growth_56": -0.03252085101184465,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.45,
+          "success": true,
+          "growth_34": -0.030202882392488924,
+          "growth_56": -0.0307896262695865,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.55,
+          "success": true,
+          "growth_34": -0.02782140262290809,
+          "growth_56": -0.028628554072919168,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.65,
+          "success": true,
+          "growth_34": -0.02497647719812223,
+          "growth_56": -0.025998292563423717,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.75,
+          "success": true,
+          "growth_34": -0.021633370403316747,
+          "growth_56": -0.02283527815463316,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.85,
+          "success": true,
+          "growth_34": -0.01773718776440641,
+          "growth_56": -0.019042814875564543,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.95,
+          "success": true,
+          "growth_34": -0.013206556447161462,
+          "growth_56": -0.014475294686790784,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.05,
+          "success": true,
+          "growth_34": -0.007923008950557723,
+          "growth_56": -0.00890953612300783,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.15,
+          "success": true,
+          "growth_34": -0.0017128703770135539,
+          "growth_56": -0.001989596512984737,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.25,
+          "success": true,
+          "growth_34": 0.005684971735787772,
+          "growth_56": 0.006889304839731724,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.35,
+          "success": true,
+          "growth_34": 0.01468023910654624,
+          "growth_56": 0.018858034902166757,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.45,
+          "success": true,
+          "growth_34": 0.02595835609370363,
+          "growth_56": 0.03637566094507794,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.55,
+          "success": true,
+          "growth_34": 0.040780611470534044,
+          "growth_56": 0.06645605605717049,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.65,
+          "success": true,
+          "growth_34": 0.0618449030409276,
+          "growth_56": 0.15150046758965913,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 5,
+          "failure_reason": "only 5 positive-oriented crossings"
+        },
+        {
+          "c": 1.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 4,
+          "failure_reason": "only 4 positive-oriented crossings"
+        },
+        {
+          "c": 1.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 3,
+          "failure_reason": "only 3 positive-oriented crossings"
+        },
+        {
+          "c": 2.05,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 2,
+          "failure_reason": "only 2 positive-oriented crossings"
+        },
+        {
+          "c": 2.15,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 2,
+          "failure_reason": "only 2 positive-oriented crossings"
+        },
+        {
+          "c": 2.25,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 1,
+          "failure_reason": "only 1 positive-oriented crossings"
+        },
+        {
+          "c": 2.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 1,
+          "failure_reason": "only 1 positive-oriented crossings"
+        },
+        {
+          "c": 2.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 1,
+          "failure_reason": "only 1 positive-oriented crossings"
+        },
+        {
+          "c": 2.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 1,
+          "failure_reason": "only 1 positive-oriented crossings"
+        },
+        {
+          "c": 2.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.05,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.15,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.25,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        }
+      ],
+      "growth_34_brackets": [
+        [
+          1.15,
+          1.25
+        ]
+      ],
+      "growth_56_brackets": [
+        [
+          1.15,
+          1.25
+        ]
+      ],
+      "failure_reason": "",
+      "growth_34_roots_c": [
+        1.1748237756616546
+      ],
+      "growth_56_roots_c": [
+        1.1748237791728293
+      ],
+      "tight_growth_56_roots_c": [
+        1.174823779173172
+      ],
+      "edge_amplitude_from_5to6": 0.2158947539147751,
+      "edge_ratio_to_rho_over_g_5to6": 1.1748237791728293,
+      "relative_window_sensitivity": 2.9886820019988876e-09,
+      "tight_relative_sensitivity": 2.9163082282906444e-13,
+      "section_log_growth_at_edge_5to6": -3.830269434956863e-14,
+      "section_radii_at_edge": [
+        0.06384897981220737,
+        0.06384897981220775,
+        0.06384897981220587,
+        0.06384897981220015,
+        0.06384897981220335,
+        0.0638489798122009
+      ],
+      "sections_model_time": [
+        46.87277970033803,
+        95.26080387891285,
+        143.6488280574871,
+        192.03685223606084,
+        240.42487641463578,
+        288.8129005932099
+      ],
+      "pulse_offset_modal_amplitude": 0.05955146029683204,
+      "edge_amplitude_from_3to4": 0.21589475326953433,
+      "edge_ratio_to_rho_over_g_3to4": 1.1748237756616546
+    },
+    {
+      "mu": 0.99,
+      "delta": 0.010000000000000009,
+      "duration_model_time": 10.0,
+      "duration_seconds": 0.1,
+      "arm": "fixed",
+      "period_model_time": 46.70204275615298,
+      "rho_cubic": 0.16209910137694794,
+      "projection_gain_gD": 0.3709416190001909,
+      "linear_cubic_pulse_amplitude": 0.43699356738092127,
+      "status": "root_found_for_at_least_one_window",
+      "sampled_amplitudes": [
+        {
+          "c": 0.25,
+          "success": true,
+          "growth_34": -0.032670208584243854,
+          "growth_56": -0.03295062869627053,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.35,
+          "success": true,
+          "growth_34": -0.03087745833952332,
+          "growth_56": -0.03134616939575152,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.45,
+          "success": true,
+          "growth_34": -0.02877324767244025,
+          "growth_56": -0.029449330446461298,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.55,
+          "success": true,
+          "growth_34": -0.02637947159324693,
+          "growth_56": -0.027270944038768855,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.65,
+          "success": true,
+          "growth_34": -0.02368574085188209,
+          "growth_56": -0.024790243432911828,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.75,
+          "success": true,
+          "growth_34": -0.02064554875452646,
+          "growth_56": -0.021946955754064364,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.85,
+          "success": true,
+          "growth_34": -0.017163165439854355,
+          "growth_56": -0.01862013820399882,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.95,
+          "success": true,
+          "growth_34": -0.013060988587711514,
+          "growth_56": -0.014575049845981406,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.05,
+          "success": true,
+          "growth_34": -0.00799640971572305,
+          "growth_56": -0.00931350894440498,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.15,
+          "success": true,
+          "growth_34": -0.0012114444536439842,
+          "growth_56": -0.0015229321521099762,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.25,
+          "success": true,
+          "growth_34": 0.009543822986529114,
+          "growth_56": 0.014708879131761072,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 4,
+          "failure_reason": "only 4 positive-oriented crossings"
+        },
+        {
+          "c": 1.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 1,
+          "failure_reason": "only 1 positive-oriented crossings"
+        },
+        {
+          "c": 1.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.05,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.15,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.25,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.05,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.15,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.25,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        }
+      ],
+      "growth_34_brackets": [
+        [
+          1.15,
+          1.25
+        ]
+      ],
+      "growth_56_brackets": [
+        [
+          1.15,
+          1.25
+        ]
+      ],
+      "failure_reason": "",
+      "growth_34_roots_c": [
+        1.164414599762633
+      ],
+      "growth_56_roots_c": [
+        1.1644145995154038
+      ],
+      "tight_growth_56_roots_c": [
+        1.1644145995162791
+      ],
+      "edge_amplitude_from_5to6": 0.5088416897526631,
+      "edge_ratio_to_rho_over_g_5to6": 1.1644145995154038,
+      "relative_window_sensitivity": 2.1232053098881018e-10,
+      "tight_relative_sensitivity": 7.517080539687052e-13,
+      "section_log_growth_at_edge_5to6": -2.779210195352528e-11,
+      "section_radii_at_edge": [
+        0.11055860395571529,
+        0.11055860395381821,
+        0.11055860395167941,
+        0.11055860394927346,
+        0.11055860394653086,
+        0.1105586039434582
+      ],
+      "sections_model_time": [
+        53.3584855119689,
+        107.83345037693944,
+        162.30841524120802,
+        216.78338010468283,
+        271.25834496726185,
+        325.73330982882567
+      ],
+      "pulse_offset_modal_amplitude": 0.10140133630114123,
+      "edge_amplitude_from_3to4": 0.5088416898607006,
+      "edge_ratio_to_rho_over_g_3to4": 1.164414599762633
+    },
+    {
+      "mu": 0.95,
+      "delta": 0.050000000000000044,
+      "duration_model_time": 10.0,
+      "duration_seconds": 0.1,
+      "arm": "native",
+      "period_model_time": 46.70204275615298,
+      "rho_cubic": 0.1524263065695808,
+      "projection_gain_gD": 0.3657181503955251,
+      "linear_cubic_pulse_amplitude": 0.4167862776423084,
+      "status": "no_bracket_in_sampled_valid_amplitudes",
+      "sampled_amplitudes": [
+        {
+          "c": 0.25,
+          "success": true,
+          "growth_34": -0.17768368950880117,
+          "growth_56": -0.17903829480117878,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.35,
+          "success": true,
+          "growth_34": -0.17537663322929614,
+          "growth_56": -0.17789906644746514,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.45,
+          "success": true,
+          "growth_34": -0.1724328343976291,
+          "growth_56": -0.1764282408538484,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.55,
+          "success": true,
+          "growth_34": -0.16883182943484829,
+          "growth_56": -0.1746056524089323,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.65,
+          "success": true,
+          "growth_34": -0.1644955800337037,
+          "growth_56": -0.17237864620933063,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.75,
+          "success": true,
+          "growth_34": -0.1592669866229765,
+          "growth_56": -0.16964753061262633,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.85,
+          "success": true,
+          "growth_34": -0.1528587565876134,
+          "growth_56": -0.16623168338156735,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.95,
+          "success": true,
+          "growth_34": -0.1447310411730551,
+          "growth_56": -0.16178709712440073,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.05,
+          "success": true,
+          "growth_34": -0.1337556203866277,
+          "growth_56": -0.15557137053358222,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.15,
+          "success": true,
+          "growth_34": -0.11701607699135563,
+          "growth_56": -0.14554611925510302,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.25,
+          "success": true,
+          "growth_34": -0.08233018658162582,
+          "growth_56": -0.12183726891002705,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 1.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 2,
+          "failure_reason": "only 2 positive-oriented crossings"
+        },
+        {
+          "c": 1.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.05,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.15,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.25,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.05,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.15,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.25,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        }
+      ],
+      "growth_34_brackets": [],
+      "growth_56_brackets": [],
+      "failure_reason": "No adjacent valid sampled amplitudes changed sign in either window.",
+      "growth_34_roots_c": [],
+      "growth_56_roots_c": [],
+      "tight_growth_56_roots_c": []
+    },
+    {
+      "mu": 0.95,
+      "delta": 0.050000000000000044,
+      "duration_model_time": 10.0,
+      "duration_seconds": 0.1,
+      "arm": "fixed",
+      "period_model_time": 46.70204275615298,
+      "rho_cubic": 0.36246460977048534,
+      "projection_gain_gD": 0.3657181503955251,
+      "linear_cubic_pulse_amplitude": 0.9911036938650132,
+      "status": "no_bracket_in_sampled_valid_amplitudes",
+      "sampled_amplitudes": [
+        {
+          "c": 0.25,
+          "success": true,
+          "growth_34": -0.1712882505564737,
+          "growth_56": -0.17494665452054164,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.35,
+          "success": true,
+          "growth_34": -0.166729889028386,
+          "growth_56": -0.1722994183096773,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.45,
+          "success": true,
+          "growth_34": -0.16211679147515123,
+          "growth_56": -0.1695892522287141,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.55,
+          "success": true,
+          "growth_34": -0.15751729935613537,
+          "growth_56": -0.16685260928265494,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.65,
+          "success": true,
+          "growth_34": -0.15288372919119017,
+          "growth_56": -0.16406643272114604,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.75,
+          "success": true,
+          "growth_34": -0.14800408246821947,
+          "growth_56": -0.16111313826640955,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.85,
+          "success": true,
+          "growth_34": -0.1417849191851954,
+          "growth_56": -0.15735055393522515,
+          "positive_crossings": 6,
+          "failure_reason": ""
+        },
+        {
+          "c": 0.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.05,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.15,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.25,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 1.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.05,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.15,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.25,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 2.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.05,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.15,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.25,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.35,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.45,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.55,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.65,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.75,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.85,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        },
+        {
+          "c": 3.95,
+          "success": false,
+          "growth_34": null,
+          "growth_56": null,
+          "positive_crossings": 0,
+          "failure_reason": "only 0 positive-oriented crossings"
+        }
+      ],
+      "growth_34_brackets": [],
+      "growth_56_brackets": [],
+      "failure_reason": "No adjacent valid sampled amplitudes changed sign in either window.",
+      "growth_34_roots_c": [],
+      "growth_56_roots_c": [],
+      "tight_growth_56_roots_c": []
+    }
+  ]
+}

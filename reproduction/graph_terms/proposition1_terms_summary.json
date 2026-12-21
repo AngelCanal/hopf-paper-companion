@@ -1,0 +1,295 @@
+{
+  "scope": "All stored eligible 24-node heterogeneous graphs at epsilon=.20; 48-graph factorial design.",
+  "eligible_n": 27,
+  "reversal_n": 11,
+  "same_sign_n": 16,
+  "preempted_n": 21,
+  "preemption_note": "21/48 have unstable noncritical spectrum at the common Hopf; Proposition 1 term diagnosis is conditional on eligible stable Hopf endpoints.",
+  "term_names": [
+    "deltaC_direct",
+    "mean_resolvent",
+    "second_harmonic_BN_left",
+    "second_harmonic_deltaB_left",
+    "second_harmonic_deltaB_self"
+  ],
+  "overall_term_mean": {
+    "deltaC_direct": -0.004825141094506507,
+    "mean_resolvent": -0.0029691303837133414,
+    "second_harmonic_BN_left": 0.0044267249634387835,
+    "second_harmonic_deltaB_left": 0.0020146323308346333,
+    "second_harmonic_deltaB_self": 0.0022620002081388778
+  },
+  "overall_term_median": {
+    "deltaC_direct": -0.004195656369604014,
+    "mean_resolvent": -0.0023095673875762604,
+    "second_harmonic_BN_left": 0.0037162362621886496,
+    "second_harmonic_deltaB_left": 0.0016564926404209074,
+    "second_harmonic_deltaB_self": 0.0018690897672508878
+  },
+  "overall_term_mean_abs": {
+    "deltaC_direct": 0.004825141094506507,
+    "mean_resolvent": 0.0029691303837133414,
+    "second_harmonic_BN_left": 0.0044267249634387835,
+    "second_harmonic_deltaB_left": 0.0020146323308346333,
+    "second_harmonic_deltaB_self": 0.0022620002081388778
+  },
+  "overall_delta_l1_mean": 0.0009090860241940285,
+  "overall_delta_l1_median": 0.000745334954730106,
+  "maximum_absolute_closure_error": 3.3680089966958704e-14,
+  "by_cell": {
+    "degree2_symmetric": {
+      "n": 2,
+      "reversals": 2,
+      "same_sign": 0,
+      "term_mean": {
+        "deltaC_direct": -0.013703524223785839,
+        "mean_resolvent": -0.011160980746755055,
+        "second_harmonic_BN_left": 0.014354173212211049,
+        "second_harmonic_deltaB_left": 0.006309639111199007,
+        "second_harmonic_deltaB_self": 0.007173821616342342
+      },
+      "term_median": {
+        "deltaC_direct": -0.013703524223785839,
+        "mean_resolvent": -0.011160980746755055,
+        "second_harmonic_BN_left": 0.014354173212211049,
+        "second_harmonic_deltaB_left": 0.006309639111199007,
+        "second_harmonic_deltaB_self": 0.007173821616342342
+      },
+      "term_mean_abs": {
+        "deltaC_direct": 0.013703524223785839,
+        "mean_resolvent": 0.011160980746755055,
+        "second_harmonic_BN_left": 0.014354173212211049,
+        "second_harmonic_deltaB_left": 0.006309639111199007,
+        "second_harmonic_deltaB_self": 0.007173821616342342
+      },
+      "mean_delta_l1": 0.0029731289692282994,
+      "mean_native_l1": -0.001819359439135727,
+      "mean_fixed_l1": 0.001153769530092572
+    },
+    "degree2_directed": {
+      "n": 1,
+      "reversals": 0,
+      "same_sign": 1,
+      "term_mean": {
+        "deltaC_direct": -0.004620592049925466,
+        "mean_resolvent": -0.0016001414602486639,
+        "second_harmonic_BN_left": 0.0033074165763567367,
+        "second_harmonic_deltaB_left": 0.0016564926404209074,
+        "second_harmonic_deltaB_self": 0.0018231550603988462
+      },
+      "term_median": {
+        "deltaC_direct": -0.004620592049925466,
+        "mean_resolvent": -0.0016001414602486639,
+        "second_harmonic_BN_left": 0.0033074165763567367,
+        "second_harmonic_deltaB_left": 0.0016564926404209074,
+        "second_harmonic_deltaB_self": 0.0018231550603988462
+      },
+      "term_mean_abs": {
+        "deltaC_direct": 0.004620592049925466,
+        "mean_resolvent": 0.0016001414602486639,
+        "second_harmonic_BN_left": 0.0033074165763567367,
+        "second_harmonic_deltaB_left": 0.0016564926404209074,
+        "second_harmonic_deltaB_self": 0.0018231550603988462
+      },
+      "mean_delta_l1": 0.0005663307670025014,
+      "mean_native_l1": 0.0003430632258655164,
+      "mean_fixed_l1": 0.0009093939928680178
+    },
+    "degree4_symmetric": {
+      "n": 12,
+      "reversals": 6,
+      "same_sign": 6,
+      "term_mean": {
+        "deltaC_direct": -0.0042163814085033795,
+        "mean_resolvent": -0.00231123751395552,
+        "second_harmonic_BN_left": 0.003701148236029761,
+        "second_harmonic_deltaB_left": 0.0017080265904774866,
+        "second_harmonic_deltaB_self": 0.0019045111248534158
+      },
+      "term_median": {
+        "deltaC_direct": -0.004181385616053694,
+        "mean_resolvent": -0.002263791137799856,
+        "second_harmonic_BN_left": 0.003696444267476094,
+        "second_harmonic_deltaB_left": 0.001684133663398618,
+        "second_harmonic_deltaB_self": 0.0018812894580262267
+      },
+      "term_mean_abs": {
+        "deltaC_direct": 0.0042163814085033795,
+        "mean_resolvent": 0.00231123751395552,
+        "second_harmonic_BN_left": 0.003701148236029761,
+        "second_harmonic_deltaB_left": 0.0017080265904774866,
+        "second_harmonic_deltaB_self": 0.0019045111248534158
+      },
+      "mean_delta_l1": 0.0007860670289018984,
+      "mean_native_l1": 2.9667252232902563e-05,
+      "mean_fixed_l1": 0.0008157342811348011
+    },
+    "degree4_directed": {
+      "n": 12,
+      "reversals": 3,
+      "same_sign": 9,
+      "term_mean": {
+        "deltaC_direct": -0.003971216012678165,
+        "mean_resolvent": -0.0023757972699196004,
+        "second_harmonic_BN_left": 0.003591002681642599,
+        "second_harmonic_deltaB_left": 0.0016352485819988614,
+        "second_harmonic_deltaB_self": 0.0018374228190354326
+      },
+      "term_median": {
+        "deltaC_direct": -0.0037892605424563338,
+        "mean_resolvent": -0.002316623423695591,
+        "second_harmonic_BN_left": 0.003703990809131533,
+        "second_harmonic_deltaB_left": 0.00164571714497965,
+        "second_harmonic_deltaB_self": 0.0018446154499214495
+      },
+      "term_mean_abs": {
+        "deltaC_direct": 0.003971216012678165,
+        "mean_resolvent": 0.0023757972699196004,
+        "second_harmonic_BN_left": 0.003591002681642599,
+        "second_harmonic_deltaB_left": 0.0016352485819988614,
+        "second_harmonic_deltaB_self": 0.0018374228190354326
+      },
+      "mean_delta_l1": 0.0007166608000797411,
+      "mean_native_l1": 0.00014715841515981388,
+      "mean_fixed_l1": 0.000863819215239555
+    }
+  },
+  "by_cell_and_outcome": {
+    "degree2_symmetric": {
+      "valid_reversal": {
+        "n": 2,
+        "term_mean": {
+          "deltaC_direct": -0.013703524223785839,
+          "mean_resolvent": -0.011160980746755055,
+          "second_harmonic_BN_left": 0.014354173212211049,
+          "second_harmonic_deltaB_left": 0.006309639111199007,
+          "second_harmonic_deltaB_self": 0.007173821616342342
+        },
+        "term_mean_abs": {
+          "deltaC_direct": 0.013703524223785839,
+          "mean_resolvent": 0.011160980746755055,
+          "second_harmonic_BN_left": 0.014354173212211049,
+          "second_harmonic_deltaB_left": 0.006309639111199007,
+          "second_harmonic_deltaB_self": 0.007173821616342342
+        },
+        "mean_delta_l1": 0.0029731289692282994,
+        "mean_native_l1": -0.001819359439135727,
+        "mean_fixed_l1": 0.001153769530092572,
+        "mean_native_margin_abs": 0.001819359439135727
+      }
+    },
+    "degree2_directed": {
+      "valid_same_sign": {
+        "n": 1,
+        "term_mean": {
+          "deltaC_direct": -0.004620592049925466,
+          "mean_resolvent": -0.0016001414602486639,
+          "second_harmonic_BN_left": 0.0033074165763567367,
+          "second_harmonic_deltaB_left": 0.0016564926404209074,
+          "second_harmonic_deltaB_self": 0.0018231550603988462
+        },
+        "term_mean_abs": {
+          "deltaC_direct": 0.004620592049925466,
+          "mean_resolvent": 0.0016001414602486639,
+          "second_harmonic_BN_left": 0.0033074165763567367,
+          "second_harmonic_deltaB_left": 0.0016564926404209074,
+          "second_harmonic_deltaB_self": 0.0018231550603988462
+        },
+        "mean_delta_l1": 0.0005663307670025014,
+        "mean_native_l1": 0.0003430632258655164,
+        "mean_fixed_l1": 0.0009093939928680178,
+        "mean_native_margin_abs": 0.0003430632258655164
+      }
+    },
+    "degree4_symmetric": {
+      "valid_reversal": {
+        "n": 6,
+        "term_mean": {
+          "deltaC_direct": -0.00424339910366821,
+          "mean_resolvent": -0.002184570877741932,
+          "second_harmonic_BN_left": 0.0037045843679585056,
+          "second_harmonic_deltaB_left": 0.0016930110348206,
+          "second_harmonic_deltaB_self": 0.0019017987469098741
+        },
+        "term_mean_abs": {
+          "deltaC_direct": 0.00424339910366821,
+          "mean_resolvent": 0.002184570877741932,
+          "second_harmonic_BN_left": 0.0037045843679585056,
+          "second_harmonic_deltaB_left": 0.0016930110348206,
+          "second_harmonic_deltaB_self": 0.0019017987469098741
+        },
+        "mean_delta_l1": 0.0008714241682788813,
+        "mean_native_l1": -0.00021675100747257586,
+        "mean_fixed_l1": 0.0006546731608063054,
+        "mean_native_margin_abs": 0.00021675100747257586
+      },
+      "valid_same_sign": {
+        "n": 6,
+        "term_mean": {
+          "deltaC_direct": -0.004189363713338548,
+          "mean_resolvent": -0.002437904150169108,
+          "second_harmonic_BN_left": 0.0036977121041010166,
+          "second_harmonic_deltaB_left": 0.001723042146134373,
+          "second_harmonic_deltaB_self": 0.001907223502796957
+        },
+        "term_mean_abs": {
+          "deltaC_direct": 0.004189363713338548,
+          "mean_resolvent": 0.002437904150169108,
+          "second_harmonic_BN_left": 0.0036977121041010166,
+          "second_harmonic_deltaB_left": 0.001723042146134373,
+          "second_harmonic_deltaB_self": 0.001907223502796957
+        },
+        "mean_delta_l1": 0.0007007098895249158,
+        "mean_native_l1": 0.000276085511938381,
+        "mean_fixed_l1": 0.0009767954014632968,
+        "mean_native_margin_abs": 0.000276085511938381
+      }
+    },
+    "degree4_directed": {
+      "valid_reversal": {
+        "n": 3,
+        "term_mean": {
+          "deltaC_direct": -0.004133350306010791,
+          "mean_resolvent": -0.0019678268467906487,
+          "second_harmonic_BN_left": 0.0034667278342281655,
+          "second_harmonic_deltaB_left": 0.001622953603409312,
+          "second_harmonic_deltaB_self": 0.0018044270586854178
+        },
+        "term_mean_abs": {
+          "deltaC_direct": 0.004133350306010791,
+          "mean_resolvent": 0.0019678268467906487,
+          "second_harmonic_BN_left": 0.0034667278342281655,
+          "second_harmonic_deltaB_left": 0.001622953603409312,
+          "second_harmonic_deltaB_self": 0.0018044270586854178
+        },
+        "mean_delta_l1": 0.0007929313435233876,
+        "mean_native_l1": -0.00021344927818435665,
+        "mean_fixed_l1": 0.000579482065339031,
+        "mean_native_margin_abs": 0.00021344927818435665
+      },
+      "valid_same_sign": {
+        "n": 9,
+        "term_mean": {
+          "deltaC_direct": -0.003917171248233956,
+          "mean_resolvent": -0.002511787410962584,
+          "second_harmonic_BN_left": 0.003632427630780743,
+          "second_harmonic_deltaB_left": 0.0016393469081953777,
+          "second_harmonic_deltaB_self": 0.0018484214058187712
+        },
+        "term_mean_abs": {
+          "deltaC_direct": 0.003917171248233956,
+          "mean_resolvent": 0.002511787410962584,
+          "second_harmonic_BN_left": 0.003632427630780743,
+          "second_harmonic_deltaB_left": 0.0016393469081953777,
+          "second_harmonic_deltaB_self": 0.0018484214058187712
+        },
+        "mean_delta_l1": 0.0006912372855985256,
+        "mean_native_l1": 0.00026736097960787064,
+        "mean_fixed_l1": 0.0009585982652063963,
+        "mean_native_margin_abs": 0.00026736097960787064
+      }
+    }
+  },
+  "normalization": "Unit Euclidean q and transpose-left p with p^T q=1; each term is Re(p^T term)/(2 omega).",
+  "caveat": "Exploratory retrospective decomposition of this designed frozen cohort, not a held-out prediction test or prevalence estimate. Signed means can cancel across graphs; inspect per-graph CSV and mean absolute terms."
+}

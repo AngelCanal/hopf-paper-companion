@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "a": "3",
+    "D": "1",
+    "X": "8",
+    "omega": "2*sqrt(2)"
+  },
+  "q_norm_squared_before_scaling": "2686/((2*sqrt(2) - 3*I)*(2*sqrt(2) + 3*I)*(8*sqrt(2) - 5*I)*(8*sqrt(2) + 5*I))",
+  "unit_euclidean_l1_exact": {
+    "native": "-27*sqrt(2)/2528",
+    "resource_fixed": "189*sqrt(2)/27808",
+    "artificial_both_clock": "27*sqrt(2)/632"
+  },
+  "canonical_radial_L_exact": {
+    "native": "-3/272",
+    "resource_fixed": "21/2992",
+    "artificial_both_clock": "3/68"
+  },
+  "expected_radial_L_exact": {
+    "native": "-3/272",
+    "resource_fixed": "21/2992",
+    "artificial_both_clock": "3/68"
+  },
+  "exact_residuals": {
+    "native": "0",
+    "resource_fixed": "0",
+    "artificial_both_clock": "0"
+  },
+  "all_three_arms_match_exactly": true
+}
